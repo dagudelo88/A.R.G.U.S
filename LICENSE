@@ -1,0 +1,35 @@
+ARGUS Source License v1.0
+Copyright (c) 2026 Daniel Agudelo Gonzalez 
+https://github.com/dagudelo88
+www.linkedin.com/in/danielagudelogonzalez
+https://x.com/CosmicMindRL
+
+
+— All Rights Reserved
+
+The A.R.G.U.S codebase (including but not limited to grid_renderer.py, storage_manager.py, 
+the semantic 500×500 RGB market portrait system, HDF5/WebDataset pipeline, z-score 
+normalization logic, and all related files) is protected intellectual property.
+
+1. Permitted Free Uses
+   - Personal, educational, research, and non-commercial use is allowed without fee.
+   - You may study the code, run it privately, modify it for your own learning, and 
+     share screenshots/timelapses of the generated grids as art or research.
+
+2. Commercial Use Forbidden Without License
+   Any commercial use — including (but not limited to) integration into trading bots, 
+   SaaS platforms, hedge-fund systems, internal company tools, or resale — requires 
+   a separate paid commercial license from the copyright holder.
+
+   Contact: [www.linkedin.com/in/danielagudelogonzalez] or DM @CosmicMindRL on X
+
+3. Generated Artifacts
+   All output grids, WebP thumbnails, full PNGs, timelapses, and HDF5 datasets 
+   produced by ARGUS are dedicated to the public domain under CC0 1.0 — feel free 
+   to use them freely as beautiful market art or ML training data.
+
+4. No Warranty — Not Financial Advice
+   Provided “AS IS”. Markets involve risk. Past performance is not indicative of 
+   future results. Use at your own risk and comply with all API providers’ ToS.
+
+By using this repository you agree to these terms.

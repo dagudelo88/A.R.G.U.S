@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-argus-neon: #00ff41;
+  --color-argus-dark: #0a0a0c;
+  --color-argus-panel: #111217;
+  --color-argus-grid: #1a1f24;
+  --color-argus-alert: #ff003c;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: Inter, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-argus-dark text-gray-300 font-sans;
+  }
+}
+
+@utility glow-neon {
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.5), inset 0 0 10px rgba(0, 255, 65, 0.2);
+}
+
+@utility glow-alert {
+  box-shadow: 0 0 10px rgba(255, 0, 60, 0.5), inset 0 0 10px rgba(255, 0, 60, 0.2);
+}

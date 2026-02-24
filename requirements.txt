@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+websockets
+h5py
+pydantic
+pydantic-settings
+tzlocal
+pyyaml
