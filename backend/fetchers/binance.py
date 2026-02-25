@@ -21,5 +21,8 @@ class BinanceFetcher(BaseFetcher):
         data = await asyncio.to_thread(fetch)
         return {
             "price": float(data.get("lastPrice", 0.0)),
-            "change": float(data.get("priceChangePercent", 0.0))
+            "change": float(data.get("priceChangePercent", 0.0)),
+            "open": float(data.get("openPrice", 0.0)),
+            "high": float(data.get("highPrice", 0.0)),
+            "low": float(data.get("lowPrice", 0.0))
         }

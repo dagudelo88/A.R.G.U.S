@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import { Folder, FolderOpen, ChevronLeft, X, Key, Save, TrendingUp, TrendingDown, Minus } from 'lucide-react';
+import { Folder, FolderOpen, ChevronLeft, X, Key, Save } from 'lucide-react';
+import SemanticMapDisplay from './SemanticMapDisplay';
 
 interface ConfigModalProps {
     onClose: () => void;
@@ -25,7 +26,7 @@ export default function ConfigModal({ onClose }: ConfigModalProps) {
     const [activeTab, setActiveTab] = useState<'general' | 'apis'>('general');
     const [rootPath, setRootPath] = useState('');
     const [apiConnections, setApiConnections] = useState<Record<string, string>>({});
-    const [testStatuses, setTestStatuses] = useState<Record<string, { status: 'testing' | 'success' | 'error', message?: string, metrics?: { label: string, region: number[], color?: string, trend?: 'up' | 'down' | 'stable' }[] }>>({});
+    const [testStatuses, setTestStatuses] = useState<Record<string, { status: 'testing' | 'success' | 'error', message?: string, metrics?: { label: string, region: number[], color?: string, trend?: 'up' | 'down' | 'stable', ohlc?: { open: number, high: number, low: number, close: number } }[] }>>({});
 
     const [isBrowsing, setIsBrowsing] = useState(false);
     const [browsePath, setBrowsePath] = useState('');
@@ -102,7 +103,7 @@ export default function ConfigModal({ onClose }: ConfigModalProps) {
 
     return (
         <div className="fixed inset-0 bg-black/80 z-50 flex items-center justify-center backdrop-blur-sm">
-            <div className="bg-argus-panel border border-argus-neon glow-neon p-6 rounded-md w-[1100px] text-gray-300 font-mono relative flex flex-col max-h-[90vh]">
+            <div className="bg-argus-panel border border-argus-neon glow-neon p-6 rounded-md w-full max-w-[1300px] text-gray-300 font-mono relative flex flex-col max-h-[90vh]">
                 <button
                     onClick={onClose}
                     className="absolute top-4 right-4 text-gray-500 hover:text-argus-neon transition-colors"
@@ -192,18 +193,18 @@ export default function ConfigModal({ onClose }: ConfigModalProps) {
                                                         value={apiConnections[api.id] || ''}
                                                         onChange={(e) => setApiConnections(prev => ({ ...prev, [api.id]: e.target.value }))}
                                                         placeholder={
-                                                            api.id === 'BINANCE' ? 'No API Key Required (Public)' :
+                                                            (api.id === 'BINANCE' || api.id === 'ECB') ? 'No API Key Required (Public)' :
                                                                 api.id === 'SEC_EDGAR' ? 'Enter Contact Email (Required)' :
                                                                     api.id === 'GOOGLE_TRENDS' ? 'Enter SerpApi Key...' :
                                                                         api.id === 'SENTIMENT' ? 'Enter Scrape.do Token...' :
                                                                             'Enter API Key or Token...'
                                                         }
-                                                        disabled={api.id === 'BINANCE'}
-                                                        className={`flex-1 bg-black border ${api.id === 'BINANCE' ? 'border-gray-800 text-gray-600' : 'border-gray-700 text-gray-400 focus:text-white focus:border-argus-neon'} p-2 rounded outline-none font-sans text-xs transition-colors`}
+                                                        disabled={api.id === 'BINANCE' || api.id === 'ECB'}
+                                                        className={`flex-1 bg-black border ${(api.id === 'BINANCE' || api.id === 'ECB') ? 'border-gray-800 text-gray-600' : 'border-gray-700 text-gray-400 focus:text-white focus:border-argus-neon'} p-2 rounded outline-none font-sans text-xs transition-colors`}
                                                     />
                                                     <button
                                                         onClick={() => handleTestConnection(api.id)}
-                                                        disabled={testStatuses[api.id]?.status === 'testing' || (!apiConnections[api.id] && api.id !== 'BINANCE')}
+                                                        disabled={testStatuses[api.id]?.status === 'testing' || (!apiConnections[api.id] && api.id !== 'BINANCE' && api.id !== 'ECB')}
                                                         className="px-4 py-1.5 text-xs font-bold bg-argus-dark hover:bg-argus-neon hover:text-black border border-gray-600 hover:border-argus-neon rounded transition-all disabled:opacity-50 disabled:cursor-not-allowed"
                                                     >
                                                         TEST
@@ -215,81 +216,8 @@ export default function ConfigModal({ onClose }: ConfigModalProps) {
                                     </div>
                                 </div>
 
-                                {/* Right Column: Master Grid Preview */}
-                                <div className="w-[450px] flex-shrink-0 flex flex-col pt-8">
-                                    <div className="border text-[10px] font-bold text-gray-500 tracking-widest flex items-center justify-between border-gray-800 border-b-0 px-3 py-1.5 bg-black rounded-t">
-                                        <span>GLOBAL SEMANTIC PREVIEW MAP</span>
-                                        <span className="text-argus-neon">500x500 px</span>
-                                    </div>
-                                    <div className="w-[450px] h-[450px] border border-argus-neon/30 bg-black relative rounded-b overflow-hidden shadow-[0_0_15px_rgba(0,255,65,0.05)]">
-                                        <svg viewBox="0 0 500 500" className="w-full h-full opacity-80">
-                                            {/* Grid Backdrop */}
-                                            <pattern id="master-grid" width="50" height="50" patternUnits="userSpaceOnUse">
-                                                <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1f2937" strokeWidth="1" />
-                                            </pattern>
-                                            <rect width="500" height="500" fill="url(#master-grid)" />
-
-                                            {/* Draw logic: Iterate over ALL tested APIs and extract their regions */}
-                                            {Object.values(testStatuses).map((statusObj, sourceIdx) => {
-                                                if (statusObj.status !== 'success' || !statusObj.metrics) return null;
-                                                // Create a slightly distinct neon shade per source layer if possible, or fallback to core green
-                                                const colors = ["#00ff41", "#08f7fe", "#fe53bb", "#f5d300", "#ff2a2a", "#00ffcc"];
-                                                const fallbackClr = colors[sourceIdx % colors.length];
-
-                                                return statusObj.metrics.map((mItem, idx) => {
-                                                    const [x1, x2, y1, y2] = mItem.region;
-                                                    const width = x2 - x1;
-                                                    const height = y2 - y1;
-                                                    const activeColor = mItem.color || fallbackClr;
-
-                                                    return (
-                                                        <rect
-                                                            key={`${sourceIdx}-${idx}`}
-                                                            x={x1}
-                                                            y={y1}
-                                                            width={width}
-                                                            height={height}
-                                                            fill={activeColor}
-                                                            fillOpacity="0.4"
-                                                            stroke={activeColor}
-                                                            strokeWidth="1.5"
-                                                            className="transition-all duration-300"
-                                                        />
-                                                    );
-                                                });
-                                            })}
-                                        </svg>
-                                    </div>
-                                    <div className="text-xs text-gray-500 italic mt-3 text-center px-4">
-                                        Map visually encodes live metric data into a 3-channel numerical representation for Vision Transformers (Red: 24h Decline, Green: 24h Gain, Blue: Logarithmic Asset Mass).
-                                    </div>
-
-                                    <div className="flex-1 mt-6 bg-black border border-gray-800 rounded p-4 flex flex-col gap-2 overflow-y-auto custom-scrollbar">
-                                        <div className="text-sm text-argus-neon font-bold uppercase tracking-widest border-b border-gray-800 pb-2 mb-2 sticky top-0 bg-black z-10 flex justify-between">
-                                            <span>MAPPED TARGETS</span>
-                                            <div className="flex items-center gap-2">
-                                                <span>({Object.values(testStatuses).reduce((acc, status) => acc + (status.metrics?.length || 0), 0)} / 400 blocks)</span>
-                                                <span className="text-gray-500 text-xs">[{Math.round((Object.values(testStatuses).reduce((acc, status) => acc + (status.metrics?.length || 0), 0) / 400) * 100)}%]</span>
-                                            </div>
-                                        </div>
-                                        {Object.values(testStatuses).some(s => s.metrics && s.metrics.length > 0) ? (
-                                            Object.entries(testStatuses).map(([apiId, statusObj]) => {
-                                                if (statusObj.status !== 'success' || !statusObj.metrics) return null;
-                                                return statusObj.metrics.map((mItem, idx) => (
-                                                    <div key={`${apiId}-${idx}`} className="text-sm text-gray-400 font-mono flex items-center gap-3 py-1.5 border-b border-gray-900/50 last:border-0 hover:bg-gray-900/30 transition-colors">
-                                                        <span className="w-2.5 h-2.5 rounded-full flex-shrink-0 shadow-[0_0_8px_currentColor]" style={{ backgroundColor: mItem.color || '#00ff41', color: mItem.color || '#00ff41' }}></span>
-                                                        {mItem.trend === 'up' && <TrendingUp size={14} className="flex-shrink-0" style={{ color: mItem.color }} />}
-                                                        {mItem.trend === 'down' && <TrendingDown size={14} className="flex-shrink-0" style={{ color: mItem.color }} />}
-                                                        {mItem.trend === 'stable' && <Minus size={14} className="flex-shrink-0 text-gray-600" />}
-                                                        <span className="truncate flex-1 tracking-wide" style={{ color: mItem.color }}>{mItem.label}</span>
-                                                    </div>
-                                                ));
-                                            })
-                                        ) : (
-                                            <div className="text-sm text-gray-600 italic py-4 text-center">No mapped targets found. Test an API connection on the left.</div>
-                                        )}
-                                    </div>
-                                </div>
+                                {/* Right Column: Master Grid Preview Module */}
+                                <SemanticMapDisplay testStatuses={testStatuses} />
                             </div>
                         )}
 

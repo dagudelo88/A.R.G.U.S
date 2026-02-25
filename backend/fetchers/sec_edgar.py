@@ -36,14 +36,17 @@ class SecEdgarFetcher(BaseFetcher):
                 if holdings_df is None or holdings_df.empty:
                     return {"price": 0.0, "change": 0.0}
                 
-                # Calculate total AUM from the 13F for 'price' (scaled)
+                import pandas as pd
+                import math
+                
                 # Ensure the column exists depending on the edgartools parsed structure
                 value_col = 'value' if 'value' in holdings_df.columns else holdings_df.columns[3]
-                total_value = holdings_df[value_col].sum()
+                
+                # SEC XML sometimes returns strings for values, preventing arithmetic. Force numeric.
+                total_value = pd.to_numeric(holdings_df[value_col], errors='coerce').fillna(0).sum()
                 
                 # As a generic proxy, return log10 of the AUM as the price metric, 
                 # and total number of unique positions as change proxy
-                import math
                 scaled_aum = math.log10(total_value + 1) if total_value > 0 else 0.0
                 num_positions = len(holdings_df)
                 

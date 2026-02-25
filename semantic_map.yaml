@@ -2209,7 +2209,7 @@ metrics:
     g: val_g
     b: val_b
   series_id: UNRATE
-- name: finnhub_SPY_170
+- name: finnhub_GOOGL_170
   source: FINNHUB
   region:
   - 250
@@ -2221,8 +2221,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SPY
-- name: finnhub_QQQ_171
+  symbol: GOOGL
+- name: finnhub_AMZN_171
   source: FINNHUB
   region:
   - 275
@@ -2234,8 +2234,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: QQQ
-- name: finnhub_DIA_172
+  symbol: AMZN
+- name: finnhub_META_172
   source: FINNHUB
   region:
   - 300
@@ -2247,8 +2247,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DIA
-- name: finnhub_IWM_173
+  symbol: META
+- name: finnhub_TSLA_173
   source: FINNHUB
   region:
   - 325
@@ -2260,8 +2260,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: IWM
-- name: finnhub_VOO_174
+  symbol: TSLA
+- name: finnhub_NVDA_174
   source: FINNHUB
   region:
   - 350
@@ -2273,8 +2273,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VOO
-- name: finnhub_VTI_175
+  symbol: NVDA
+- name: finnhub_BRK.B_175
   source: FINNHUB
   region:
   - 375
@@ -2286,8 +2286,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VTI
-- name: finnhub_EFA_176
+  symbol: BRK.B
+- name: finnhub_SPY_176
   source: FINNHUB
   region:
   - 400
@@ -2299,8 +2299,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: EFA
-- name: finnhub_VIX_177
+  symbol: SPY
+- name: finnhub_QQQ_177
   source: FINNHUB
   region:
   - 425
@@ -2312,8 +2312,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VIX
-- name: finnhub_GLD_178
+  symbol: QQQ
+- name: finnhub_DIA_178
   source: FINNHUB
   region:
   - 450
@@ -2325,8 +2325,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GLD
-- name: finnhub_SLV_179
+  symbol: DIA
+- name: finnhub_IWM_179
   source: FINNHUB
   region:
   - 475
@@ -2338,8 +2338,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SLV
-- name: finnhub_AAPL_180
+  symbol: IWM
+- name: finnhub_VOO_180
   source: FINNHUB
   region:
   - 0
@@ -2351,8 +2351,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AAPL
-- name: finnhub_MSFT_181
+  symbol: VOO
+- name: finnhub_VTI_181
   source: FINNHUB
   region:
   - 25
@@ -2364,8 +2364,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: MSFT
-- name: finnhub_GOOGL_182
+  symbol: VTI
+- name: finnhub_EFA_182
   source: FINNHUB
   region:
   - 50
@@ -2377,8 +2377,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GOOGL
-- name: finnhub_AMZN_183
+  symbol: EFA
+- name: finnhub_VIX_183
   source: FINNHUB
   region:
   - 75
@@ -2390,8 +2390,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AMZN
-- name: finnhub_META_184
+  symbol: VIX
+- name: finnhub_GLD_184
   source: FINNHUB
   region:
   - 100
@@ -2403,8 +2403,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: META
-- name: finnhub_TSLA_185
+  symbol: GLD
+- name: finnhub_SLV_185
   source: FINNHUB
   region:
   - 125
@@ -2416,8 +2416,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: TSLA
-- name: finnhub_NVDA_186
+  symbol: SLV
+- name: finnhub_USO_186
   source: FINNHUB
   region:
   - 150
@@ -2429,8 +2429,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: NVDA
-- name: finnhub_BRK.B_187
+  symbol: USO
+- name: finnhub_BNO_187
   source: FINNHUB
   region:
   - 175
@@ -2442,8 +2442,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: BRK.B
-- name: finnhub_SPY_188
+  symbol: BNO
+- name: finnhub_CPER_188
   source: FINNHUB
   region:
   - 200
@@ -2455,8 +2455,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SPY
-- name: finnhub_QQQ_189
+  symbol: CPER
+- name: finnhub_DBA_189
   source: FINNHUB
   region:
   - 225
@@ -2468,8 +2468,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: QQQ
-- name: finnhub_DIA_190
+  symbol: DBA
+- name: finnhub_URA_190
   source: FINNHUB
   region:
   - 250
@@ -2481,8 +2481,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DIA
-- name: finnhub_IWM_191
+  symbol: URA
+- name: finnhub_DBC_191
   source: FINNHUB
   region:
   - 275
@@ -2494,8 +2494,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: IWM
-- name: finnhub_VOO_192
+  symbol: DBC
+- name: finnhub_AAPL_192
   source: FINNHUB
   region:
   - 300
@@ -2507,8 +2507,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VOO
-- name: finnhub_VTI_193
+  symbol: AAPL
+- name: finnhub_MSFT_193
   source: FINNHUB
   region:
   - 325
@@ -2520,8 +2520,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VTI
-- name: finnhub_EFA_194
+  symbol: MSFT
+- name: finnhub_GOOGL_194
   source: FINNHUB
   region:
   - 350
@@ -2533,8 +2533,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: EFA
-- name: finnhub_VIX_195
+  symbol: GOOGL
+- name: finnhub_AMZN_195
   source: FINNHUB
   region:
   - 375
@@ -2546,8 +2546,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VIX
-- name: finnhub_GLD_196
+  symbol: AMZN
+- name: finnhub_META_196
   source: FINNHUB
   region:
   - 400
@@ -2559,8 +2559,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GLD
-- name: finnhub_SLV_197
+  symbol: META
+- name: finnhub_TSLA_197
   source: FINNHUB
   region:
   - 425
@@ -2572,8 +2572,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SLV
-- name: finnhub_AAPL_198
+  symbol: TSLA
+- name: finnhub_NVDA_198
   source: FINNHUB
   region:
   - 450
@@ -2585,8 +2585,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AAPL
-- name: finnhub_MSFT_199
+  symbol: NVDA
+- name: finnhub_BRK.B_199
   source: FINNHUB
   region:
   - 475
@@ -2598,8 +2598,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: MSFT
-- name: finnhub_GOOGL_200
+  symbol: BRK.B
+- name: finnhub_SPY_200
   source: FINNHUB
   region:
   - 0
@@ -2611,8 +2611,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GOOGL
-- name: finnhub_AMZN_201
+  symbol: SPY
+- name: finnhub_QQQ_201
   source: FINNHUB
   region:
   - 25
@@ -2624,8 +2624,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AMZN
-- name: finnhub_META_202
+  symbol: QQQ
+- name: finnhub_DIA_202
   source: FINNHUB
   region:
   - 50
@@ -2637,8 +2637,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: META
-- name: finnhub_TSLA_203
+  symbol: DIA
+- name: finnhub_IWM_203
   source: FINNHUB
   region:
   - 75
@@ -2650,8 +2650,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: TSLA
-- name: finnhub_NVDA_204
+  symbol: IWM
+- name: finnhub_VOO_204
   source: FINNHUB
   region:
   - 100
@@ -2663,8 +2663,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: NVDA
-- name: finnhub_BRK.B_205
+  symbol: VOO
+- name: finnhub_VTI_205
   source: FINNHUB
   region:
   - 125
@@ -2676,8 +2676,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: BRK.B
-- name: finnhub_SPY_206
+  symbol: VTI
+- name: finnhub_EFA_206
   source: FINNHUB
   region:
   - 150
@@ -2689,8 +2689,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SPY
-- name: finnhub_QQQ_207
+  symbol: EFA
+- name: finnhub_VIX_207
   source: FINNHUB
   region:
   - 175
@@ -2702,8 +2702,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: QQQ
-- name: finnhub_DIA_208
+  symbol: VIX
+- name: finnhub_GLD_208
   source: FINNHUB
   region:
   - 200
@@ -2715,8 +2715,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DIA
-- name: finnhub_IWM_209
+  symbol: GLD
+- name: finnhub_SLV_209
   source: FINNHUB
   region:
   - 225
@@ -2728,7 +2728,7 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: IWM
+  symbol: SLV
 - name: coingecko_bitcoin_210
   source: COINGECKO
   region:
@@ -3369,7 +3369,7 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-- name: sec_edgar_aapl_260
+- name: sec_edgar_bridgewater_260
   source: SEC_EDGAR
   region:
   - 0
@@ -3381,8 +3381,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_261
+  cik: '1350694'
+- name: sec_edgar_renaissance_261
   source: SEC_EDGAR
   region:
   - 25
@@ -3394,8 +3394,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_262
+  cik: '1037389'
+- name: sec_edgar_citadel_262
   source: SEC_EDGAR
   region:
   - 50
@@ -3407,8 +3407,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_263
+  cik: '1423053'
+- name: sec_edgar_twosigma_263
   source: SEC_EDGAR
   region:
   - 75
@@ -3420,8 +3420,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_264
+  cik: '1178128'
+- name: sec_edgar_millennium_264
   source: SEC_EDGAR
   region:
   - 100
@@ -3433,7 +3433,7 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
+  cik: '1273087'
 - name: sec_edgar_aapl_265
   source: SEC_EDGAR
   region:
@@ -3447,7 +3447,7 @@ metrics:
     g: val_g
     b: val_b
   cik: 0000320193
-- name: sec_edgar_aapl_266
+- name: sec_edgar_berkshire_266
   source: SEC_EDGAR
   region:
   - 150
@@ -3459,8 +3459,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_267
+  cik: '1067983'
+- name: sec_edgar_bridgewater_267
   source: SEC_EDGAR
   region:
   - 175
@@ -3472,8 +3472,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_268
+  cik: '1350694'
+- name: sec_edgar_renaissance_268
   source: SEC_EDGAR
   region:
   - 200
@@ -3485,8 +3485,8 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
-- name: sec_edgar_aapl_269
+  cik: '1037389'
+- name: sec_edgar_citadel_269
   source: SEC_EDGAR
   region:
   - 225
@@ -3498,7 +3498,7 @@ metrics:
     r: mock_val
     g: val_g
     b: val_b
-  cik: 0000320193
+  cik: '1423053'
 - name: alphavantage_IBM_270
   source: ALPHAVANTAGE
   region:
@@ -4060,7 +4060,7 @@ metrics:
     g: value
     b: val_g
   series_id: STLFSI4
-- name: finnhub_derived_NVDA_OBV_312
+- name: finnhub_derived_AAPL_OBV_312
   source: FINNHUB
   region:
   - 300
@@ -4072,7 +4072,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: NVDA
+  symbol: AAPL
 - name: coingecko_derived_chainlink_MFI_313
   source: COINGECKO
   region:
@@ -4111,7 +4111,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_FEAR_GREED_316
+- name: sec_edgar_derived_1350694_FEAR_GREED_316
   source: SEC_EDGAR
   region:
   - 400
@@ -4123,7 +4123,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1350694'
 - name: alphavantage_derived_BABA_BTC_LAG_CORRELATION_317
   source: ALPHAVANTAGE
   region:
@@ -4189,7 +4189,7 @@ metrics:
     g: value
     b: val_g
   series_id: INTDSRUSM193N
-- name: finnhub_derived_GLD_BOLL_322
+- name: finnhub_derived_DIA_BOLL_322
   source: FINNHUB
   region:
   - 50
@@ -4201,7 +4201,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: GLD
+  symbol: DIA
 - name: coingecko_derived_cardano_EMA_323
   source: COINGECKO
   region:
@@ -4240,7 +4240,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_ATR_326
+- name: sec_edgar_derived_1178128_ATR_326
   source: SEC_EDGAR
   region:
   - 150
@@ -4252,7 +4252,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1178128'
 - name: alphavantage_derived_IWM_VWAP_327
   source: ALPHAVANTAGE
   region:
@@ -4318,7 +4318,7 @@ metrics:
     g: value
     b: val_g
   series_id: PAYEMS
-- name: finnhub_derived_SPY_FEAR_GREED_332
+- name: finnhub_derived_CPER_FEAR_GREED_332
   source: FINNHUB
   region:
   - 300
@@ -4330,7 +4330,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SPY
+  symbol: CPER
 - name: coingecko_derived_binancecoin_BTC_LAG_CORRELATION_333
   source: COINGECKO
   region:
@@ -4369,7 +4369,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_RSI_336
+- name: sec_edgar_derived_1067983_RSI_336
   source: SEC_EDGAR
   region:
   - 400
@@ -4381,7 +4381,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1067983'
 - name: alphavantage_derived_PG_MACD_337
   source: ALPHAVANTAGE
   region:
@@ -4447,7 +4447,7 @@ metrics:
     g: value
     b: val_g
   series_id: WALCL
-- name: finnhub_derived_AAPL_ATR_342
+- name: finnhub_derived_NVDA_ATR_342
   source: FINNHUB
   region:
   - 50
@@ -4459,7 +4459,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: AAPL
+  symbol: NVDA
 - name: coingecko_derived_chainlink_VWAP_343
   source: COINGECKO
   region:
@@ -4498,7 +4498,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_SENTIMENT_SCORE_346
+- name: sec_edgar_derived_1423053_SENTIMENT_SCORE_346
   source: SEC_EDGAR
   region:
   - 150
@@ -4510,7 +4510,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1423053'
 - name: alphavantage_derived_BABA_TRENDS_MOMENTUM_347
   source: ALPHAVANTAGE
   region:
@@ -4576,7 +4576,7 @@ metrics:
     g: value
     b: val_g
   series_id: DGS10
-- name: finnhub_derived_DIA_RSI_352
+- name: finnhub_derived_GLD_RSI_352
   source: FINNHUB
   region:
   - 300
@@ -4588,7 +4588,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: DIA
+  symbol: GLD
 - name: coingecko_derived_cardano_MACD_353
   source: COINGECKO
   region:
@@ -4756,7 +4756,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_ARB_SPREAD_366
+- name: sec_edgar_derived_1037389_ARB_SPREAD_366
   source: SEC_EDGAR
   region:
   - 150
@@ -4768,7 +4768,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1037389'
 - name: alphavantage_derived_PG_BTC_VOL_RATIO_367
   source: ALPHAVANTAGE
   region:
@@ -4885,7 +4885,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_OBV_376
+- name: sec_edgar_derived_1273087_OBV_376
   source: SEC_EDGAR
   region:
   - 400
@@ -4897,7 +4897,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1273087'
 - name: alphavantage_derived_BABA_MFI_377
   source: ALPHAVANTAGE
   region:
@@ -4963,7 +4963,7 @@ metrics:
     g: value
     b: val_g
   series_id: INTDSRUSM193N
-- name: finnhub_derived_META_ARB_SPREAD_382
+- name: finnhub_derived_URA_ARB_SPREAD_382
   source: FINNHUB
   region:
   - 50
@@ -4975,7 +4975,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: META
+  symbol: URA
 - name: coingecko_derived_cardano_BTC_VOL_RATIO_383
   source: COINGECKO
   region:
@@ -5014,7 +5014,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_BOLL_386
+- name: sec_edgar_derived_1350694_BOLL_386
   source: SEC_EDGAR
   region:
   - 150
@@ -5026,7 +5026,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1350694'
 - name: alphavantage_derived_IWM_EMA_387
   source: ALPHAVANTAGE
   region:
@@ -5092,7 +5092,7 @@ metrics:
     g: value
     b: val_g
   series_id: PAYEMS
-- name: finnhub_derived_EFA_OBV_392
+- name: finnhub_derived_SPY_OBV_392
   source: FINNHUB
   region:
   - 300
@@ -5104,7 +5104,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: EFA
+  symbol: SPY
 - name: coingecko_derived_binancecoin_MFI_393
   source: COINGECKO
   region:
@@ -5143,7 +5143,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_0000320193_FEAR_GREED_396
+- name: sec_edgar_derived_1178128_FEAR_GREED_396
   source: SEC_EDGAR
   region:
   - 400
@@ -5155,7 +5155,7 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: 0000320193
+  cik: '1178128'
 - name: alphavantage_derived_PG_BTC_LAG_CORRELATION_397
   source: ALPHAVANTAGE
   region:

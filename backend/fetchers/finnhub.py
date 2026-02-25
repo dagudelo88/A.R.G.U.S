@@ -26,5 +26,9 @@ class FinnhubFetcher(BaseFetcher):
         
         return {
             "price": float(c_val) if c_val is not None else 0.0,
-            "change": float(dp_val) if dp_val is not None else 0.0
+            "change": float(dp_val) if dp_val is not None else 0.0,
+            "open": float(data.get("o", 0.0)),
+            "high": float(data.get("h", 0.0)),
+            "low": float(data.get("l", 0.0)),
+            "close": float(c_val) if c_val is not None else 0.0
         }

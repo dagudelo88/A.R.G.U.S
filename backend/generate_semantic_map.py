@@ -8,7 +8,8 @@ def generate_map():
     # Added G20 interest rates, sentiment proxies, and global macro trackers
     fred_series = ["CPIAUCSL", "UNRATE", "FEDFUNDS", "DGS10", "M2SL", "WALCL", "GDP", "PAYEMS", "IR3TIB01EZQ156N", "INTDSRUSM193N", "VIXCLS", "STLFSI4"]
     # Added core ETFs: SPY (S&P500), QQQ (Nasdaq), DIA (Dow), IWM (Russell), VOO, VTI, EFA (Global), GLD (Gold)
-    finnhub_symbols = ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA", "BRK.B", "SPY", "QQQ", "DIA", "IWM", "VOO", "VTI", "EFA", "VIX", "GLD", "SLV"]
+    # Added core Commodities requested by user: USO, BNO, CPER, DBA, URA, DBC
+    finnhub_symbols = ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA", "BRK.B", "SPY", "QQQ", "DIA", "IWM", "VOO", "VTI", "EFA", "VIX", "GLD", "SLV", "USO", "BNO", "CPER", "DBA", "URA", "DBC"]
     
     coingecko_ids = ["bitcoin", "ethereum", "tether", "binancecoin", "solana", "ripple", "usdc", "staked-ether", "cardano", "avalanche-2", "dogecoin", "polkadot", "tron", "chainlink", "polygon-ecosystem-token"]
     coinmarketcap_symbols = ["BTC", "ETH", "USDT", "BNB", "SOL", "USDC", "XRP", "ADA", "DOGE", "AVAX"]

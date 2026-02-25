@@ -1,7 +1,7 @@
 import React from 'react';
 import { Settings as SettingsIcon } from 'lucide-react';
 import ConfigModal from './components/ConfigModal';
-import LiveGrid from './components/LiveGrid';
+import SemanticMapDisplay from './components/SemanticMapDisplay';
 import ExportAccordion from './components/ExportAccordion';
 
 function App() {
@@ -10,6 +10,8 @@ function App() {
   const [runtime, setRuntime] = React.useState(0);
   const [skipError, setSkipError] = React.useState<string | null>(null);
   const [currentConfig, setCurrentConfig] = React.useState<any>(null);
+  const [dashboardStatuses, setDashboardStatuses] = React.useState<Record<string, any>>({});
+  const [isPolling, setIsPolling] = React.useState(false);
 
   React.useEffect(() => {
     fetch('http://localhost:8000/api/config')
@@ -31,21 +33,55 @@ function App() {
     }).catch(console.error);
   };
 
+  const pollMapData = async () => {
+    if (isPolling) return;
+    setIsPolling(true);
+    try {
+      const res = await fetch('http://localhost:8000/api/test-config');
+      const data = await res.json();
+      if (data.status === 'success') {
+        setDashboardStatuses(data.results);
+        setSkipError(null);
+      } else {
+        setSkipError(data.message || 'Data fetch failed');
+      }
+    } catch (err: any) {
+      setSkipError(err.message || 'Connection Refused');
+    } finally {
+      setIsPolling(false);
+    }
+  };
+
   React.useEffect(() => {
     let timer: number;
+    let pollTimer: number;
+
     if (isActive) {
       fetch('http://localhost:8000/api/pipeline/start', { method: 'POST' }).catch(console.error);
+
+      // Perform initial poll immediately
+      pollMapData();
+
+      // Setup 1-second system clock timer
       timer = window.setInterval(() => {
         setRuntime(prev => prev + 1);
       }, 1000);
+
+      // Setup polling timer based on config interval
+      const intervalMs = (currentConfig?.interval_seconds || 10) * 1000;
+      pollTimer = window.setInterval(() => {
+        pollMapData();
+      }, intervalMs);
+
     } else {
       fetch('http://localhost:8000/api/pipeline/stop', { method: 'POST' }).catch(console.error);
     }
 
     return () => {
       if (timer) clearInterval(timer);
+      if (pollTimer) clearInterval(pollTimer);
     };
-  }, [isActive]);
+  }, [isActive, currentConfig?.interval_seconds]);
 
   const formatTime = (secs: number) => {
     const h = Math.floor(secs / 3600).toString().padStart(2, '0');
@@ -83,13 +119,9 @@ function App() {
 
       <div className="flex flex-1 overflow-hidden p-6 gap-6">
         {/* Main Grid Area */}
-        <main className="flex-1 flex flex-col max-w-5xl mx-auto">
-          <div className={`flex-1 flex items-center justify-center p-4 bg-argus-panel border ${skipError ? 'border-argus-alert/50' : 'border-gray-800'} rounded transition-colors duration-300`}>
-            <LiveGrid
-              isActive={isActive}
-              onSnapshotSkipped={(err) => setSkipError(err)}
-              onSnapshotSuccess={() => setSkipError(null)}
-            />
+        <main className="flex-1 flex flex-col h-full overflow-hidden">
+          <div className={`flex-1 flex p-4 bg-argus-panel border ${skipError ? 'border-argus-alert/50' : 'border-gray-800'} rounded transition-colors duration-300 overflow-hidden`}>
+            <SemanticMapDisplay testStatuses={dashboardStatuses} layout="horizontal" />
           </div>
           <ExportAccordion />
         </main>

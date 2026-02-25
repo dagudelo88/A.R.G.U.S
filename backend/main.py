@@ -54,6 +54,7 @@ def update_config(config: ConfigModel):
 class ConnectionTestModel(BaseModel):
     source: str
     api_key: str
+    allow_mock: bool = False
 
 import yaml
 
@@ -61,22 +62,23 @@ import yaml
 async def test_api_connection(data: ConnectionTestModel):
     source = data.source.upper()
     key = data.api_key
+    allow_mock = data.allow_mock
     
-    if not key and source != "BINANCE":
+    if not allow_mock and not key and source not in ["BINANCE", "ECB"]:
         return {"status": "error", "error": "API Key is empty"}
         
     try:
         # 1. Base API Key String check constraints
         key_valid = False
-        if source == "BINANCE": key_valid = True
+        if source in ["BINANCE", "ECB"]: key_valid = True
         elif source == "FRED" and len(key) == 32: key_valid = True
         elif source == "FINNHUB" and len(key) > 5: key_valid = True
         elif source == "COINGECKO" and len(key) >= 20: key_valid = True
         elif source == "WHALEALERT" and len(key) > 5: key_valid = True
         elif source == "SEC_EDGAR" and "@" in key and "." in key: key_valid = True
-        elif source in ["COINMARKETCAP", "ECB", "GLASSNODE", "ALPHAVANTAGE", "GOOGLE_TRENDS", "SENTIMENT"] and len(key) > 3: key_valid = True
+        elif source in ["COINMARKETCAP", "GLASSNODE", "ALPHAVANTAGE", "GOOGLE_TRENDS", "SENTIMENT"] and len(key) > 3: key_valid = True
         
-        if not key_valid:
+        if not key_valid and not allow_mock:
              return {"status": "error", "error": f"Invalid Key format for {source}"}
             
         # 2. Extract matched metrics from the Semantic layout
@@ -113,7 +115,9 @@ async def test_api_connection(data: ConnectionTestModel):
                     is_vital = m.get("vital", False)
                     parts = name.split("_")
                     
-                    if source == "BINANCE":
+                    if not key_valid:
+                        fetchers.append(MockFetcher(name, is_vital, 0.0))
+                    elif source == "BINANCE":
                         symbol = m.get("symbol", parts[1] if len(parts) > 1 else "BTCUSDT")
                         fetchers.append(BinanceFetcher(name, is_vital, symbol, key))
                     elif source == "FRED":
@@ -209,12 +213,22 @@ async def test_api_connection(data: ConnectionTestModel):
                         val_str = f"Error: {res.get('error', 'Unknown')}"
                         hex_color = "#ffaa00"
                         
-                    mapped_metrics.append({
+                    metric_payload = {
                         "label": f"{name}{vital}: {val_str}",
                         "region": coords,
                         "color": hex_color,
                         "trend": trend
-                    })
+                    }
+                    
+                    if res.get("status") == "success" and isinstance(res.get("data", {}), dict) and "open" in res.get("data", {}):
+                        metric_payload["ohlc"] = {
+                            "open": res.get("data").get("open", 0.0),
+                            "high": res.get("data").get("high", 0.0),
+                            "low": res.get("data").get("low", 0.0),
+                            "close": res.get("data").get("close", res.get("data").get("price", 0.0))
+                        }
+                        
+                    mapped_metrics.append(metric_payload)
 
         status_msg = f"Operational ({len(mapped_metrics)} targets mapped)"
         if len(mapped_metrics) == 0:
@@ -228,6 +242,34 @@ async def test_api_connection(data: ConnectionTestModel):
             
     except Exception as e:
         return {"status": "error", "error": str(e)}
+
+@app.get("/api/test-config")
+async def get_test_config():
+    config = load_config()
+    api_conns = config.get("api_connections", {})
+    
+    sources = ["BINANCE", "FRED", "FINNHUB", "COINGECKO", "COINMARKETCAP", "WHALEALERT", "SEC_EDGAR", "ALPHAVANTAGE", "ECB", "GLASSNODE", "GOOGLE_TRENDS", "SENTIMENT"]
+    
+    tasks = []
+    for source in sources:
+        key = api_conns.get(source, "")
+        if not key and source == "SEC_EDGAR":
+            key = "argus_system@example.com"
+        req = ConnectionTestModel(source=source, api_key=key, allow_mock=True)
+        tasks.append(test_api_connection(req))
+            
+    results = await asyncio.gather(*tasks)
+    
+    all_metrics = []
+    for res in results:
+        if isinstance(res, dict) and res.get("status") == "success":
+            all_metrics.extend(res.get("metrics", []))
+            
+    return {
+        "status": "success",
+        "message": f"Operational ({len(all_metrics)} targets mapped)",
+        "metrics": all_metrics
+    }
 
 @app.get("/api/browse")
 def browse_directory(path: str = ""):
