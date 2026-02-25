@@ -8,15 +8,43 @@ function App() {
   const [isSettingsOpen, setIsSettingsOpen] = React.useState(false);
   const [isActive, setIsActive] = React.useState(false);
   const [runtime, setRuntime] = React.useState(0);
+  const [skipError, setSkipError] = React.useState<string | null>(null);
+  const [currentConfig, setCurrentConfig] = React.useState<any>(null);
+
+  React.useEffect(() => {
+    fetch('http://localhost:8000/api/config')
+      .then(r => r.json())
+      .then(data => setCurrentConfig(data))
+      .catch(console.error);
+  }, [isSettingsOpen]); // Refetch when settings close
+
+  const handleIntervalChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    if (!currentConfig) return;
+    const newInterval = parseFloat(e.target.value);
+    const updated = { ...currentConfig, interval_seconds: newInterval };
+    setCurrentConfig(updated);
+
+    fetch('http://localhost:8000/api/config', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(updated)
+    }).catch(console.error);
+  };
 
   React.useEffect(() => {
     let timer: number;
     if (isActive) {
+      fetch('http://localhost:8000/api/pipeline/start', { method: 'POST' }).catch(console.error);
       timer = window.setInterval(() => {
         setRuntime(prev => prev + 1);
       }, 1000);
+    } else {
+      fetch('http://localhost:8000/api/pipeline/stop', { method: 'POST' }).catch(console.error);
     }
-    return () => clearInterval(timer);
+
+    return () => {
+      if (timer) clearInterval(timer);
+    };
   }, [isActive]);
 
   const formatTime = (secs: number) => {
@@ -27,11 +55,19 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-argus-dark text-gray-300 font-mono">
+    <div className="min-h-screen flex flex-col bg-argus-dark text-gray-300 font-mono relative overflow-hidden">
       {isSettingsOpen && <ConfigModal onClose={() => setIsSettingsOpen(false)} />}
 
+      {/* SKIPPED Banner overlay */}
+      {skipError && (
+        <div className="absolute top-0 left-0 right-0 bg-argus-alert text-black font-bold text-center py-2 z-40 animate-pulse border-b-2 border-red-900 shadow-[0_0_20px_rgba(255,0,0,0.5)] flex items-center justify-center gap-4">
+          <span className="bg-black text-argus-alert px-2 py-1 rounded text-xs">VITAL DATA OFFLINE</span>
+          {skipError.toUpperCase()}
+        </div>
+      )}
+
       {/* Top Bar */}
-      <header className="flex justify-between items-center p-4 border-b border-argus-neon shadow-[0_0_10px_rgba(0,255,65,0.2)] bg-argus-panel">
+      <header className={`flex justify-between items-center p-4 border-b ${skipError ? 'border-argus-alert shadow-[0_0_10px_rgba(255,0,0,0.2)]' : 'border-argus-neon shadow-[0_0_10px_rgba(0,255,65,0.2)]'} bg-argus-panel transition-colors duration-300`}>
         <div className="text-xl font-bold text-argus-neon">A.R.G.U.S — Argus Panoptes is Watching</div>
         <div className="flex items-center gap-6">
           <div className="text-sm">Local Time: {new Date().toLocaleTimeString()}</div>
@@ -48,8 +84,12 @@ function App() {
       <div className="flex flex-1 overflow-hidden p-6 gap-6">
         {/* Main Grid Area */}
         <main className="flex-1 flex flex-col max-w-5xl mx-auto">
-          <div className="flex-1 flex items-center justify-center p-4 bg-argus-panel border border-gray-800 rounded">
-            <LiveGrid isActive={isActive} />
+          <div className={`flex-1 flex items-center justify-center p-4 bg-argus-panel border ${skipError ? 'border-argus-alert/50' : 'border-gray-800'} rounded transition-colors duration-300`}>
+            <LiveGrid
+              isActive={isActive}
+              onSnapshotSkipped={(err) => setSkipError(err)}
+              onSnapshotSuccess={() => setSkipError(null)}
+            />
           </div>
           <ExportAccordion />
         </main>
@@ -66,7 +106,10 @@ function App() {
           </button>
 
           <button
-            onClick={() => setIsActive(false)}
+            onClick={() => {
+              setIsActive(false);
+              setSkipError(null);
+            }}
             disabled={!isActive}
             className={`font-bold py-4 mb-8 rounded transition-all text-lg
               ${!isActive ? 'bg-gray-800 text-gray-500' : 'bg-argus-alert text-white hover:glow-alert shadow-lg'}`}
@@ -78,11 +121,19 @@ function App() {
             <h3 className="text-argus-neon text-lg mb-4 border-b border-argus-neon/30 pb-2">Options</h3>
             <div className="flex justify-between items-center py-2">
               <span className="text-gray-400">Interval</span>
-              <select className="bg-argus-dark border border-gray-600 rounded px-2 py-1 outline-none text-white w-24">
-                <option>1.0s</option>
-                <option>5.0s</option>
-                <option>10.0s</option>
-                <option>60.0s</option>
+              <select
+                className="bg-argus-dark border border-gray-600 rounded px-2 py-1 outline-none text-white w-24"
+                value={currentConfig?.interval_seconds || 10}
+                onChange={handleIntervalChange}
+              >
+                <option value={10}>10.0s</option>
+                <option value={15}>15.0s</option>
+                <option value={20}>20.0s</option>
+                <option value={25}>25.0s</option>
+                <option value={30}>30.0s</option>
+                <option value={60}>1.0m</option>
+                <option value={300}>5.0m</option>
+                <option value={900}>15.0m</option>
               </select>
             </div>
             <div className="flex justify-between items-center py-2">

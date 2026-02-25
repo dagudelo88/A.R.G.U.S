@@ -70,14 +70,14 @@ def main():
     
     frontend_dir = os.path.join(root_dir, "frontend")
     
-    print("\nStarting Backend (Port 5000)...")
+    print("\nStarting Backend (Port 8000)...")
     backend_process = subprocess.Popen(
-        [sys.executable, "-m", "uvicorn", "backend.main:app", "--host", "127.0.0.1", "--port", "5000"]
+        [sys.executable, "-m", "uvicorn", "backend.main:app", "--host", "127.0.0.1", "--port", "8000"]
     )
     
-    print("Starting Frontend (Port 5173)...")
+    print("Starting Frontend (Port 5000)...")
     frontend_process = subprocess.Popen(
-        ["npm", "run", "dev"], 
+        ["npm", "run", "dev", "--", "--port", "5000"], 
         cwd=frontend_dir,
         shell=True if os.name == 'nt' else False
     )

@@ -1,0 +1,43 @@
+# A.R.G.U.S Semantic Grid Mapping (Example)
+# This file maps exactly how the 150k+ metrics are painted onto the 500x500 grid.
+# The `vital` flag dictates whether a missing metric causes an entire snapshot skip.
+# The grid uses an absolute coordinate system: [y_start, y_end, x_start, x_end].
+
+metrics:
+  # --- VITAL METRICS (Will cause full snapshot skip if missing) ---
+  - name: "btc_price_binance"
+    source: "binance"
+    region: [150, 200, 150, 200]
+    vital: true
+    rgb: {r: "price_norm", g: "funding_rate", b: "open_interest_delta"}
+
+  - name: "us_10y_yield"
+    source: "fred"
+    region: [10, 20, 10, 20]
+    vital: true
+    rgb: {r: "yield_level", g: "yield_1h_change", b: "0"}
+
+  - name: "spy_last_price"
+    source: "yfinance"
+    region: [50, 60, 50, 60]
+    vital: true
+    rgb: {r: "price_norm", g: "volume_norm", b: "rsi_14"}
+
+  # --- NON-VITAL METRICS (Will use cache and dim the region visually if missing) ---
+  - name: "google_trends_bitcoin"
+    source: "pytrends"
+    region: [400, 420, 200, 220]
+    vital: false
+    rgb: {r: "interest_over_time", g: "0", b: "0"}
+
+  - name: "arkham_whale_0x123_balance_btc"
+    source: "arkham"
+    region: [380, 385, 50, 55]
+    vital: false
+    rgb: {r: "balance_z", g: "inflow_1h", b: "label_score"}
+
+  - name: "berkshire_13f_aapl_shares"
+    source: "sec_13f"
+    region: [20, 25, 20, 25]
+    vital: false
+    rgb: {r: "position_z", g: "qoq_change", b: "portfolio_pct"}

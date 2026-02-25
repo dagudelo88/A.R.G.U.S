@@ -1,0 +1,5197 @@
+metrics:
+- name: binance_BTCUSDT_0
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 0
+  - 25
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_1
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_2
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_3
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_4
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_5
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_6
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_7
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_8
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_9
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_10
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_11
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_12
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_13
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_14
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_15
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_16
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_17
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_18
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_19
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 0
+  - 25
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_20
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 25
+  - 50
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_21
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_22
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_23
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_24
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_25
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_26
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_27
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_28
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_29
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_30
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_31
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_32
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_33
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_34
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_35
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_36
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_37
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_38
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_39
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 25
+  - 50
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_40
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 50
+  - 75
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_41
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_42
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_43
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_44
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_45
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_46
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_47
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_48
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_49
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_50
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_51
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_52
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_53
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_54
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_55
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_56
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_57
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_58
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_59
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 50
+  - 75
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_60
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 75
+  - 100
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_61
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_62
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_63
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_64
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_65
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_66
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_67
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_68
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_69
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_70
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_71
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_72
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_73
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_74
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_75
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_76
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_77
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_78
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_79
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 75
+  - 100
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_80
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 100
+  - 125
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_81
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_82
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_83
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_84
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_85
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_86
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_87
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_88
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_89
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_90
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_91
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_92
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_93
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_94
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_95
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_96
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_97
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_98
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_99
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 100
+  - 125
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_100
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 125
+  - 150
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_101
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_102
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_103
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_104
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_105
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_106
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_107
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_108
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_109
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_110
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_111
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_112
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_113
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_114
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_115
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_116
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_117
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_118
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_119
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 125
+  - 150
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_120
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 150
+  - 175
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_121
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_122
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_123
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_124
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_125
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_126
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: binance_ETHBTC_127
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHBTC
+- name: binance_BNBBTC_128
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBBTC
+- name: binance_SOLBTC_129
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLBTC
+- name: binance_XRPBTC_130
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPBTC
+- name: binance_ADABTC_131
+  source: BINANCE
+  region:
+  - 275
+  - 300
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADABTC
+- name: binance_DOGEBTC_132
+  source: BINANCE
+  region:
+  - 300
+  - 325
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEBTC
+- name: binance_LTCBTC_133
+  source: BINANCE
+  region:
+  - 325
+  - 350
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCBTC
+- name: binance_LINKBTC_134
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKBTC
+- name: binance_AVAXBTC_135
+  source: BINANCE
+  region:
+  - 375
+  - 400
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXBTC
+- name: binance_BTCEUR_136
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCEUR
+- name: binance_BTCGBP_137
+  source: BINANCE
+  region:
+  - 425
+  - 450
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCGBP
+- name: binance_BTCUSDT_138
+  source: BINANCE
+  region:
+  - 450
+  - 475
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTCUSDT
+- name: binance_ETHUSDT_139
+  source: BINANCE
+  region:
+  - 475
+  - 500
+  - 150
+  - 175
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETHUSDT
+- name: binance_BNBUSDT_140
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 175
+  - 200
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNBUSDT
+- name: binance_ADAUSDT_141
+  source: BINANCE
+  region:
+  - 25
+  - 50
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADAUSDT
+- name: binance_XRPUSDT_142
+  source: BINANCE
+  region:
+  - 50
+  - 75
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRPUSDT
+- name: binance_SOLUSDT_143
+  source: BINANCE
+  region:
+  - 75
+  - 100
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOLUSDT
+- name: binance_DOTUSDT_144
+  source: BINANCE
+  region:
+  - 100
+  - 125
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOTUSDT
+- name: binance_DOGEUSDT_145
+  source: BINANCE
+  region:
+  - 125
+  - 150
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGEUSDT
+- name: binance_LTCUSDT_146
+  source: BINANCE
+  region:
+  - 150
+  - 175
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTCUSDT
+- name: binance_MATICUSDT_147
+  source: BINANCE
+  region:
+  - 175
+  - 200
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MATICUSDT
+- name: binance_LINKUSDT_148
+  source: BINANCE
+  region:
+  - 200
+  - 225
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LINKUSDT
+- name: binance_AVAXUSDT_149
+  source: BINANCE
+  region:
+  - 225
+  - 250
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAXUSDT
+- name: fred_GDP_150
+  source: FRED
+  region:
+  - 250
+  - 275
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: GDP
+- name: fred_PAYEMS_151
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: PAYEMS
+- name: fred_IR3TIB01EZQ156N_152
+  source: FRED
+  region:
+  - 300
+  - 325
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: IR3TIB01EZQ156N
+- name: fred_INTDSRUSM193N_153
+  source: FRED
+  region:
+  - 325
+  - 350
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: INTDSRUSM193N
+- name: fred_VIXCLS_154
+  source: FRED
+  region:
+  - 350
+  - 375
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: VIXCLS
+- name: fred_STLFSI4_155
+  source: FRED
+  region:
+  - 375
+  - 400
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: STLFSI4
+- name: fred_CPIAUCSL_156
+  source: FRED
+  region:
+  - 400
+  - 425
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: CPIAUCSL
+- name: fred_UNRATE_157
+  source: FRED
+  region:
+  - 425
+  - 450
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: UNRATE
+- name: fred_FEDFUNDS_158
+  source: FRED
+  region:
+  - 450
+  - 475
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: FEDFUNDS
+- name: fred_DGS10_159
+  source: FRED
+  region:
+  - 475
+  - 500
+  - 175
+  - 200
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: DGS10
+- name: fred_M2SL_160
+  source: FRED
+  region:
+  - 0
+  - 25
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: M2SL
+- name: fred_WALCL_161
+  source: FRED
+  region:
+  - 25
+  - 50
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: WALCL
+- name: fred_GDP_162
+  source: FRED
+  region:
+  - 50
+  - 75
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: GDP
+- name: fred_PAYEMS_163
+  source: FRED
+  region:
+  - 75
+  - 100
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: PAYEMS
+- name: fred_IR3TIB01EZQ156N_164
+  source: FRED
+  region:
+  - 100
+  - 125
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: IR3TIB01EZQ156N
+- name: fred_INTDSRUSM193N_165
+  source: FRED
+  region:
+  - 125
+  - 150
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: INTDSRUSM193N
+- name: fred_VIXCLS_166
+  source: FRED
+  region:
+  - 150
+  - 175
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: VIXCLS
+- name: fred_STLFSI4_167
+  source: FRED
+  region:
+  - 175
+  - 200
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: STLFSI4
+- name: fred_CPIAUCSL_168
+  source: FRED
+  region:
+  - 200
+  - 225
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: CPIAUCSL
+- name: fred_UNRATE_169
+  source: FRED
+  region:
+  - 225
+  - 250
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: value
+    g: val_g
+    b: val_b
+  series_id: UNRATE
+- name: finnhub_SPY_170
+  source: FINNHUB
+  region:
+  - 250
+  - 275
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SPY
+- name: finnhub_QQQ_171
+  source: FINNHUB
+  region:
+  - 275
+  - 300
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: QQQ
+- name: finnhub_DIA_172
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DIA
+- name: finnhub_IWM_173
+  source: FINNHUB
+  region:
+  - 325
+  - 350
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: IWM
+- name: finnhub_VOO_174
+  source: FINNHUB
+  region:
+  - 350
+  - 375
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VOO
+- name: finnhub_VTI_175
+  source: FINNHUB
+  region:
+  - 375
+  - 400
+  - 200
+  - 225
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VTI
+- name: finnhub_EFA_176
+  source: FINNHUB
+  region:
+  - 400
+  - 425
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: EFA
+- name: finnhub_VIX_177
+  source: FINNHUB
+  region:
+  - 425
+  - 450
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VIX
+- name: finnhub_GLD_178
+  source: FINNHUB
+  region:
+  - 450
+  - 475
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GLD
+- name: finnhub_SLV_179
+  source: FINNHUB
+  region:
+  - 475
+  - 500
+  - 200
+  - 225
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SLV
+- name: finnhub_AAPL_180
+  source: FINNHUB
+  region:
+  - 0
+  - 25
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AAPL
+- name: finnhub_MSFT_181
+  source: FINNHUB
+  region:
+  - 25
+  - 50
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MSFT
+- name: finnhub_GOOGL_182
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GOOGL
+- name: finnhub_AMZN_183
+  source: FINNHUB
+  region:
+  - 75
+  - 100
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AMZN
+- name: finnhub_META_184
+  source: FINNHUB
+  region:
+  - 100
+  - 125
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: META
+- name: finnhub_TSLA_185
+  source: FINNHUB
+  region:
+  - 125
+  - 150
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: TSLA
+- name: finnhub_NVDA_186
+  source: FINNHUB
+  region:
+  - 150
+  - 175
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: NVDA
+- name: finnhub_BRK.B_187
+  source: FINNHUB
+  region:
+  - 175
+  - 200
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BRK.B
+- name: finnhub_SPY_188
+  source: FINNHUB
+  region:
+  - 200
+  - 225
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SPY
+- name: finnhub_QQQ_189
+  source: FINNHUB
+  region:
+  - 225
+  - 250
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: QQQ
+- name: finnhub_DIA_190
+  source: FINNHUB
+  region:
+  - 250
+  - 275
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DIA
+- name: finnhub_IWM_191
+  source: FINNHUB
+  region:
+  - 275
+  - 300
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: IWM
+- name: finnhub_VOO_192
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VOO
+- name: finnhub_VTI_193
+  source: FINNHUB
+  region:
+  - 325
+  - 350
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VTI
+- name: finnhub_EFA_194
+  source: FINNHUB
+  region:
+  - 350
+  - 375
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: EFA
+- name: finnhub_VIX_195
+  source: FINNHUB
+  region:
+  - 375
+  - 400
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: VIX
+- name: finnhub_GLD_196
+  source: FINNHUB
+  region:
+  - 400
+  - 425
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GLD
+- name: finnhub_SLV_197
+  source: FINNHUB
+  region:
+  - 425
+  - 450
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SLV
+- name: finnhub_AAPL_198
+  source: FINNHUB
+  region:
+  - 450
+  - 475
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AAPL
+- name: finnhub_MSFT_199
+  source: FINNHUB
+  region:
+  - 475
+  - 500
+  - 225
+  - 250
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MSFT
+- name: finnhub_GOOGL_200
+  source: FINNHUB
+  region:
+  - 0
+  - 25
+  - 250
+  - 275
+  vital: true
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GOOGL
+- name: finnhub_AMZN_201
+  source: FINNHUB
+  region:
+  - 25
+  - 50
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AMZN
+- name: finnhub_META_202
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: META
+- name: finnhub_TSLA_203
+  source: FINNHUB
+  region:
+  - 75
+  - 100
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: TSLA
+- name: finnhub_NVDA_204
+  source: FINNHUB
+  region:
+  - 100
+  - 125
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: NVDA
+- name: finnhub_BRK.B_205
+  source: FINNHUB
+  region:
+  - 125
+  - 150
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BRK.B
+- name: finnhub_SPY_206
+  source: FINNHUB
+  region:
+  - 150
+  - 175
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SPY
+- name: finnhub_QQQ_207
+  source: FINNHUB
+  region:
+  - 175
+  - 200
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: QQQ
+- name: finnhub_DIA_208
+  source: FINNHUB
+  region:
+  - 200
+  - 225
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DIA
+- name: finnhub_IWM_209
+  source: FINNHUB
+  region:
+  - 225
+  - 250
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: IWM
+- name: coingecko_bitcoin_210
+  source: COINGECKO
+  region:
+  - 250
+  - 275
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: bitcoin
+- name: coingecko_ethereum_211
+  source: COINGECKO
+  region:
+  - 275
+  - 300
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: ethereum
+- name: coingecko_tether_212
+  source: COINGECKO
+  region:
+  - 300
+  - 325
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: tether
+- name: coingecko_binancecoin_213
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: binancecoin
+- name: coingecko_solana_214
+  source: COINGECKO
+  region:
+  - 350
+  - 375
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: solana
+- name: coingecko_ripple_215
+  source: COINGECKO
+  region:
+  - 375
+  - 400
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: ripple
+- name: coingecko_usdc_216
+  source: COINGECKO
+  region:
+  - 400
+  - 425
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: usdc
+- name: coingecko_staked-ether_217
+  source: COINGECKO
+  region:
+  - 425
+  - 450
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: staked-ether
+- name: coingecko_cardano_218
+  source: COINGECKO
+  region:
+  - 450
+  - 475
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: cardano
+- name: coingecko_avalanche-2_219
+  source: COINGECKO
+  region:
+  - 475
+  - 500
+  - 250
+  - 275
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: avalanche-2
+- name: coingecko_dogecoin_220
+  source: COINGECKO
+  region:
+  - 0
+  - 25
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: dogecoin
+- name: coingecko_polkadot_221
+  source: COINGECKO
+  region:
+  - 25
+  - 50
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: polkadot
+- name: coingecko_tron_222
+  source: COINGECKO
+  region:
+  - 50
+  - 75
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: tron
+- name: coingecko_chainlink_223
+  source: COINGECKO
+  region:
+  - 75
+  - 100
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: chainlink
+- name: coingecko_polygon-ecosystem-token_224
+  source: COINGECKO
+  region:
+  - 100
+  - 125
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: polygon-ecosystem-token
+- name: coingecko_bitcoin_225
+  source: COINGECKO
+  region:
+  - 125
+  - 150
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: bitcoin
+- name: coingecko_ethereum_226
+  source: COINGECKO
+  region:
+  - 150
+  - 175
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: ethereum
+- name: coingecko_tether_227
+  source: COINGECKO
+  region:
+  - 175
+  - 200
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: tether
+- name: coingecko_binancecoin_228
+  source: COINGECKO
+  region:
+  - 200
+  - 225
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: binancecoin
+- name: coingecko_solana_229
+  source: COINGECKO
+  region:
+  - 225
+  - 250
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  coin_id: solana
+- name: coinmarketcap_BTC_230
+  source: COINMARKETCAP
+  region:
+  - 250
+  - 275
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTC
+- name: coinmarketcap_ETH_231
+  source: COINMARKETCAP
+  region:
+  - 275
+  - 300
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETH
+- name: coinmarketcap_USDT_232
+  source: COINMARKETCAP
+  region:
+  - 300
+  - 325
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USDT
+- name: coinmarketcap_BNB_233
+  source: COINMARKETCAP
+  region:
+  - 325
+  - 350
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNB
+- name: coinmarketcap_SOL_234
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOL
+- name: coinmarketcap_USDC_235
+  source: COINMARKETCAP
+  region:
+  - 375
+  - 400
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USDC
+- name: coinmarketcap_XRP_236
+  source: COINMARKETCAP
+  region:
+  - 400
+  - 425
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRP
+- name: coinmarketcap_ADA_237
+  source: COINMARKETCAP
+  region:
+  - 425
+  - 450
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADA
+- name: coinmarketcap_DOGE_238
+  source: COINMARKETCAP
+  region:
+  - 450
+  - 475
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGE
+- name: coinmarketcap_AVAX_239
+  source: COINMARKETCAP
+  region:
+  - 475
+  - 500
+  - 275
+  - 300
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAX
+- name: coinmarketcap_BTC_240
+  source: COINMARKETCAP
+  region:
+  - 0
+  - 25
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTC
+- name: coinmarketcap_ETH_241
+  source: COINMARKETCAP
+  region:
+  - 25
+  - 50
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETH
+- name: coinmarketcap_USDT_242
+  source: COINMARKETCAP
+  region:
+  - 50
+  - 75
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USDT
+- name: coinmarketcap_BNB_243
+  source: COINMARKETCAP
+  region:
+  - 75
+  - 100
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BNB
+- name: coinmarketcap_SOL_244
+  source: COINMARKETCAP
+  region:
+  - 100
+  - 125
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SOL
+- name: coinmarketcap_USDC_245
+  source: COINMARKETCAP
+  region:
+  - 125
+  - 150
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USDC
+- name: coinmarketcap_XRP_246
+  source: COINMARKETCAP
+  region:
+  - 150
+  - 175
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: XRP
+- name: coinmarketcap_ADA_247
+  source: COINMARKETCAP
+  region:
+  - 175
+  - 200
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ADA
+- name: coinmarketcap_DOGE_248
+  source: COINMARKETCAP
+  region:
+  - 200
+  - 225
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DOGE
+- name: coinmarketcap_AVAX_249
+  source: COINMARKETCAP
+  region:
+  - 225
+  - 250
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: AVAX
+- name: whale_alert_250
+  source: WHALEALERT
+  region:
+  - 250
+  - 275
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_251
+  source: WHALEALERT
+  region:
+  - 275
+  - 300
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_252
+  source: WHALEALERT
+  region:
+  - 300
+  - 325
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_253
+  source: WHALEALERT
+  region:
+  - 325
+  - 350
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_254
+  source: WHALEALERT
+  region:
+  - 350
+  - 375
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_255
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_256
+  source: WHALEALERT
+  region:
+  - 400
+  - 425
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_257
+  source: WHALEALERT
+  region:
+  - 425
+  - 450
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_258
+  source: WHALEALERT
+  region:
+  - 450
+  - 475
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: whale_alert_259
+  source: WHALEALERT
+  region:
+  - 475
+  - 500
+  - 300
+  - 325
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+- name: sec_edgar_aapl_260
+  source: SEC_EDGAR
+  region:
+  - 0
+  - 25
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_261
+  source: SEC_EDGAR
+  region:
+  - 25
+  - 50
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_262
+  source: SEC_EDGAR
+  region:
+  - 50
+  - 75
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_263
+  source: SEC_EDGAR
+  region:
+  - 75
+  - 100
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_264
+  source: SEC_EDGAR
+  region:
+  - 100
+  - 125
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_265
+  source: SEC_EDGAR
+  region:
+  - 125
+  - 150
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_266
+  source: SEC_EDGAR
+  region:
+  - 150
+  - 175
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_267
+  source: SEC_EDGAR
+  region:
+  - 175
+  - 200
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_268
+  source: SEC_EDGAR
+  region:
+  - 200
+  - 225
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: sec_edgar_aapl_269
+  source: SEC_EDGAR
+  region:
+  - 225
+  - 250
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: mock_val
+    g: val_g
+    b: val_b
+  cik: 0000320193
+- name: alphavantage_IBM_270
+  source: ALPHAVANTAGE
+  region:
+  - 250
+  - 275
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: IBM
+- name: alphavantage_MSFT_271
+  source: ALPHAVANTAGE
+  region:
+  - 275
+  - 300
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: MSFT
+- name: alphavantage_BABA_272
+  source: ALPHAVANTAGE
+  region:
+  - 300
+  - 325
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BABA
+- name: alphavantage_TSM_273
+  source: ALPHAVANTAGE
+  region:
+  - 325
+  - 350
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: TSM
+- name: alphavantage_JPM_274
+  source: ALPHAVANTAGE
+  region:
+  - 350
+  - 375
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: JPM
+- name: alphavantage_DIS_275
+  source: ALPHAVANTAGE
+  region:
+  - 375
+  - 400
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DIS
+- name: alphavantage_HD_276
+  source: ALPHAVANTAGE
+  region:
+  - 400
+  - 425
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: HD
+- name: alphavantage_PG_277
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: PG
+- name: alphavantage_V_278
+  source: ALPHAVANTAGE
+  region:
+  - 450
+  - 475
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: V
+- name: alphavantage_UNH_279
+  source: ALPHAVANTAGE
+  region:
+  - 475
+  - 500
+  - 325
+  - 350
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: UNH
+- name: ecb_USD_280
+  source: ECB
+  region:
+  - 0
+  - 25
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USD
+- name: ecb_JPY_281
+  source: ECB
+  region:
+  - 25
+  - 50
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: JPY
+- name: ecb_BGN_282
+  source: ECB
+  region:
+  - 50
+  - 75
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BGN
+- name: ecb_CZK_283
+  source: ECB
+  region:
+  - 75
+  - 100
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: CZK
+- name: ecb_DKK_284
+  source: ECB
+  region:
+  - 100
+  - 125
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: DKK
+- name: ecb_GBP_285
+  source: ECB
+  region:
+  - 125
+  - 150
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GBP
+- name: ecb_HUF_286
+  source: ECB
+  region:
+  - 150
+  - 175
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: HUF
+- name: ecb_PLN_287
+  source: ECB
+  region:
+  - 175
+  - 200
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: PLN
+- name: ecb_RON_288
+  source: ECB
+  region:
+  - 200
+  - 225
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: RON
+- name: ecb_SEK_289
+  source: ECB
+  region:
+  - 225
+  - 250
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SEK
+- name: glassnode_BTC_290
+  source: GLASSNODE
+  region:
+  - 250
+  - 275
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTC
+- name: glassnode_ETH_291
+  source: GLASSNODE
+  region:
+  - 275
+  - 300
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETH
+- name: glassnode_LTC_292
+  source: GLASSNODE
+  region:
+  - 300
+  - 325
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: LTC
+- name: glassnode_BCH_293
+  source: GLASSNODE
+  region:
+  - 325
+  - 350
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BCH
+- name: glassnode_USDT_294
+  source: GLASSNODE
+  region:
+  - 350
+  - 375
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: USDT
+- name: google_trends_inflation_295
+  source: GOOGLE_TRENDS
+  region:
+  - 375
+  - 400
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: inflation
+  keyword: inflation
+- name: google_trends_recession_296
+  source: GOOGLE_TRENDS
+  region:
+  - 400
+  - 425
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: recession
+  keyword: recession
+- name: google_trends_ai_297
+  source: GOOGLE_TRENDS
+  region:
+  - 425
+  - 450
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ai
+  keyword: ai
+- name: google_trends_crypto_298
+  source: GOOGLE_TRENDS
+  region:
+  - 450
+  - 475
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: crypto
+  keyword: crypto
+- name: google_trends_nasdaq_299
+  source: GOOGLE_TRENDS
+  region:
+  - 475
+  - 500
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: nasdaq
+  keyword: nasdaq
+- name: google_trends_bitcoin_300
+  source: GOOGLE_TRENDS
+  region:
+  - 0
+  - 25
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: bitcoin
+  keyword: bitcoin
+- name: google_trends_inflation_301
+  source: GOOGLE_TRENDS
+  region:
+  - 25
+  - 50
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: inflation
+  keyword: inflation
+- name: google_trends_recession_302
+  source: GOOGLE_TRENDS
+  region:
+  - 50
+  - 75
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: recession
+  keyword: recession
+- name: sentiment_QQQ_303
+  source: SENTIMENT
+  region:
+  - 75
+  - 100
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: QQQ
+  asset: QQQ
+- name: sentiment_GOLD_304
+  source: SENTIMENT
+  region:
+  - 100
+  - 125
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GOLD
+  asset: GOLD
+- name: sentiment_BTC_305
+  source: SENTIMENT
+  region:
+  - 125
+  - 150
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTC
+  asset: BTC
+- name: sentiment_ETH_306
+  source: SENTIMENT
+  region:
+  - 150
+  - 175
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: ETH
+  asset: ETH
+- name: sentiment_SPY_307
+  source: SENTIMENT
+  region:
+  - 175
+  - 200
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SPY
+  asset: SPY
+- name: sentiment_QQQ_308
+  source: SENTIMENT
+  region:
+  - 200
+  - 225
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: QQQ
+  asset: QQQ
+- name: sentiment_GOLD_309
+  source: SENTIMENT
+  region:
+  - 225
+  - 250
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GOLD
+  asset: GOLD
+- name: binance_derived_AVAXUSDT_ATR_310
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: AVAXUSDT
+- name: fred_derived_STLFSI4_VWAP_311
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: STLFSI4
+- name: finnhub_derived_NVDA_OBV_312
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: NVDA
+- name: coingecko_derived_chainlink_MFI_313
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: chainlink
+- name: coinmarketcap_derived_SOL_SENTIMENT_SCORE_314
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_TRENDS_MOMENTUM_315
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_FEAR_GREED_316
+  source: SEC_EDGAR
+  region:
+  - 400
+  - 425
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_BABA_BTC_LAG_CORRELATION_317
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BABA
+- name: ecb_derived_RON_ARB_SPREAD_318
+  source: ECB
+  region:
+  - 450
+  - 475
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_BTC_VOL_RATIO_319
+  source: GLASSNODE
+  region:
+  - 475
+  - 500
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_BTCEUR_RSI_320
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BTCEUR
+- name: fred_derived_INTDSRUSM193N_MACD_321
+  source: FRED
+  region:
+  - 25
+  - 50
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: INTDSRUSM193N
+- name: finnhub_derived_GLD_BOLL_322
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: GLD
+- name: coingecko_derived_cardano_EMA_323
+  source: COINGECKO
+  region:
+  - 75
+  - 100
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: cardano
+- name: coinmarketcap_derived_SOL_SMA_324
+  source: COINMARKETCAP
+  region:
+  - 100
+  - 125
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_STOCH_325
+  source: WHALEALERT
+  region:
+  - 125
+  - 150
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_ATR_326
+  source: SEC_EDGAR
+  region:
+  - 150
+  - 175
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_IWM_VWAP_327
+  source: ALPHAVANTAGE
+  region:
+  - 175
+  - 200
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: IWM
+- name: ecb_derived_RON_OBV_328
+  source: ECB
+  region:
+  - 200
+  - 225
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_MFI_329
+  source: GLASSNODE
+  region:
+  - 225
+  - 250
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_LTCUSDT_SENTIMENT_SCORE_330
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: LTCUSDT
+- name: fred_derived_PAYEMS_TRENDS_MOMENTUM_331
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: PAYEMS
+- name: finnhub_derived_SPY_FEAR_GREED_332
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SPY
+- name: coingecko_derived_binancecoin_BTC_LAG_CORRELATION_333
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: binancecoin
+- name: coinmarketcap_derived_SOL_ARB_SPREAD_334
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_BTC_VOL_RATIO_335
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_RSI_336
+  source: SEC_EDGAR
+  region:
+  - 400
+  - 425
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_PG_MACD_337
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: PG
+- name: ecb_derived_RON_BOLL_338
+  source: ECB
+  region:
+  - 450
+  - 475
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_EMA_339
+  source: GLASSNODE
+  region:
+  - 475
+  - 500
+  - 400
+  - 425
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_LTCBTC_SMA_340
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: LTCBTC
+- name: fred_derived_WALCL_STOCH_341
+  source: FRED
+  region:
+  - 25
+  - 50
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: WALCL
+- name: finnhub_derived_AAPL_ATR_342
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: AAPL
+- name: coingecko_derived_chainlink_VWAP_343
+  source: COINGECKO
+  region:
+  - 75
+  - 100
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: chainlink
+- name: coinmarketcap_derived_SOL_OBV_344
+  source: COINMARKETCAP
+  region:
+  - 100
+  - 125
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_MFI_345
+  source: WHALEALERT
+  region:
+  - 125
+  - 150
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_SENTIMENT_SCORE_346
+  source: SEC_EDGAR
+  region:
+  - 150
+  - 175
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_BABA_TRENDS_MOMENTUM_347
+  source: ALPHAVANTAGE
+  region:
+  - 175
+  - 200
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BABA
+- name: ecb_derived_RON_FEAR_GREED_348
+  source: ECB
+  region:
+  - 200
+  - 225
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_BTC_LAG_CORRELATION_349
+  source: GLASSNODE
+  region:
+  - 225
+  - 250
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_SOLUSDT_ARB_SPREAD_350
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOLUSDT
+- name: fred_derived_DGS10_BTC_VOL_RATIO_351
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: DGS10
+- name: finnhub_derived_DIA_RSI_352
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: DIA
+- name: coingecko_derived_cardano_MACD_353
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: cardano
+- name: coinmarketcap_derived_SOL_BOLL_354
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_EMA_355
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_SMA_356
+  source: SEC_EDGAR
+  region:
+  - 400
+  - 425
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_IWM_STOCH_357
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: IWM
+- name: ecb_derived_RON_ATR_358
+  source: ECB
+  region:
+  - 450
+  - 475
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_VWAP_359
+  source: GLASSNODE
+  region:
+  - 475
+  - 500
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_XRPBTC_OBV_360
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: XRPBTC
+- name: fred_derived_UNRATE_MFI_361
+  source: FRED
+  region:
+  - 25
+  - 50
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: UNRATE
+- name: finnhub_derived_GOOGL_SENTIMENT_SCORE_362
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: GOOGL
+- name: coingecko_derived_binancecoin_TRENDS_MOMENTUM_363
+  source: COINGECKO
+  region:
+  - 75
+  - 100
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: binancecoin
+- name: coinmarketcap_derived_SOL_FEAR_GREED_364
+  source: COINMARKETCAP
+  region:
+  - 100
+  - 125
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_BTC_LAG_CORRELATION_365
+  source: WHALEALERT
+  region:
+  - 125
+  - 150
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_ARB_SPREAD_366
+  source: SEC_EDGAR
+  region:
+  - 150
+  - 175
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_PG_BTC_VOL_RATIO_367
+  source: ALPHAVANTAGE
+  region:
+  - 175
+  - 200
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: PG
+- name: ecb_derived_RON_RSI_368
+  source: ECB
+  region:
+  - 200
+  - 225
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_MACD_369
+  source: GLASSNODE
+  region:
+  - 225
+  - 250
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_BNBUSDT_BOLL_370
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BNBUSDT
+- name: fred_derived_STLFSI4_EMA_371
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: STLFSI4
+- name: finnhub_derived_VOO_SMA_372
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: VOO
+- name: coingecko_derived_chainlink_STOCH_373
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: chainlink
+- name: coinmarketcap_derived_SOL_ATR_374
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_VWAP_375
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_OBV_376
+  source: SEC_EDGAR
+  region:
+  - 400
+  - 425
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_BABA_MFI_377
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BABA
+- name: ecb_derived_RON_SENTIMENT_SCORE_378
+  source: ECB
+  region:
+  - 450
+  - 475
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_TRENDS_MOMENTUM_379
+  source: GLASSNODE
+  region:
+  - 475
+  - 500
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_ETHBTC_FEAR_GREED_380
+  source: BINANCE
+  region:
+  - 0
+  - 25
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: ETHBTC
+- name: fred_derived_INTDSRUSM193N_BTC_LAG_CORRELATION_381
+  source: FRED
+  region:
+  - 25
+  - 50
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: INTDSRUSM193N
+- name: finnhub_derived_META_ARB_SPREAD_382
+  source: FINNHUB
+  region:
+  - 50
+  - 75
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: META
+- name: coingecko_derived_cardano_BTC_VOL_RATIO_383
+  source: COINGECKO
+  region:
+  - 75
+  - 100
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: cardano
+- name: coinmarketcap_derived_SOL_RSI_384
+  source: COINMARKETCAP
+  region:
+  - 100
+  - 125
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_MACD_385
+  source: WHALEALERT
+  region:
+  - 125
+  - 150
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_BOLL_386
+  source: SEC_EDGAR
+  region:
+  - 150
+  - 175
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_IWM_EMA_387
+  source: ALPHAVANTAGE
+  region:
+  - 175
+  - 200
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: IWM
+- name: ecb_derived_RON_SMA_388
+  source: ECB
+  region:
+  - 200
+  - 225
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_STOCH_389
+  source: GLASSNODE
+  region:
+  - 225
+  - 250
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT
+- name: binance_derived_BTCGBP_ATR_390
+  source: BINANCE
+  region:
+  - 250
+  - 275
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: BTCGBP
+- name: fred_derived_PAYEMS_VWAP_391
+  source: FRED
+  region:
+  - 275
+  - 300
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: PAYEMS
+- name: finnhub_derived_EFA_OBV_392
+  source: FINNHUB
+  region:
+  - 300
+  - 325
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: EFA
+- name: coingecko_derived_binancecoin_MFI_393
+  source: COINGECKO
+  region:
+  - 325
+  - 350
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: binancecoin
+- name: coinmarketcap_derived_SOL_SENTIMENT_SCORE_394
+  source: COINMARKETCAP
+  region:
+  - 350
+  - 375
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOL
+- name: whalealert_derived_BTC_TRENDS_MOMENTUM_395
+  source: WHALEALERT
+  region:
+  - 375
+  - 400
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_FEAR_GREED_396
+  source: SEC_EDGAR
+  region:
+  - 400
+  - 425
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: 0000320193
+- name: alphavantage_derived_PG_BTC_LAG_CORRELATION_397
+  source: ALPHAVANTAGE
+  region:
+  - 425
+  - 450
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: PG
+- name: ecb_derived_RON_ARB_SPREAD_398
+  source: ECB
+  region:
+  - 450
+  - 475
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: RON
+- name: glassnode_derived_USDT_BTC_VOL_RATIO_399
+  source: GLASSNODE
+  region:
+  - 475
+  - 500
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USDT

@@ -6,3 +6,5 @@ pydantic
 pydantic-settings
 tzlocal
 pyyaml
+Pillow
+edgartools
