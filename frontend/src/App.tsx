@@ -12,6 +12,10 @@ function App() {
   const [currentConfig, setCurrentConfig] = React.useState<any>(null);
   const [dashboardStatuses, setDashboardStatuses] = React.useState<Record<string, any>>({});
   const [isPolling, setIsPolling] = React.useState(false);
+  const [pipelineStatus, setPipelineStatus] = React.useState<'idle' | 'running' | 'error'>('idle');
+  const [pipelineError, setPipelineError] = React.useState<string | null>(null);
+  const [lastSnapshot, setLastSnapshot] = React.useState<any>(null);
+  const [actualSnapshotsTaken, setActualSnapshotsTaken] = React.useState(0);
 
   React.useEffect(() => {
     fetch('http://localhost:8000/api/config')
@@ -53,11 +57,32 @@ function App() {
   };
 
   React.useEffect(() => {
-    let timer: number;
-    let pollTimer: number;
+    let timer: number | undefined;
+    let pollTimer: number | undefined;
+    let ws: WebSocket | null = null;
+
+    const cleanup = () => {
+      if (timer) clearInterval(timer);
+      if (pollTimer) clearInterval(pollTimer);
+      if (ws && ws.readyState === WebSocket.OPEN) {
+        ws.close();
+      }
+    };
 
     if (isActive) {
-      fetch('http://localhost:8000/api/pipeline/start', { method: 'POST' }).catch(console.error);
+      setPipelineStatus('running');
+      setPipelineError(null);
+      setActualSnapshotsTaken(0); // Reset counter when starting
+
+      fetch('http://localhost:8000/api/pipeline/start', { method: 'POST' })
+        .then(() => {
+          console.log('Pipeline started successfully');
+        })
+        .catch(err => {
+          console.error('Failed to start pipeline:', err);
+          setPipelineStatus('error');
+          setPipelineError('Failed to start pipeline');
+        });
 
       // Perform initial poll immediately
       pollMapData();
@@ -67,20 +92,116 @@ function App() {
         setRuntime(prev => prev + 1);
       }, 1000);
 
-      // Setup polling timer based on config interval
-      const intervalMs = (currentConfig?.interval_seconds || 10) * 1000;
+      // Setup WebSocket for real-time updates
+      ws = new WebSocket('ws://localhost:8000/ws/grid');
+
+      ws.onopen = () => {
+        console.log('WebSocket connected for real-time pipeline updates');
+      };
+
+      ws.onmessage = (event) => {
+        try {
+          const data = JSON.parse(event.data);
+          console.log('📡 WebSocket received pipeline update:', {
+            status: data.status,
+            tiles: data.tiles?.length || 0,
+            timestamp: data.timestamp,
+            failure_rate: data.failure_rate_percent,
+            error: data.error
+          });
+
+          setLastSnapshot(data);
+
+          // Track actual snapshots saved (not skipped)
+          if (data.status === 'ACTIVE') {
+            setActualSnapshotsTaken(prev => {
+              const newCount = prev + 1;
+              console.log(`📸 Snapshot count updated: ${prev} → ${newCount}`);
+              return newCount;
+            });
+          }
+
+          if (data.status === 'SKIPPED') {
+            setPipelineStatus('error');
+            setPipelineError(data.error || 'Pipeline paused due to data quality check');
+            setSkipError(data.error || 'Pipeline paused due to data quality check');
+            // Don't update dashboard with skipped data - keep showing last successful data
+            console.log('Pipeline skipped due to quality threshold - keeping previous successful data');
+
+          } else if (data.status === 'ACTIVE') {
+            setPipelineStatus('running');
+            setPipelineError(null);
+            setSkipError(null);
+
+            // Update dashboard with real pipeline data
+            // The pipeline sends tiles data, so we need to format it like the test results
+            if (data.tiles && Array.isArray(data.tiles)) {
+              // Group tiles by API source for the dashboard
+              const apiStatuses: Record<string, any> = {};
+
+              data.tiles.forEach((tile: any) => {
+                // Extract API source from tile label (format: "binance_BTCUSDT_0: ...")
+                const labelParts = tile.label.split(':')[0].split('_');
+                if (labelParts.length >= 2) {
+                  const source = labelParts[0].toUpperCase();
+
+                  if (!apiStatuses[source]) {
+                    apiStatuses[source] = {
+                      status: 'success',
+                      message: `Pipeline active (${data.tiles.length} tiles)`,
+                      metrics: []
+                    };
+                  }
+
+                  apiStatuses[source].metrics.push(tile);
+                }
+              });
+
+              setDashboardStatuses(apiStatuses);
+              console.log('Updated dashboard with', Object.keys(apiStatuses).length, 'API sources from live pipeline');
+            }
+          } else if (data.status === 'ERROR') {
+            setPipelineStatus('error');
+            setPipelineError(data.error || 'Pipeline encountered an error');
+            console.log('Pipeline error - not updating dashboard');
+          }
+
+          // Show detailed status in terminal
+          if (data.failure_rate_percent !== undefined) {
+            console.log(`Pipeline Status: ${data.status} | Tiles: ${data.successful_tiles}/${data.total_tiles} | Failure Rate: ${data.failure_rate_percent.toFixed(1)}%`);
+          }
+
+        } catch (err) {
+          console.error('WebSocket message parse error:', err);
+        }
+      };
+
+      ws.onerror = (error) => {
+        console.error('WebSocket error:', error);
+        setPipelineStatus('error');
+        setPipelineError('WebSocket connection failed');
+      };
+
+      ws.onclose = () => {
+        console.log('WebSocket disconnected');
+      };
+
+      // Keep polling as backup (less frequent)
+      const intervalMs = Math.max((currentConfig?.interval_seconds || 10) * 1000, 30000); // At least 30s
       pollTimer = window.setInterval(() => {
-        pollMapData();
+        if (pipelineStatus === 'running') {
+          pollMapData();
+        }
       }, intervalMs);
 
     } else {
+      setPipelineStatus('idle');
+      setPipelineError(null);
       fetch('http://localhost:8000/api/pipeline/stop', { method: 'POST' }).catch(console.error);
+      // Don't reset snapshot counter here - keep the final count
     }
 
-    return () => {
-      if (timer) clearInterval(timer);
-      if (pollTimer) clearInterval(pollTimer);
-    };
+    return cleanup;
   }, [isActive, currentConfig?.interval_seconds]);
 
   const formatTime = (secs: number) => {
@@ -128,6 +249,41 @@ function App() {
 
         {/* Sidebar */}
         <aside className="w-80 border border-argus-neon/30 bg-argus-panel p-6 flex flex-col rounded shadow-[0_0_15px_rgba(0,0,0,0.5)]">
+          {/* Pipeline Status Indicator */}
+          <div className="mb-4 p-3 bg-black/50 border border-gray-700 rounded">
+            <div className="flex items-center gap-2 mb-2">
+              <span className={`w-3 h-3 rounded-full ${
+                pipelineStatus === 'running' ? 'bg-argus-neon animate-pulse' :
+                pipelineStatus === 'error' ? 'bg-argus-alert animate-pulse' :
+                'bg-gray-600'
+              }`}></span>
+              <span className="text-sm font-bold uppercase">
+                {pipelineStatus === 'running' ? 'COLLECTION ACTIVE' :
+                 pipelineStatus === 'error' ? 'COLLECTION ERROR' :
+                 'COLLECTION IDLE'}
+              </span>
+            </div>
+            {pipelineError && (
+              <div className="text-xs text-argus-alert bg-argus-alert/10 p-2 rounded border border-argus-alert/20">
+                {pipelineError}
+                {skipError && (
+                  <div className="mt-1 text-xs text-gray-400">
+                    💡 Grid shows last successful collection data
+                  </div>
+                )}
+              </div>
+            )}
+            {lastSnapshot && (
+              <div className="text-xs text-gray-400 mt-2 space-y-1">
+                <div>Last: {new Date(lastSnapshot.timestamp).toLocaleTimeString()}</div>
+                <div>Tiles: {lastSnapshot.successful_tiles || 0}/{lastSnapshot.total_tiles || 0}</div>
+                {lastSnapshot.failure_rate_percent !== undefined && (
+                  <div>Failure Rate: {lastSnapshot.failure_rate_percent.toFixed(1)}%</div>
+                )}
+              </div>
+            )}
+          </div>
+
           <button
             onClick={() => setIsActive(true)}
             disabled={isActive}
@@ -141,6 +297,8 @@ function App() {
             onClick={() => {
               setIsActive(false);
               setSkipError(null);
+              setPipelineError(null);
+              setLastSnapshot(null);
             }}
             disabled={!isActive}
             className={`font-bold py-4 mb-8 rounded transition-all text-lg
@@ -167,22 +325,39 @@ function App() {
                 <option value={300}>5.0m</option>
                 <option value={900}>15.0m</option>
               </select>
+              {isActive && (
+                <div className="text-xs text-gray-500 mt-1">
+                  Active: every {formatTime(currentConfig?.interval_seconds || 10)}
+                </div>
+              )}
             </div>
             <div className="flex justify-between items-center py-2">
               <span className="text-gray-400">Current Runtime</span>
               <span className="font-bold text-white tracking-widest">{formatTime(runtime)}</span>
             </div>
+            {isActive && currentConfig?.interval_seconds && (
+              <div className="flex justify-between items-center py-2">
+                <span className="text-gray-400">Next Collection</span>
+                <span className="font-bold text-argus-neon tracking-widest">
+                  {(() => {
+                    const interval = currentConfig.interval_seconds;
+                    const nextIn = interval - (runtime % interval);
+                    return formatTime(nextIn);
+                  })()}
+                </span>
+              </div>
+            )}
           </div>
 
           <div className="mb-6 flex-1">
             <h3 className="text-argus-neon text-lg mb-4 border-b border-argus-neon/30 pb-2">Storage Stats</h3>
             <div className="flex justify-between py-2">
               <span className="text-gray-400">Snapshots Taken</span>
-              <span className="text-white font-bold">{isActive ? runtime : 0}</span>
+              <span className="text-white font-bold">{actualSnapshotsTaken}</span>
             </div>
             <div className="flex justify-between py-2">
               <span className="text-gray-400">Est. Data Size</span>
-              <span className="text-white font-bold">{(runtime * 0.05).toFixed(2)} MB</span>
+              <span className="text-white font-bold">{(actualSnapshotsTaken * 0.05).toFixed(2)} MB</span>
             </div>
             <div className="mt-4 pt-4 border-t border-gray-800">
               <span className="text-xs text-gray-500 break-all">

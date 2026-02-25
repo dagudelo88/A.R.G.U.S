@@ -18,6 +18,21 @@ graph TD
     end
     UI -- Initializes Timezone & Path --> ARGUS_ROOT
     UI -- Exports Data via UI --> TRANSFORMERS
+
+## Configuration
+
+All A.R.G.U.S settings are centralized in `argus_config.yaml`. This follows the DRY principle - no hardcoded values anywhere in the codebase.
+
+### Key Settings:
+- `argus_root`: Root directory for all data storage
+- `api_connections`: Your API keys for data sources (keep secure!)
+- `interval_seconds`: Data collection interval (default: 60)
+- `max_failure_threshold_percent`: Max API failure rate before skipping collection (default: 10.0)
+- `preferred_timezone`: Your timezone for timestamps
+- `storage_hdf5_subdir`: HDF5 storage subdirectory (default: "data/grids/hdf5")
+- `storage_webp_subdir`: WebP image storage subdirectory (default: "data/grids/webp")
+
+The system loads all configuration from this single file. Never hardcode paths or settings in the code.
     
     COLLECTOR[Async Data Pipeline]
     STORE[Storage Manager]

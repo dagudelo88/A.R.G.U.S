@@ -1,5 +1,6 @@
 import asyncio
 from .base import BaseFetcher
+import urllib.parse
 import urllib.request
 import json
 import logging
@@ -15,7 +16,8 @@ class GoogleTrendsFetcher(BaseFetcher):
         if not self.api_key or len(self.api_key) < 10:
             return {"price": 0.0, "change": 0.0}
             
-        url = f"https://serpapi.com/search.json?engine=google_trends&q={self.keyword}&data_type=TIMESERIES&api_key={self.api_key}"
+        encoded_keyword = urllib.parse.quote_plus(self.keyword)
+        url = f"https://serpapi.com/search.json?engine=google_trends&q={encoded_keyword}&data_type=TIMESERIES&api_key={self.api_key}"
         
         def fetch():
             try:

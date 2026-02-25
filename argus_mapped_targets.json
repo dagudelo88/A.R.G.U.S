@@ -1,0 +1,5641 @@
+{
+  "metadata": {
+    "total_metrics": 400,
+    "successful_metrics": 399,
+    "error_metrics": 1,
+    "export_timestamp": "2026-02-25T13:12:28.784Z",
+    "grid_coverage": "100%"
+  },
+  "metrics": [
+    {
+      "label": "binance_BTCUSDT_0 [VITAL]: $66,102.32 (+4.80%)",
+      "region": [
+        0,
+        25,
+        0,
+        25
+      ],
+      "color": "#0096a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63077.06,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66102.32
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_1: $1,956.47 (+7.18%)",
+      "region": [
+        25,
+        50,
+        0,
+        25
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.33,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.47
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_2: $612.38 (+4.89%)",
+      "region": [
+        50,
+        75,
+        0,
+        25
+      ],
+      "color": "#009861",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.85,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.38
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_3: $0.28 (+8.30%)",
+      "region": [
+        75,
+        100,
+        0,
+        25
+      ],
+      "color": "#00dd1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2779
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_4: $1.40 (+4.88%)",
+      "region": [
+        100,
+        125,
+        0,
+        25
+      ],
+      "color": "#00981e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3349,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_5: $83.50 (+8.79%)",
+      "region": [
+        125,
+        150,
+        0,
+        25
+      ],
+      "color": "#00e643",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.75,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.5
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_6: $1.46 (+17.50%)",
+      "region": [
+        150,
+        175,
+        0,
+        25
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.24,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.457
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_7: $0.10 (+5.26%)",
+      "region": [
+        175,
+        200,
+        0,
+        25
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.09599
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_8: $54.51 (+7.34%)",
+      "region": [
+        200,
+        225,
+        0,
+        25
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.78,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.51
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_9: $0.38 (-0.29%)",
+      "region": [
+        225,
+        250,
+        0,
+        25
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_10: $8.86 (+8.85%)",
+      "region": [
+        250,
+        275,
+        0,
+        25
+      ],
+      "color": "#00e722",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.14,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.86
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_11: $9.41 (+13.37%)",
+      "region": [
+        275,
+        300,
+        0,
+        25
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.41,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_ETHBTC_12: $0.03 (+2.25%)",
+      "region": [
+        300,
+        325,
+        0,
+        25
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_13: $0.01 (+0.09%)",
+      "region": [
+        325,
+        350,
+        0,
+        25
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009255,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009263
+      }
+    },
+    {
+      "label": "binance_SOLBTC_14: $0.00 (+3.82%)",
+      "region": [
+        350,
+        375,
+        0,
+        25
+      ],
+      "color": "#00831e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0012167,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_15: $0.00 (+0.10%)",
+      "region": [
+        375,
+        400,
+        0,
+        25
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_16: $0.00 (+3.19%)",
+      "region": [
+        400,
+        425,
+        0,
+        25
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_17: $0.00 (+0.69%)",
+      "region": [
+        425,
+        450,
+        0,
+        25
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_18: $0.00 (+2.36%)",
+      "region": [
+        450,
+        475,
+        0,
+        25
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_19: $0.00 (+3.72%)",
+      "region": [
+        475,
+        500,
+        0,
+        25
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_20 [VITAL]: $0.00 (+8.05%)",
+      "region": [
+        0,
+        25,
+        25,
+        50
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_21: $56,111.23 (+4.73%)",
+      "region": [
+        25,
+        50,
+        25,
+        50
+      ],
+      "color": "#0095a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53576.44,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56111.23
+      }
+    },
+    {
+      "label": "binance_BTCGBP_22: $35,986.75 (+3.23%)",
+      "region": [
+        50,
+        75,
+        25,
+        50
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_23: $66,114.47 (+4.82%)",
+      "region": [
+        75,
+        100,
+        25,
+        50
+      ],
+      "color": "#0097a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63077.07,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66114.47
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_24: $1,956.52 (+7.19%)",
+      "region": [
+        100,
+        125,
+        25,
+        50
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.34,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.52
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_25: $612.46 (+4.91%)",
+      "region": [
+        125,
+        150,
+        25,
+        50
+      ],
+      "color": "#009961",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.78,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.46
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_26: $0.28 (+8.38%)",
+      "region": [
+        150,
+        175,
+        25,
+        50
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_27: $1.40 (+4.87%)",
+      "region": [
+        175,
+        200,
+        25,
+        50
+      ],
+      "color": "#00981e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.335,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_28: $83.52 (+8.82%)",
+      "region": [
+        200,
+        225,
+        25,
+        50
+      ],
+      "color": "#00e743",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.75,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.52
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_29: $1.46 (+17.58%)",
+      "region": [
+        225,
+        250,
+        25,
+        50
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.24,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.458
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_30: $0.10 (+5.29%)",
+      "region": [
+        250,
+        275,
+        25,
+        50
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.09601
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_31: $54.52 (+7.37%)",
+      "region": [
+        275,
+        300,
+        25,
+        50
+      ],
+      "color": "#00ca3d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.78,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.52
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_32: $0.38 (-0.29%)",
+      "region": [
+        300,
+        325,
+        25,
+        50
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_33: $8.87 (+8.83%)",
+      "region": [
+        325,
+        350,
+        25,
+        50
+      ],
+      "color": "#00e722",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.15,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.87
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_34: $9.41 (+13.37%)",
+      "region": [
+        350,
+        375,
+        25,
+        50
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_ETHBTC_35: $0.03 (+2.25%)",
+      "region": [
+        375,
+        400,
+        25,
+        50
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_36: $0.01 (+0.10%)",
+      "region": [
+        400,
+        425,
+        25,
+        50
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009254,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009263
+      }
+    },
+    {
+      "label": "binance_SOLBTC_37: $0.00 (+3.80%)",
+      "region": [
+        425,
+        450,
+        25,
+        50
+      ],
+      "color": "#00821e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.001217,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_38: $0.00 (+0.10%)",
+      "region": [
+        450,
+        475,
+        25,
+        50
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_39: $0.00 (+3.19%)",
+      "region": [
+        475,
+        500,
+        25,
+        50
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_40 [VITAL]: $0.00 (+0.69%)",
+      "region": [
+        0,
+        25,
+        50,
+        75
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_41: $0.00 (+2.36%)",
+      "region": [
+        25,
+        50,
+        50,
+        75
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_42: $0.00 (+3.72%)",
+      "region": [
+        50,
+        75,
+        50,
+        75
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_43: $0.00 (+8.05%)",
+      "region": [
+        75,
+        100,
+        50,
+        75
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_44: $56,111.23 (+4.73%)",
+      "region": [
+        100,
+        125,
+        50,
+        75
+      ],
+      "color": "#0095a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53576.44,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56111.23
+      }
+    },
+    {
+      "label": "binance_BTCGBP_45: $35,986.75 (+3.23%)",
+      "region": [
+        125,
+        150,
+        50,
+        75
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_46: $66,111.24 (+4.81%)",
+      "region": [
+        150,
+        175,
+        50,
+        75
+      ],
+      "color": "#0097a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63077.07,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66111.24
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_47: $1,956.53 (+7.18%)",
+      "region": [
+        175,
+        200,
+        50,
+        75
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.43,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.53
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_48: $612.45 (+4.91%)",
+      "region": [
+        200,
+        225,
+        50,
+        75
+      ],
+      "color": "#009961",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.79,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.45
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_49: $0.28 (+8.38%)",
+      "region": [
+        225,
+        250,
+        50,
+        75
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_50: $1.40 (+4.84%)",
+      "region": [
+        250,
+        275,
+        50,
+        75
+      ],
+      "color": "#00971e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3353,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.3999
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_51: $83.52 (+8.81%)",
+      "region": [
+        275,
+        300,
+        50,
+        75
+      ],
+      "color": "#00e743",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.76,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.52
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_52: $1.46 (+17.66%)",
+      "region": [
+        300,
+        325,
+        50,
+        75
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.24,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.459
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_53: $0.10 (+5.28%)",
+      "region": [
+        325,
+        350,
+        50,
+        75
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.096
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_54: $54.52 (+7.37%)",
+      "region": [
+        350,
+        375,
+        50,
+        75
+      ],
+      "color": "#00ca3d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.78,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.52
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_55: $0.38 (-0.29%)",
+      "region": [
+        375,
+        400,
+        50,
+        75
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_56: $8.87 (+8.70%)",
+      "region": [
+        400,
+        425,
+        50,
+        75
+      ],
+      "color": "#00e522",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.16,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.87
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_57: $9.41 (+13.37%)",
+      "region": [
+        425,
+        450,
+        50,
+        75
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_ETHBTC_58: $0.03 (+2.25%)",
+      "region": [
+        450,
+        475,
+        50,
+        75
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_59: $0.01 (+0.10%)",
+      "region": [
+        475,
+        500,
+        50,
+        75
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009254,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009263
+      }
+    },
+    {
+      "label": "binance_SOLBTC_60 [VITAL]: $0.00 (+3.80%)",
+      "region": [
+        0,
+        25,
+        75,
+        100
+      ],
+      "color": "#00821e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.001217,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_61: $0.00 (+0.10%)",
+      "region": [
+        25,
+        50,
+        75,
+        100
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_62: $0.00 (+3.19%)",
+      "region": [
+        50,
+        75,
+        75,
+        100
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_63: $0.00 (+0.69%)",
+      "region": [
+        75,
+        100,
+        75,
+        100
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_64: $0.00 (+2.36%)",
+      "region": [
+        100,
+        125,
+        75,
+        100
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_65: $0.00 (+3.72%)",
+      "region": [
+        125,
+        150,
+        75,
+        100
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_66: $0.00 (+8.05%)",
+      "region": [
+        150,
+        175,
+        75,
+        100
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_67: $56,111.23 (+4.70%)",
+      "region": [
+        175,
+        200,
+        75,
+        100
+      ],
+      "color": "#0094a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53593.73,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56111.23
+      }
+    },
+    {
+      "label": "binance_BTCGBP_68: $35,986.75 (+3.23%)",
+      "region": [
+        200,
+        225,
+        75,
+        100
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_69: $66,114.44 (+4.79%)",
+      "region": [
+        225,
+        250,
+        75,
+        100
+      ],
+      "color": "#0096a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63095.05,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66114.44
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_70: $1,956.52 (+7.16%)",
+      "region": [
+        250,
+        275,
+        75,
+        100
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.87,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.52
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_71: $612.45 (+4.90%)",
+      "region": [
+        275,
+        300,
+        75,
+        100
+      ],
+      "color": "#009861",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.85,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.45
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_72: $0.28 (+8.38%)",
+      "region": [
+        300,
+        325,
+        75,
+        100
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_73: $1.40 (+4.82%)",
+      "region": [
+        325,
+        350,
+        75,
+        100
+      ],
+      "color": "#00971e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3356,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_74: $83.52 (+8.76%)",
+      "region": [
+        350,
+        375,
+        75,
+        100
+      ],
+      "color": "#00e643",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.79,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.52
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_75: $1.46 (+17.74%)",
+      "region": [
+        375,
+        400,
+        75,
+        100
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.24,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.46
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_76: $0.10 (+5.27%)",
+      "region": [
+        400,
+        425,
+        75,
+        100
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0912,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.09601
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_77: $54.52 (+7.32%)",
+      "region": [
+        425,
+        450,
+        75,
+        100
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.8,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.52
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_78: $0.38 (-0.29%)",
+      "region": [
+        450,
+        475,
+        75,
+        100
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_79: $8.87 (+8.83%)",
+      "region": [
+        475,
+        500,
+        75,
+        100
+      ],
+      "color": "#00e722",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.15,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.87
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_80 [VITAL]: $9.41 (+13.37%)",
+      "region": [
+        0,
+        25,
+        100,
+        125
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_ETHBTC_81: $0.03 (+2.25%)",
+      "region": [
+        25,
+        50,
+        100,
+        125
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_82: $0.01 (+0.12%)",
+      "region": [
+        50,
+        75,
+        100,
+        125
+      ],
+      "color": "#00391e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009253,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009264
+      }
+    },
+    {
+      "label": "binance_SOLBTC_83: $0.00 (+3.80%)",
+      "region": [
+        75,
+        100,
+        100,
+        125
+      ],
+      "color": "#00821e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.001217,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_84: $0.00 (+0.10%)",
+      "region": [
+        100,
+        125,
+        100,
+        125
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_85: $0.00 (+3.19%)",
+      "region": [
+        125,
+        150,
+        100,
+        125
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_86: $0.00 (+0.69%)",
+      "region": [
+        150,
+        175,
+        100,
+        125
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_87: $0.00 (+2.36%)",
+      "region": [
+        175,
+        200,
+        100,
+        125
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_88: $0.00 (+3.72%)",
+      "region": [
+        200,
+        225,
+        100,
+        125
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_89: $0.00 (+8.05%)",
+      "region": [
+        225,
+        250,
+        100,
+        125
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_90: $56,109.82 (+4.71%)",
+      "region": [
+        250,
+        275,
+        100,
+        125
+      ],
+      "color": "#0095a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53586.52,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56109.82
+      }
+    },
+    {
+      "label": "binance_BTCGBP_91: $35,986.75 (+3.23%)",
+      "region": [
+        275,
+        300,
+        100,
+        125
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_92: $66,114.45 (+4.79%)",
+      "region": [
+        300,
+        325,
+        100,
+        125
+      ],
+      "color": "#0096a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63090.88,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66114.45
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_93: $1,956.53 (+7.16%)",
+      "region": [
+        325,
+        350,
+        100,
+        125
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.86,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.53
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_94: $612.45 (+4.90%)",
+      "region": [
+        350,
+        375,
+        100,
+        125
+      ],
+      "color": "#009861",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.85,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.45
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_95: $0.28 (+8.38%)",
+      "region": [
+        375,
+        400,
+        100,
+        125
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_96: $1.40 (+4.83%)",
+      "region": [
+        400,
+        425,
+        100,
+        125
+      ],
+      "color": "#00971e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3355,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_97: $83.52 (+8.76%)",
+      "region": [
+        425,
+        450,
+        100,
+        125
+      ],
+      "color": "#00e643",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.79,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.52
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_98: $1.46 (+17.74%)",
+      "region": [
+        450,
+        475,
+        100,
+        125
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.24,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.46
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_99: $0.10 (+5.26%)",
+      "region": [
+        475,
+        500,
+        100,
+        125
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0912,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.096
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_100 [VITAL]: $54.52 (+7.32%)",
+      "region": [
+        0,
+        25,
+        125,
+        150
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.8,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.52
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_101: $0.38 (-0.29%)",
+      "region": [
+        25,
+        50,
+        125,
+        150
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_102: $8.87 (+8.83%)",
+      "region": [
+        50,
+        75,
+        125,
+        150
+      ],
+      "color": "#00e722",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.15,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.87
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_103: $9.41 (+13.37%)",
+      "region": [
+        75,
+        100,
+        125,
+        150
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_ETHBTC_104: $0.03 (+2.25%)",
+      "region": [
+        100,
+        125,
+        125,
+        150
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_105: $0.01 (+0.12%)",
+      "region": [
+        125,
+        150,
+        125,
+        150
+      ],
+      "color": "#00391e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009253,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009264
+      }
+    },
+    {
+      "label": "binance_SOLBTC_106: $0.00 (+3.80%)",
+      "region": [
+        150,
+        175,
+        125,
+        150
+      ],
+      "color": "#00821e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.001217,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_107: $0.00 (+0.10%)",
+      "region": [
+        175,
+        200,
+        125,
+        150
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_108: $0.00 (+3.19%)",
+      "region": [
+        200,
+        225,
+        125,
+        150
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_109: $0.00 (+0.69%)",
+      "region": [
+        225,
+        250,
+        125,
+        150
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_110: $0.00 (+2.36%)",
+      "region": [
+        250,
+        275,
+        125,
+        150
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_111: $0.00 (+3.72%)",
+      "region": [
+        275,
+        300,
+        125,
+        150
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_112: $0.00 (+8.05%)",
+      "region": [
+        300,
+        325,
+        125,
+        150
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_113: $56,132.56 (+4.75%)",
+      "region": [
+        325,
+        350,
+        125,
+        150
+      ],
+      "color": "#0096a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53585.76,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56132.56
+      }
+    },
+    {
+      "label": "binance_BTCGBP_114: $35,986.75 (+3.23%)",
+      "region": [
+        350,
+        375,
+        125,
+        150
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_115: $66,136.96 (+4.83%)",
+      "region": [
+        375,
+        400,
+        125,
+        150
+      ],
+      "color": "#0097a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63090.87,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66136.96
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_116: $1,956.75 (+7.17%)",
+      "region": [
+        400,
+        425,
+        125,
+        150
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.86,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.75
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_117: $612.57 (+4.94%)",
+      "region": [
+        425,
+        450,
+        125,
+        150
+      ],
+      "color": "#009961",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.75,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.57
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_118: $0.28 (+8.38%)",
+      "region": [
+        450,
+        475,
+        125,
+        150
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_119: $1.40 (+4.88%)",
+      "region": [
+        475,
+        500,
+        125,
+        150
+      ],
+      "color": "#00981e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3354,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4005
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_120 [VITAL]: $83.54 (+8.79%)",
+      "region": [
+        0,
+        25,
+        150,
+        175
+      ],
+      "color": "#00e643",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.79,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.54
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_121: $1.46 (+17.84%)",
+      "region": [
+        25,
+        50,
+        150,
+        175
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.239,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.46
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_122: $0.10 (+5.29%)",
+      "region": [
+        50,
+        75,
+        150,
+        175
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.09601
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_123: $54.53 (+7.34%)",
+      "region": [
+        75,
+        100,
+        150,
+        175
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.8,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.53
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_124: $0.38 (-0.29%)",
+      "region": [
+        100,
+        125,
+        150,
+        175
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_125: $8.86 (+8.71%)",
+      "region": [
+        125,
+        150,
+        150,
+        175
+      ],
+      "color": "#00e522",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.15,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.86
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_126: $9.42 (+13.49%)",
+      "region": [
+        150,
+        175,
+        150,
+        175
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.42
+      }
+    },
+    {
+      "label": "binance_ETHBTC_127: $0.03 (+2.25%)",
+      "region": [
+        175,
+        200,
+        150,
+        175
+      ],
+      "color": "#00631e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.02894,
+        "high": 0.02964,
+        "low": 0.02872,
+        "close": 0.02959
+      }
+    },
+    {
+      "label": "binance_BNBBTC_128: $0.01 (+0.13%)",
+      "region": [
+        200,
+        225,
+        150,
+        175
+      ],
+      "color": "#00391e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.009252,
+        "high": 0.009289,
+        "low": 0.009026,
+        "close": 0.009264
+      }
+    },
+    {
+      "label": "binance_SOLBTC_129: $0.00 (+3.80%)",
+      "region": [
+        225,
+        250,
+        150,
+        175
+      ],
+      "color": "#00821e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.001217,
+        "high": 0.0012745,
+        "low": 0.001205,
+        "close": 0.0012632
+      }
+    },
+    {
+      "label": "binance_XRPBTC_130: $0.00 (+0.10%)",
+      "region": [
+        250,
+        275,
+        150,
+        175
+      ],
+      "color": "#00381e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00002116,
+        "high": 0.00002124,
+        "low": 0.00002085,
+        "close": 0.00002118
+      }
+    },
+    {
+      "label": "binance_ADABTC_131: $0.00 (+3.19%)",
+      "region": [
+        275,
+        300,
+        150,
+        175
+      ],
+      "color": "#00761e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000407,
+        "high": 0.00000421,
+        "low": 0.00000403,
+        "close": 0.0000042
+      }
+    },
+    {
+      "label": "binance_DOGEBTC_132: $0.00 (+0.69%)",
+      "region": [
+        300,
+        325,
+        150,
+        175
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_LTCBTC_133: $0.00 (+2.36%)",
+      "region": [
+        325,
+        350,
+        150,
+        175
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_LINKBTC_134: $0.00 (+3.72%)",
+      "region": [
+        350,
+        375,
+        150,
+        175
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_AVAXBTC_135: $0.00 (+8.05%)",
+      "region": [
+        375,
+        400,
+        150,
+        175
+      ],
+      "color": "#00d71e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001317,
+        "high": 0.0001423,
+        "low": 0.0001292,
+        "close": 0.0001423
+      }
+    },
+    {
+      "label": "binance_BTCEUR_136: $56,132.56 (+4.75%)",
+      "region": [
+        400,
+        425,
+        150,
+        175
+      ],
+      "color": "#0096a6",
+      "trend": "up",
+      "ohlc": {
+        "open": 53585.76,
+        "high": 56299.21,
+        "low": 53113.01,
+        "close": 56132.56
+      }
+    },
+    {
+      "label": "binance_BTCGBP_137: $35,986.75 (+3.23%)",
+      "region": [
+        425,
+        450,
+        150,
+        175
+      ],
+      "color": "#00779f",
+      "trend": "up",
+      "ohlc": {
+        "open": 34861.63,
+        "high": 36500,
+        "low": 34450,
+        "close": 35986.75
+      }
+    },
+    {
+      "label": "binance_BTCUSDT_138: $66,136.97 (+4.83%)",
+      "region": [
+        450,
+        475,
+        150,
+        175
+      ],
+      "color": "#0097a8",
+      "trend": "up",
+      "ohlc": {
+        "open": 63090.88,
+        "high": 66310,
+        "low": 62510.28,
+        "close": 66136.97
+      }
+    },
+    {
+      "label": "binance_ETHUSDT_139: $1,956.97 (+7.18%)",
+      "region": [
+        475,
+        500,
+        150,
+        175
+      ],
+      "color": "#00c673",
+      "trend": "up",
+      "ohlc": {
+        "open": 1825.85,
+        "high": 1961.66,
+        "low": 1800,
+        "close": 1956.97
+      }
+    },
+    {
+      "label": "binance_BNBUSDT_140 [VITAL]: $612.58 (+4.96%)",
+      "region": [
+        0,
+        25,
+        175,
+        200
+      ],
+      "color": "#009a61",
+      "trend": "up",
+      "ohlc": {
+        "open": 583.65,
+        "high": 613.66,
+        "low": 577.06,
+        "close": 612.58
+      }
+    },
+    {
+      "label": "binance_ADAUSDT_141: $0.28 (+8.38%)",
+      "region": [
+        25,
+        50,
+        175,
+        200
+      ],
+      "color": "#00de1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.2566,
+        "high": 0.2783,
+        "low": 0.2536,
+        "close": 0.2781
+      }
+    },
+    {
+      "label": "binance_XRPUSDT_142: $1.40 (+4.88%)",
+      "region": [
+        50,
+        75,
+        175,
+        200
+      ],
+      "color": "#00981e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.3354,
+        "high": 1.4059,
+        "low": 1.3124,
+        "close": 1.4006
+      }
+    },
+    {
+      "label": "binance_SOLUSDT_143: $83.53 (+8.79%)",
+      "region": [
+        75,
+        100,
+        175,
+        200
+      ],
+      "color": "#00e643",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.78,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.53
+      }
+    },
+    {
+      "label": "binance_DOTUSDT_144: $1.46 (+17.84%)",
+      "region": [
+        100,
+        125,
+        175,
+        200
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.239,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.46
+      }
+    },
+    {
+      "label": "binance_DOGEUSDT_145: $0.10 (+5.28%)",
+      "region": [
+        125,
+        150,
+        175,
+        200
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.096
+      }
+    },
+    {
+      "label": "binance_LTCUSDT_146: $54.53 (+7.34%)",
+      "region": [
+        150,
+        175,
+        175,
+        200
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.8,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.53
+      }
+    },
+    {
+      "label": "binance_MATICUSDT_147: $0.38 (-0.29%)",
+      "region": [
+        175,
+        200,
+        175,
+        200
+      ],
+      "color": "#3c001e",
+      "trend": "down",
+      "ohlc": {
+        "open": 0.3805,
+        "high": 0.3806,
+        "low": 0.3774,
+        "close": 0.3794
+      }
+    },
+    {
+      "label": "binance_LINKUSDT_148: $8.87 (+8.83%)",
+      "region": [
+        200,
+        225,
+        175,
+        200
+      ],
+      "color": "#00e722",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.15,
+        "high": 8.88,
+        "low": 8.05,
+        "close": 8.87
+      }
+    },
+    {
+      "label": "binance_AVAXUSDT_149: $9.41 (+13.37%)",
+      "region": [
+        225,
+        250,
+        175,
+        200
+      ],
+      "color": "#00ff23",
+      "trend": "up",
+      "ohlc": {
+        "open": 8.3,
+        "high": 9.42,
+        "low": 8.18,
+        "close": 9.41
+      }
+    },
+    {
+      "label": "binance_derived_ltcusdt_SENTIMENT_SCORE_330: $54.53 (+7.34%)",
+      "region": [
+        250,
+        275,
+        400,
+        425
+      ],
+      "color": "#00c93d",
+      "trend": "up",
+      "ohlc": {
+        "open": 50.8,
+        "high": 54.71,
+        "low": 50.18,
+        "close": 54.53
+      }
+    },
+    {
+      "label": "binance_derived_linkbtc_STOCH_341: $0.00 (+3.72%)",
+      "region": [
+        25,
+        50,
+        425,
+        450
+      ],
+      "color": "#00811e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.0001291,
+        "high": 0.000134,
+        "low": 0.0001276,
+        "close": 0.0001339
+      }
+    },
+    {
+      "label": "binance_derived_dogeusdt_RSI_352: $0.10 (+5.29%)",
+      "region": [
+        300,
+        325,
+        425,
+        450
+      ],
+      "color": "#00a01e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.09119,
+        "high": 0.09609,
+        "low": 0.08996,
+        "close": 0.09601
+      }
+    },
+    {
+      "label": "binance_derived_ltcbtc_TRENDS_MOMENTUM_363: $0.00 (+2.36%)",
+      "region": [
+        75,
+        100,
+        450,
+        475
+      ],
+      "color": "#00661e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.000805,
+        "high": 0.000827,
+        "low": 0.000795,
+        "close": 0.000824
+      }
+    },
+    {
+      "label": "binance_derived_dotusdt_ATR_374: $1.46 (+17.84%)",
+      "region": [
+        350,
+        375,
+        450,
+        475
+      ],
+      "color": "#00ff1e",
+      "trend": "up",
+      "ohlc": {
+        "open": 1.239,
+        "high": 1.466,
+        "low": 1.225,
+        "close": 1.46
+      }
+    },
+    {
+      "label": "binance_derived_dogebtc_MACD_385: $0.00 (+0.69%)",
+      "region": [
+        125,
+        150,
+        475,
+        500
+      ],
+      "color": "#00441e",
+      "trend": "up",
+      "ohlc": {
+        "open": 0.00000144,
+        "high": 0.00000145,
+        "low": 0.00000141,
+        "close": 0.00000145
+      }
+    },
+    {
+      "label": "binance_derived_solusdt_FEAR_GREED_396: $83.53 (+8.81%)",
+      "region": [
+        400,
+        425,
+        475,
+        500
+      ],
+      "color": "#00e743",
+      "trend": "up",
+      "ohlc": {
+        "open": 76.77,
+        "high": 84.09,
+        "low": 75.63,
+        "close": 83.53
+      }
+    },
+    {
+      "label": "fred_VIXCLS_150: 21.01",
+      "region": [
+        250,
+        275,
+        175,
+        200
+      ],
+      "color": "#4c002e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_STLFSI4_151: -0.6208",
+      "region": [
+        275,
+        300,
+        175,
+        200
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_T10Y2Y_152: 0.61",
+      "region": [
+        300,
+        325,
+        175,
+        200
+      ],
+      "color": "#36001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_DCOILWTICO_153: 62.53",
+      "region": [
+        325,
+        350,
+        175,
+        200
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_DCOILBRENTEU_154: 69.77",
+      "region": [
+        350,
+        375,
+        175,
+        200
+      ],
+      "color": "#560040",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_DHHNGSP_155: 3.13",
+      "region": [
+        375,
+        400,
+        175,
+        200
+      ],
+      "color": "#3e001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_PCOPPUSDM_156: 12986.60681818182",
+      "region": [
+        400,
+        425,
+        175,
+        200
+      ],
+      "color": "#84008f",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_PALUMUSDM_157: 3133.982727272727",
+      "region": [
+        425,
+        450,
+        175,
+        200
+      ],
+      "color": "#77007a",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_PNICKUSDM_158: 17710.86363636364",
+      "region": [
+        450,
+        475,
+        175,
+        200
+      ],
+      "color": "#860094",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_PIORECRUSDM_159: 107.4454545454545",
+      "region": [
+        475,
+        500,
+        175,
+        200
+      ],
+      "color": "#5a0047",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_CPIAUCSL_160: 326.588",
+      "region": [
+        0,
+        25,
+        200,
+        225
+      ],
+      "color": "#640058",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_UNRATE_161: 4.3",
+      "region": [
+        25,
+        50,
+        200,
+        225
+      ],
+      "color": "#40001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_FEDFUNDS_162: 3.64",
+      "region": [
+        50,
+        75,
+        200,
+        225
+      ],
+      "color": "#3f001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_DGS10_163: 4.03",
+      "region": [
+        75,
+        100,
+        200,
+        225
+      ],
+      "color": "#40001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_M2SL_164: 22442.1",
+      "region": [
+        100,
+        125,
+        200,
+        225
+      ],
+      "color": "#890098",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_WALCL_165: 6613395.0",
+      "region": [
+        125,
+        150,
+        200,
+        225
+      ],
+      "color": "#ba00ee",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_GDP_166: 31490.07",
+      "region": [
+        150,
+        175,
+        200,
+        225
+      ],
+      "color": "#8b009d",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_PAYEMS_167: 158627.0",
+      "region": [
+        175,
+        200,
+        200,
+        225
+      ],
+      "color": "#9a00b6",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_IR3TIB01EZQ156N_168: 2.04062246376667",
+      "region": [
+        200,
+        225,
+        200,
+        225
+      ],
+      "color": "#3b001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_INTDSRUSM193N_169: 0.25",
+      "region": [
+        225,
+        250,
+        200,
+        225
+      ],
+      "color": "#33001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_cpiaucsl_RSI_320: 326.588",
+      "region": [
+        0,
+        25,
+        400,
+        425
+      ],
+      "color": "#640058",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_stlfsi4_TRENDS_MOMENTUM_331: -0.6208",
+      "region": [
+        275,
+        300,
+        400,
+        425
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_fedfunds_ATR_342: 3.64",
+      "region": [
+        50,
+        75,
+        425,
+        450
+      ],
+      "color": "#3f001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_dcoilwtico_MACD_353: 62.53",
+      "region": [
+        325,
+        350,
+        425,
+        450
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_m2sl_FEAR_GREED_364: 22442.1",
+      "region": [
+        100,
+        125,
+        450,
+        475
+      ],
+      "color": "#890098",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_dhhngsp_VWAP_375: 3.13",
+      "region": [
+        375,
+        400,
+        450,
+        475
+      ],
+      "color": "#3e001e",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_gdp_BOLL_386: 31490.07",
+      "region": [
+        150,
+        175,
+        475,
+        500
+      ],
+      "color": "#8b009d",
+      "trend": "stable"
+    },
+    {
+      "label": "fred_derived_palumusdm_BTC_LAG_CORRELATION_397: 3133.982727272727",
+      "region": [
+        425,
+        450,
+        475,
+        500
+      ],
+      "color": "#77007a",
+      "trend": "stable"
+    },
+    {
+      "label": "finnhub_GOOGL_170: $310.90 (-0.19%)",
+      "region": [
+        250,
+        275,
+        200,
+        225
+      ],
+      "color": "#3a0057",
+      "trend": "down",
+      "ohlc": {
+        "open": 310.515,
+        "high": 312.27,
+        "low": 305.93,
+        "close": 310.9
+      }
+    },
+    {
+      "label": "finnhub_AMZN_171: $208.56 (+1.60%)",
+      "region": [
+        275,
+        300,
+        200,
+        225
+      ],
+      "color": "#005751",
+      "trend": "up",
+      "ohlc": {
+        "open": 205.47,
+        "high": 210.36,
+        "low": 203.25,
+        "close": 208.56
+      }
+    },
+    {
+      "label": "finnhub_META_172: $639.30 (+0.32%)",
+      "region": [
+        300,
+        325,
+        200,
+        225
+      ],
+      "color": "#003d62",
+      "trend": "up",
+      "ohlc": {
+        "open": 633.08,
+        "high": 641.11,
+        "low": 628.98,
+        "close": 639.3
+      }
+    },
+    {
+      "label": "finnhub_TSLA_173: $409.38 (+2.39%)",
+      "region": [
+        325,
+        350,
+        200,
+        225
+      ],
+      "color": "#00665b",
+      "trend": "up",
+      "ohlc": {
+        "open": 399.5,
+        "high": 410.82,
+        "low": 397.64,
+        "close": 409.38
+      }
+    },
+    {
+      "label": "finnhub_NVDA_174: $192.85 (+0.68%)",
+      "region": [
+        350,
+        375,
+        200,
+        225
+      ],
+      "color": "#004450",
+      "trend": "up",
+      "ohlc": {
+        "open": 191.49,
+        "high": 193.77,
+        "low": 187.4,
+        "close": 192.85
+      }
+    },
+    {
+      "label": "finnhub_BRK.B_175 [VITAL]: $494.51 (+0.09%)",
+      "region": [
+        375,
+        400,
+        200,
+        225
+      ],
+      "color": "#00385e",
+      "trend": "up",
+      "ohlc": {
+        "open": 493.49,
+        "high": 495.22,
+        "low": 488.26,
+        "close": 494.51
+      }
+    },
+    {
+      "label": "finnhub_SPY_176: $687.35 (+0.73%)",
+      "region": [
+        400,
+        425,
+        200,
+        225
+      ],
+      "color": "#004563",
+      "trend": "up",
+      "ohlc": {
+        "open": 681.9,
+        "high": 688.35,
+        "low": 680,
+        "close": 687.35
+      }
+    },
+    {
+      "label": "finnhub_QQQ_177: $607.87 (+1.07%)",
+      "region": [
+        425,
+        450,
+        200,
+        225
+      ],
+      "color": "#004c61",
+      "trend": "up",
+      "ohlc": {
+        "open": 602.4,
+        "high": 608.99,
+        "low": 599.73,
+        "close": 607.87
+      }
+    },
+    {
+      "label": "finnhub_DIA_178: $491.79 (+0.77%)",
+      "region": [
+        450,
+        475,
+        200,
+        225
+      ],
+      "color": "#00465e",
+      "trend": "up",
+      "ohlc": {
+        "open": 488.39,
+        "high": 492.85,
+        "low": 487.45,
+        "close": 491.79
+      }
+    },
+    {
+      "label": "finnhub_IWM_179: $263.33 (+1.09%)",
+      "region": [
+        475,
+        500,
+        200,
+        225
+      ],
+      "color": "#004c54",
+      "trend": "up",
+      "ohlc": {
+        "open": 260.4,
+        "high": 264.14,
+        "low": 259.86,
+        "close": 263.33
+      }
+    },
+    {
+      "label": "finnhub_VOO_180: $632.21 (+0.73%)",
+      "region": [
+        0,
+        25,
+        225,
+        250
+      ],
+      "color": "#004562",
+      "trend": "up",
+      "ohlc": {
+        "open": 627.15,
+        "high": 633.09,
+        "low": 625.4,
+        "close": 632.21
+      }
+    },
+    {
+      "label": "finnhub_VTI_181: $339.21 (+0.82%)",
+      "region": [
+        25,
+        50,
+        225,
+        250
+      ],
+      "color": "#004758",
+      "trend": "up",
+      "ohlc": {
+        "open": 336.35,
+        "high": 339.6165,
+        "low": 335.49,
+        "close": 339.21
+      }
+    },
+    {
+      "label": "finnhub_EFA_182: $104.66 (+0.18%)",
+      "region": [
+        50,
+        75,
+        225,
+        250
+      ],
+      "color": "#003a46",
+      "trend": "up",
+      "ohlc": {
+        "open": 104.17,
+        "high": 104.915,
+        "low": 104.08,
+        "close": 104.66
+      }
+    },
+    {
+      "label": "finnhub_VIX_183: OK",
+      "region": [
+        75,
+        100,
+        225,
+        250
+      ],
+      "color": "#00001e",
+      "trend": "stable",
+      "ohlc": {
+        "open": 0,
+        "high": 0,
+        "low": 0,
+        "close": 0
+      }
+    },
+    {
+      "label": "finnhub_GLD_184: $474.61 (-1.39%)",
+      "region": [
+        100,
+        125,
+        225,
+        250
+      ],
+      "color": "#52005d",
+      "trend": "down",
+      "ohlc": {
+        "open": 470.085,
+        "high": 475.44,
+        "low": 469.55,
+        "close": 474.61
+      }
+    },
+    {
+      "label": "finnhub_SLV_185: $79.08 (-1.85%)",
+      "region": [
+        125,
+        150,
+        225,
+        250
+      ],
+      "color": "#5b0042",
+      "trend": "down",
+      "ohlc": {
+        "open": 78.23,
+        "high": 79.9399,
+        "low": 77.94,
+        "close": 79.08
+      }
+    },
+    {
+      "label": "finnhub_GDX_186: $110.70 (+0.37%)",
+      "region": [
+        150,
+        175,
+        225,
+        250
+      ],
+      "color": "#003e47",
+      "trend": "up",
+      "ohlc": {
+        "open": 107,
+        "high": 111.5,
+        "low": 106.47,
+        "close": 110.7
+      }
+    },
+    {
+      "label": "finnhub_GDXJ_187: $147.08 (+0.30%)",
+      "region": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "color": "#003d4b",
+      "trend": "up",
+      "ohlc": {
+        "open": 141.59,
+        "high": 148.45,
+        "low": 141.59,
+        "close": 147.08
+      }
+    },
+    {
+      "label": "finnhub_USO_188: $80.76 (-0.17%)",
+      "region": [
+        200,
+        225,
+        225,
+        250
+      ],
+      "color": "#3a0042",
+      "trend": "down",
+      "ohlc": {
+        "open": 81.19,
+        "high": 81.22,
+        "low": 79.8,
+        "close": 80.76
+      }
+    },
+    {
+      "label": "finnhub_BNO_189: $33.91 (+0.06%)",
+      "region": [
+        225,
+        250,
+        225,
+        250
+      ],
+      "color": "#003836",
+      "trend": "up",
+      "ohlc": {
+        "open": 34.03,
+        "high": 34.03,
+        "low": 33.54,
+        "close": 33.91
+      }
+    },
+    {
+      "label": "finnhub_UNG_190: $11.46 (-2.38%)",
+      "region": [
+        250,
+        275,
+        225,
+        250
+      ],
+      "color": "#660026",
+      "trend": "down",
+      "ohlc": {
+        "open": 11.595,
+        "high": 11.7,
+        "low": 11.38,
+        "close": 11.46
+      }
+    },
+    {
+      "label": "finnhub_XLE_191: $55.10 (-0.09%)",
+      "region": [
+        275,
+        300,
+        225,
+        250
+      ],
+      "color": "#38003d",
+      "trend": "down",
+      "ohlc": {
+        "open": 55.11,
+        "high": 55.22,
+        "low": 54.4,
+        "close": 55.1
+      }
+    },
+    {
+      "label": "finnhub_XOP_192: $149.56 (+0.05%)",
+      "region": [
+        300,
+        325,
+        225,
+        250
+      ],
+      "color": "#00374c",
+      "trend": "up",
+      "ohlc": {
+        "open": 149.52,
+        "high": 149.735,
+        "low": 147.325,
+        "close": 149.56
+      }
+    },
+    {
+      "label": "finnhub_AMLP_193: $51.58 (-0.25%)",
+      "region": [
+        325,
+        350,
+        225,
+        250
+      ],
+      "color": "#3c003c",
+      "trend": "down",
+      "ohlc": {
+        "open": 51.79,
+        "high": 51.9,
+        "low": 51.24,
+        "close": 51.58
+      }
+    },
+    {
+      "label": "finnhub_CPER_194: $36.30 (+1.74%)",
+      "region": [
+        350,
+        375,
+        225,
+        250
+      ],
+      "color": "#005937",
+      "trend": "up",
+      "ohlc": {
+        "open": 36.19,
+        "high": 36.59,
+        "low": 36.14,
+        "close": 36.3
+      }
+    },
+    {
+      "label": "finnhub_DBB_195: $24.04 (+1.48%)",
+      "region": [
+        375,
+        400,
+        225,
+        250
+      ],
+      "color": "#005430",
+      "trend": "up",
+      "ohlc": {
+        "open": 23.98,
+        "high": 24.1,
+        "low": 23.965,
+        "close": 24.04
+      }
+    },
+    {
+      "label": "finnhub_SLX_196: $99.83",
+      "region": [
+        400,
+        425,
+        225,
+        250
+      ],
+      "color": "#000046",
+      "trend": "stable",
+      "ohlc": {
+        "open": 99.99,
+        "high": 100.4,
+        "low": 99.1001,
+        "close": 99.83
+      }
+    },
+    {
+      "label": "finnhub_XME_197: $119.37 (+1.41%)",
+      "region": [
+        425,
+        450,
+        225,
+        250
+      ],
+      "color": "#005348",
+      "trend": "up",
+      "ohlc": {
+        "open": 116.39,
+        "high": 119.9,
+        "low": 116.045,
+        "close": 119.37
+      }
+    },
+    {
+      "label": "finnhub_FCX_198: $67.88 (+3.55%)",
+      "region": [
+        450,
+        475,
+        225,
+        250
+      ],
+      "color": "#007e40",
+      "trend": "up",
+      "ohlc": {
+        "open": 65.395,
+        "high": 68.84,
+        "low": 64.81,
+        "close": 67.88
+      }
+    },
+    {
+      "label": "finnhub_NEM_199: $124.09 (-0.13%)",
+      "region": [
+        475,
+        500,
+        225,
+        250
+      ],
+      "color": "#390049",
+      "trend": "down",
+      "ohlc": {
+        "open": 120.52,
+        "high": 124.76,
+        "low": 119.12,
+        "close": 124.09
+      }
+    },
+    {
+      "label": "finnhub_DBA_200 [VITAL]: $26.01 (+0.15%)",
+      "region": [
+        0,
+        25,
+        250,
+        275
+      ],
+      "color": "#003a32",
+      "trend": "up",
+      "ohlc": {
+        "open": 25.92,
+        "high": 26.0363,
+        "low": 25.92,
+        "close": 26.01
+      }
+    },
+    {
+      "label": "finnhub_WEAT_201: $21.87 (-0.18%)",
+      "region": [
+        25,
+        50,
+        250,
+        275
+      ],
+      "color": "#3a002f",
+      "trend": "down",
+      "ohlc": {
+        "open": 21.91,
+        "high": 22.08,
+        "low": 21.8071,
+        "close": 21.87
+      }
+    },
+    {
+      "label": "finnhub_CORN_202: $17.59 (-0.17%)",
+      "region": [
+        50,
+        75,
+        250,
+        275
+      ],
+      "color": "#3a002c",
+      "trend": "down",
+      "ohlc": {
+        "open": 17.57,
+        "high": 17.615,
+        "low": 17.53,
+        "close": 17.59
+      }
+    },
+    {
+      "label": "finnhub_SOYB_203: $23.57 (+0.43%)",
+      "region": [
+        75,
+        100,
+        250,
+        275
+      ],
+      "color": "#003f30",
+      "trend": "up",
+      "ohlc": {
+        "open": 23.46,
+        "high": 23.605,
+        "low": 23.4001,
+        "close": 23.57
+      }
+    },
+    {
+      "label": "finnhub_CANE_204: $9.33 (-0.16%)",
+      "region": [
+        100,
+        125,
+        250,
+        275
+      ],
+      "color": "#3a0023",
+      "trend": "down",
+      "ohlc": {
+        "open": 9.37,
+        "high": 9.397,
+        "low": 9.32,
+        "close": 9.3254
+      }
+    },
+    {
+      "label": "finnhub_URA_205: $54.95 (+2.83%)",
+      "region": [
+        125,
+        150,
+        250,
+        275
+      ],
+      "color": "#006f3d",
+      "trend": "up",
+      "ohlc": {
+        "open": 53.1,
+        "high": 54.99,
+        "low": 51.97,
+        "close": 54.95
+      }
+    },
+    {
+      "label": "finnhub_DBC_206: $24.72 (-0.12%)",
+      "region": [
+        150,
+        175,
+        250,
+        275
+      ],
+      "color": "#390031",
+      "trend": "down",
+      "ohlc": {
+        "open": 24.69,
+        "high": 24.75,
+        "low": 24.62,
+        "close": 24.72
+      }
+    },
+    {
+      "label": "finnhub_PDBC_207: $14.70 (-0.07%)",
+      "region": [
+        175,
+        200,
+        250,
+        275
+      ],
+      "color": "#380029",
+      "trend": "down",
+      "ohlc": {
+        "open": 14.69,
+        "high": 14.715,
+        "low": 14.625,
+        "close": 14.7
+      }
+    },
+    {
+      "label": "finnhub_XLB_208: $53.36 (+0.76%)",
+      "region": [
+        200,
+        225,
+        250,
+        275
+      ],
+      "color": "#00463c",
+      "trend": "up",
+      "ohlc": {
+        "open": 52.96,
+        "high": 53.5,
+        "low": 52.91,
+        "close": 53.36
+      }
+    },
+    {
+      "label": "finnhub_REMX_209: $94.69 (+3.69%)",
+      "region": [
+        225,
+        250,
+        250,
+        275
+      ],
+      "color": "#008045",
+      "trend": "up",
+      "ohlc": {
+        "open": 91.165,
+        "high": 95.18,
+        "low": 91.165,
+        "close": 94.69
+      }
+    },
+    {
+      "label": "finnhub_derived_dbb_MACD_321: $24.04 (+1.48%)",
+      "region": [
+        25,
+        50,
+        400,
+        425
+      ],
+      "color": "#005430",
+      "trend": "up",
+      "ohlc": {
+        "open": 23.98,
+        "high": 24.1,
+        "low": 23.965,
+        "close": 24.04
+      }
+    },
+    {
+      "label": "finnhub_derived_dbc_FEAR_GREED_332: $24.72 (-0.12%)",
+      "region": [
+        300,
+        325,
+        400,
+        425
+      ],
+      "color": "#390031",
+      "trend": "down",
+      "ohlc": {
+        "open": 24.69,
+        "high": 24.75,
+        "low": 24.62,
+        "close": 24.72
+      }
+    },
+    {
+      "label": "finnhub_derived_brk_b_VWAP_343: $494.51 (+0.09%)",
+      "region": [
+        75,
+        100,
+        425,
+        450
+      ],
+      "color": "#00385e",
+      "trend": "up",
+      "ohlc": {
+        "open": 493.49,
+        "high": 495.22,
+        "low": 488.26,
+        "close": 494.51
+      }
+    },
+    {
+      "label": "finnhub_derived_gdx_BOLL_354: $110.70 (+0.37%)",
+      "region": [
+        350,
+        375,
+        425,
+        450
+      ],
+      "color": "#003e47",
+      "trend": "up",
+      "ohlc": {
+        "open": 107,
+        "high": 111.5,
+        "low": 106.47,
+        "close": 110.7
+      }
+    },
+    {
+      "label": "finnhub_derived_xme_BTC_LAG_CORRELATION_365: $119.37 (+1.41%)",
+      "region": [
+        125,
+        150,
+        450,
+        475
+      ],
+      "color": "#005348",
+      "trend": "up",
+      "ohlc": {
+        "open": 116.39,
+        "high": 119.9,
+        "low": 116.045,
+        "close": 119.37
+      }
+    },
+    {
+      "label": "finnhub_derived_xlb_OBV_376: $53.36 (+0.76%)",
+      "region": [
+        400,
+        425,
+        450,
+        475
+      ],
+      "color": "#00463c",
+      "trend": "up",
+      "ohlc": {
+        "open": 52.96,
+        "high": 53.5,
+        "low": 52.91,
+        "close": 53.36
+      }
+    },
+    {
+      "label": "finnhub_derived_qqq_EMA_387: $607.87 (+1.07%)",
+      "region": [
+        175,
+        200,
+        475,
+        500
+      ],
+      "color": "#004c61",
+      "trend": "up",
+      "ohlc": {
+        "open": 602.4,
+        "high": 608.99,
+        "low": 599.73,
+        "close": 607.87
+      }
+    },
+    {
+      "label": "finnhub_derived_uso_ARB_SPREAD_398: $80.76 (-0.17%)",
+      "region": [
+        450,
+        475,
+        475,
+        500
+      ],
+      "color": "#3a0042",
+      "trend": "down",
+      "ohlc": {
+        "open": 81.19,
+        "high": 81.22,
+        "low": 79.8,
+        "close": 80.76
+      }
+    },
+    {
+      "label": "coingecko_bitcoin_210: 73.73370439948692",
+      "region": [
+        250,
+        275,
+        250,
+        275
+      ],
+      "color": "#570041",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_ethereum_211: 97.08112068355791",
+      "region": [
+        275,
+        300,
+        250,
+        275
+      ],
+      "color": "#590045",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_tether_212: 65.45287866326876",
+      "region": [
+        300,
+        325,
+        250,
+        275
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_binancecoin_213: 20.163785362673757",
+      "region": [
+        325,
+        350,
+        250,
+        275
+      ],
+      "color": "#4c002e",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_solana_214: 33.8806944240033",
+      "region": [
+        350,
+        375,
+        250,
+        275
+      ],
+      "color": "#500035",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_ripple_215: 64.82215430093518",
+      "region": [
+        375,
+        400,
+        250,
+        275
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_usdc_216: 47.89048077033531",
+      "region": [
+        400,
+        425,
+        250,
+        275
+      ],
+      "color": "#53003b",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_staked-ether_217: 94.02010703692477",
+      "region": [
+        425,
+        450,
+        250,
+        275
+      ],
+      "color": "#590045",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_cardano_218: 7.190612796392671",
+      "region": [
+        450,
+        475,
+        250,
+        275
+      ],
+      "color": "#44001f",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_avalanche-2_219: 41.44146300348211",
+      "region": [
+        475,
+        500,
+        250,
+        275
+      ],
+      "color": "#520038",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_dogecoin_220: 16.29064903289923",
+      "region": [
+        0,
+        25,
+        275,
+        300
+      ],
+      "color": "#4a002b",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_polkadot_221: 14.670885773850317",
+      "region": [
+        25,
+        50,
+        275,
+        300
+      ],
+      "color": "#490029",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_tron_222: 83.8326762969346",
+      "region": [
+        50,
+        75,
+        275,
+        300
+      ],
+      "color": "#580043",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_chainlink_223: 85.98128513416785",
+      "region": [
+        75,
+        100,
+        275,
+        300
+      ],
+      "color": "#580043",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_polygon-ecosystem-token_224: 5.597949273343838",
+      "region": [
+        100,
+        125,
+        275,
+        300
+      ],
+      "color": "#42001e",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_bitcoin_225: 82.901421539506",
+      "region": [
+        125,
+        150,
+        275,
+        300
+      ],
+      "color": "#580043",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_ethereum_226: 1.7745515871437356",
+      "region": [
+        150,
+        175,
+        275,
+        300
+      ],
+      "color": "#3a001e",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_tether_227: 88.23704833386313",
+      "region": [
+        175,
+        200,
+        275,
+        300
+      ],
+      "color": "#590044",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_binancecoin_228: 3.9793583630695073",
+      "region": [
+        200,
+        225,
+        275,
+        300
+      ],
+      "color": "#3f001e",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_solana_229: 26.640907362979437",
+      "region": [
+        225,
+        250,
+        275,
+        300
+      ],
+      "color": "#4e0032",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_staked-ether_BOLL_322: 8.484327924839619",
+      "region": [
+        50,
+        75,
+        400,
+        425
+      ],
+      "color": "#450022",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_binancecoin_BTC_LAG_CORRELATION_333: 42.9172780137149",
+      "region": [
+        325,
+        350,
+        400,
+        425
+      ],
+      "color": "#520039",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_polygon-ecosystem-token_OBV_344: 57.416996359858366",
+      "region": [
+        100,
+        125,
+        425,
+        450
+      ],
+      "color": "#55003d",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_dogecoin_EMA_355: 68.03229586738992",
+      "region": [
+        375,
+        400,
+        425,
+        450
+      ],
+      "color": "#560040",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_usdc_ARB_SPREAD_366: 91.99448495466073",
+      "region": [
+        150,
+        175,
+        450,
+        475
+      ],
+      "color": "#590044",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_tether_MFI_377: 64.09691768618359",
+      "region": [
+        425,
+        450,
+        450,
+        475
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_chainlink_SMA_388: 15.656805064280043",
+      "region": [
+        200,
+        225,
+        475,
+        500
+      ],
+      "color": "#4a002a",
+      "trend": "stable"
+    },
+    {
+      "label": "coingecko_derived_avalanche-2_BTC_VOL_RATIO_399: 99.20772083505321",
+      "region": [
+        475,
+        500,
+        475,
+        500
+      ],
+      "color": "#5a0046",
+      "trend": "stable"
+    },
+    {
+      "label": "coinmarketcap_BTC_230: $66,170.66 (+5.03%)",
+      "region": [
+        250,
+        275,
+        275,
+        300
+      ],
+      "color": "#009ba8",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_ETH_231: $1,956.73 (+7.22%)",
+      "region": [
+        275,
+        300,
+        275,
+        300
+      ],
+      "color": "#00c773",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_USDT_232: $1.00 (+0.02%)",
+      "region": [
+        300,
+        325,
+        275,
+        300
+      ],
+      "color": "#00371e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_BNB_233: $612.59 (+5.07%)",
+      "region": [
+        325,
+        350,
+        275,
+        300
+      ],
+      "color": "#009c61",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_SOL_234: $83.56 (+9.04%)",
+      "region": [
+        350,
+        375,
+        275,
+        300
+      ],
+      "color": "#00eb43",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_USDC_235: $1.00 (-0.01%)",
+      "region": [
+        375,
+        400,
+        275,
+        300
+      ],
+      "color": "#37001e",
+      "trend": "down"
+    },
+    {
+      "label": "coinmarketcap_XRP_236: $1.40 (+5.27%)",
+      "region": [
+        400,
+        425,
+        275,
+        300
+      ],
+      "color": "#00a01e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_ADA_237: $0.28 (+8.33%)",
+      "region": [
+        425,
+        450,
+        275,
+        300
+      ],
+      "color": "#00dd1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_DOGE_238: $0.10 (+5.24%)",
+      "region": [
+        450,
+        475,
+        275,
+        300
+      ],
+      "color": "#009f1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_AVAX_239: $9.39 (+13.15%)",
+      "region": [
+        475,
+        500,
+        275,
+        300
+      ],
+      "color": "#00ff23",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_BTC_240: $66,170.66 (+5.03%)",
+      "region": [
+        0,
+        25,
+        300,
+        325
+      ],
+      "color": "#009ba8",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_ETH_241: $1,956.73 (+7.22%)",
+      "region": [
+        25,
+        50,
+        300,
+        325
+      ],
+      "color": "#00c773",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_USDT_242: $1.00 (+0.02%)",
+      "region": [
+        50,
+        75,
+        300,
+        325
+      ],
+      "color": "#00371e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_BNB_243: $612.59 (+5.07%)",
+      "region": [
+        75,
+        100,
+        300,
+        325
+      ],
+      "color": "#009c61",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_SOL_244: $83.56 (+9.04%)",
+      "region": [
+        100,
+        125,
+        300,
+        325
+      ],
+      "color": "#00eb43",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_USDC_245: $1.00 (-0.01%)",
+      "region": [
+        125,
+        150,
+        300,
+        325
+      ],
+      "color": "#37001e",
+      "trend": "down"
+    },
+    {
+      "label": "coinmarketcap_XRP_246: $1.40 (+5.27%)",
+      "region": [
+        150,
+        175,
+        300,
+        325
+      ],
+      "color": "#00a01e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_ADA_247: $0.28 (+8.33%)",
+      "region": [
+        175,
+        200,
+        300,
+        325
+      ],
+      "color": "#00dd1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_DOGE_248: $0.10 (+5.23%)",
+      "region": [
+        200,
+        225,
+        300,
+        325
+      ],
+      "color": "#009f1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_AVAX_249: $9.39 (+13.15%)",
+      "region": [
+        225,
+        250,
+        300,
+        325
+      ],
+      "color": "#00ff23",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_bnb_EMA_323: $612.59 (+5.07%)",
+      "region": [
+        75,
+        100,
+        400,
+        425
+      ],
+      "color": "#009c61",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_sol_ARB_SPREAD_334: $83.56 (+9.04%)",
+      "region": [
+        350,
+        375,
+        400,
+        425
+      ],
+      "color": "#00eb43",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_usdc_MFI_345: $1.00 (-0.01%)",
+      "region": [
+        125,
+        150,
+        425,
+        450
+      ],
+      "color": "#37001e",
+      "trend": "down"
+    },
+    {
+      "label": "coinmarketcap_derived_xrp_SMA_356: $1.40 (+5.27%)",
+      "region": [
+        400,
+        425,
+        425,
+        450
+      ],
+      "color": "#00a01e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_ada_BTC_VOL_RATIO_367: $0.28 (+8.33%)",
+      "region": [
+        175,
+        200,
+        450,
+        475
+      ],
+      "color": "#00dd1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_doge_SENTIMENT_SCORE_378: $0.10 (+5.23%)",
+      "region": [
+        450,
+        475,
+        450,
+        475
+      ],
+      "color": "#009f1e",
+      "trend": "up"
+    },
+    {
+      "label": "coinmarketcap_derived_avax_STOCH_389: $9.39 (+13.15%)",
+      "region": [
+        225,
+        250,
+        475,
+        500
+      ],
+      "color": "#00ff23",
+      "trend": "up"
+    },
+    {
+      "label": "whale_alert_250: 50.83201932892084",
+      "region": [
+        250,
+        275,
+        300,
+        325
+      ],
+      "color": "#54003c",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_251: 6.836216515103266",
+      "region": [
+        275,
+        300,
+        300,
+        325
+      ],
+      "color": "#43001f",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_252: 22.93818474261232",
+      "region": [
+        300,
+        325,
+        300,
+        325
+      ],
+      "color": "#4d0030",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_253: 29.00768479431318",
+      "region": [
+        325,
+        350,
+        300,
+        325
+      ],
+      "color": "#4f0033",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_254: 89.77757050100186",
+      "region": [
+        350,
+        375,
+        300,
+        325
+      ],
+      "color": "#590044",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_255: 65.50616075887102",
+      "region": [
+        375,
+        400,
+        300,
+        325
+      ],
+      "color": "#56003f",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_256: 52.46058632928754",
+      "region": [
+        400,
+        425,
+        300,
+        325
+      ],
+      "color": "#54003c",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_257: 13.828164094803874",
+      "region": [
+        425,
+        450,
+        300,
+        325
+      ],
+      "color": "#490028",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_258: 14.468959610607113",
+      "region": [
+        450,
+        475,
+        300,
+        325
+      ],
+      "color": "#490029",
+      "trend": "stable"
+    },
+    {
+      "label": "whale_alert_259: 4.820978477329385",
+      "region": [
+        475,
+        500,
+        300,
+        325
+      ],
+      "color": "#41001e",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_SMA_324: 92.8399767258804",
+      "region": [
+        100,
+        125,
+        400,
+        425
+      ],
+      "color": "#590045",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_BTC_VOL_RATIO_335: 34.43092434003818",
+      "region": [
+        375,
+        400,
+        400,
+        425
+      ],
+      "color": "#500036",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_SENTIMENT_SCORE_346: 1.2074472291705107",
+      "region": [
+        150,
+        175,
+        425,
+        450
+      ],
+      "color": "#38001e",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_STOCH_357: 13.793206035015771",
+      "region": [
+        425,
+        450,
+        425,
+        450
+      ],
+      "color": "#490028",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_RSI_368: 88.32974910618667",
+      "region": [
+        200,
+        225,
+        450,
+        475
+      ],
+      "color": "#590044",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_TRENDS_MOMENTUM_379: 13.922644616331537",
+      "region": [
+        475,
+        500,
+        450,
+        475
+      ],
+      "color": "#490029",
+      "trend": "stable"
+    },
+    {
+      "label": "whalealert_derived_btc_ATR_390: 19.941966095304963",
+      "region": [
+        250,
+        275,
+        475,
+        500
+      ],
+      "color": "#4c002e",
+      "trend": "stable"
+    },
+    {
+      "label": "sec_edgar_bridgewater_260: OK",
+      "region": [
+        0,
+        25,
+        325,
+        350
+      ],
+      "color": "#00ff1e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_renaissance_261: $63.50 (+3185.00%)",
+      "region": [
+        25,
+        50,
+        325,
+        350
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_citadel_262: $64.15 (+6510.00%)",
+      "region": [
+        50,
+        75,
+        325,
+        350
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_twosigma_263: OK",
+      "region": [
+        75,
+        100,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "sec_edgar_millennium_264: $59.50 (+4328.00%)",
+      "region": [
+        100,
+        125,
+        325,
+        350
+      ],
+      "color": "#00ff3e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_aapl_265: OK",
+      "region": [
+        125,
+        150,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "sec_edgar_berkshire_266: OK",
+      "region": [
+        150,
+        175,
+        325,
+        350
+      ],
+      "color": "#00ff1e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_bridgewater_267: OK",
+      "region": [
+        175,
+        200,
+        325,
+        350
+      ],
+      "color": "#00ff1e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_renaissance_268: $63.50 (+3185.00%)",
+      "region": [
+        200,
+        225,
+        325,
+        350
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_citadel_269: $64.15 (+6510.00%)",
+      "region": [
+        225,
+        250,
+        325,
+        350
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_1423053_STOCH_325: $64.15 (+6510.00%)",
+      "region": [
+        125,
+        150,
+        400,
+        425
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_1067983_RSI_336: OK",
+      "region": [
+        400,
+        425,
+        400,
+        425
+      ],
+      "color": "#00ff1e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_1178128_TRENDS_MOMENTUM_347: OK",
+      "region": [
+        175,
+        200,
+        425,
+        450
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "sec_edgar_derived_1350694_ATR_358: OK",
+      "region": [
+        450,
+        475,
+        425,
+        450
+      ],
+      "color": "#00ff1e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_1273087_MACD_369: $59.50 (+4328.00%)",
+      "region": [
+        225,
+        250,
+        450,
+        475
+      ],
+      "color": "#00ff3e",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_1037389_FEAR_GREED_380: $63.50 (+3185.00%)",
+      "region": [
+        0,
+        25,
+        475,
+        500
+      ],
+      "color": "#00ff3f",
+      "trend": "up"
+    },
+    {
+      "label": "sec_edgar_derived_0000320193_VWAP_391: OK",
+      "region": [
+        275,
+        300,
+        475,
+        500
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_GDX_270: OK",
+      "region": [
+        250,
+        275,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_GDXJ_271: OK",
+      "region": [
+        275,
+        300,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_XLE_272: OK",
+      "region": [
+        300,
+        325,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_XOP_273: $149.56 (+0.05%)",
+      "region": [
+        325,
+        350,
+        325,
+        350
+      ],
+      "color": "#00374c",
+      "trend": "up"
+    },
+    {
+      "label": "alphavantage_UNG_274: OK",
+      "region": [
+        350,
+        375,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_SLX_275: OK",
+      "region": [
+        375,
+        400,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_DBB_276: OK",
+      "region": [
+        400,
+        425,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_XME_277: OK",
+      "region": [
+        425,
+        450,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_PDBC_278: OK",
+      "region": [
+        450,
+        475,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_WEAT_279: OK",
+      "region": [
+        475,
+        500,
+        325,
+        350
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_soyb_ATR_326: $23.57 (+0.43%)",
+      "region": [
+        150,
+        175,
+        400,
+        425
+      ],
+      "color": "#003f30",
+      "trend": "up"
+    },
+    {
+      "label": "alphavantage_derived_xme_MACD_337: OK",
+      "region": [
+        425,
+        450,
+        400,
+        425
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_xop_FEAR_GREED_348: OK",
+      "region": [
+        200,
+        225,
+        425,
+        450
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_iwm_VWAP_359: OK",
+      "region": [
+        475,
+        500,
+        425,
+        450
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_corn_BOLL_370: OK",
+      "region": [
+        250,
+        275,
+        450,
+        475
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_dbb_BTC_LAG_CORRELATION_381: OK",
+      "region": [
+        25,
+        50,
+        475,
+        500
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_derived_xle_OBV_392: OK",
+      "region": [
+        300,
+        325,
+        475,
+        500
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_wti_310: OK",
+      "region": [
+        250,
+        275,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_brent_311: OK",
+      "region": [
+        275,
+        300,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_natural_gas_312: OK",
+      "region": [
+        300,
+        325,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_copper_313: OK",
+      "region": [
+        325,
+        350,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_aluminum_314: OK",
+      "region": [
+        350,
+        375,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_wheat_315: OK",
+      "region": [
+        375,
+        400,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_corn_316: OK",
+      "region": [
+        400,
+        425,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_cotton_317: OK",
+      "region": [
+        425,
+        450,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_sugar_318: OK",
+      "region": [
+        450,
+        475,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_coffee_319: OK",
+      "region": [
+        475,
+        500,
+        375,
+        400
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_coffee_MFI_329: OK",
+      "region": [
+        225,
+        250,
+        400,
+        425
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_wti_SMA_340: OK",
+      "region": [
+        0,
+        25,
+        425,
+        450
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_brent_BTC_VOL_RATIO_351: OK",
+      "region": [
+        275,
+        300,
+        425,
+        450
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_natural_gas_SENTIMENT_SCORE_362: OK",
+      "region": [
+        50,
+        75,
+        450,
+        475
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_copper_STOCH_373: OK",
+      "region": [
+        325,
+        350,
+        450,
+        475
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "alphavantage_commodity_derived_aluminum_RSI_384: $3,133.98 (+8.97%)",
+      "region": [
+        100,
+        125,
+        475,
+        500
+      ],
+      "color": "#00ea7a",
+      "trend": "up"
+    },
+    {
+      "label": "alphavantage_commodity_derived_wheat_TRENDS_MOMENTUM_395: OK",
+      "region": [
+        375,
+        400,
+        475,
+        500
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "ecb_USD_280: $1.18 (+0.06%)",
+      "region": [
+        0,
+        25,
+        350,
+        375
+      ],
+      "color": "#00381e",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_JPY_281: $182.44 (-0.59%)",
+      "region": [
+        25,
+        50,
+        350,
+        375
+      ],
+      "color": "#42004f",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_BGN_282: $1.96",
+      "region": [
+        50,
+        75,
+        350,
+        375
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "ecb_CZK_283: $24.22 (-0.01%)",
+      "region": [
+        75,
+        100,
+        350,
+        375
+      ],
+      "color": "#370031",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_DKK_284: $7.47 (-0.01%)",
+      "region": [
+        100,
+        125,
+        350,
+        375
+      ],
+      "color": "#370020",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_GBP_285: $0.87 (+0.03%)",
+      "region": [
+        125,
+        150,
+        350,
+        375
+      ],
+      "color": "#00371e",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_HUF_286: $379.65 (+0.17%)",
+      "region": [
+        150,
+        175,
+        350,
+        375
+      ],
+      "color": "#003a5a",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_PLN_287: $4.22 (-0.07%)",
+      "region": [
+        175,
+        200,
+        350,
+        375
+      ],
+      "color": "#38001e",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_RON_288: $5.10 (+0.04%)",
+      "region": [
+        200,
+        225,
+        350,
+        375
+      ],
+      "color": "#00371e",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_SEK_289: $10.70 (+0.07%)",
+      "region": [
+        225,
+        250,
+        350,
+        375
+      ],
+      "color": "#003825",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_derived_pln_VWAP_327: $4.22 (-0.07%)",
+      "region": [
+        175,
+        200,
+        400,
+        425
+      ],
+      "color": "#38001e",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_derived_ron_BOLL_338: $5.10 (+0.04%)",
+      "region": [
+        450,
+        475,
+        400,
+        425
+      ],
+      "color": "#00371e",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_derived_sek_BTC_LAG_CORRELATION_349: $10.70 (+0.07%)",
+      "region": [
+        225,
+        250,
+        425,
+        450
+      ],
+      "color": "#003825",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_derived_usd_OBV_360: $1.18 (+0.06%)",
+      "region": [
+        0,
+        25,
+        450,
+        475
+      ],
+      "color": "#00381e",
+      "trend": "up"
+    },
+    {
+      "label": "ecb_derived_jpy_EMA_371: $182.44 (-0.59%)",
+      "region": [
+        275,
+        300,
+        450,
+        475
+      ],
+      "color": "#42004f",
+      "trend": "down"
+    },
+    {
+      "label": "ecb_derived_bgn_ARB_SPREAD_382: $1.96",
+      "region": [
+        50,
+        75,
+        475,
+        500
+      ],
+      "color": "#00001e",
+      "trend": "stable"
+    },
+    {
+      "label": "ecb_derived_czk_MFI_393: $24.22 (-0.01%)",
+      "region": [
+        325,
+        350,
+        475,
+        500
+      ],
+      "color": "#370031",
+      "trend": "down"
+    },
+    {
+      "label": "glassnode_BTC_290: 92.54196597946546",
+      "region": [
+        250,
+        275,
+        350,
+        375
+      ],
+      "color": "#590044",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_ETH_291: 39.057729426896934",
+      "region": [
+        275,
+        300,
+        350,
+        375
+      ],
+      "color": "#520038",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_LTC_292: 0.40425842024794933",
+      "region": [
+        300,
+        325,
+        350,
+        375
+      ],
+      "color": "#34001e",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_BCH_293: 69.90897892795256",
+      "region": [
+        325,
+        350,
+        350,
+        375
+      ],
+      "color": "#570040",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_USDT_294: 73.52267115639363",
+      "region": [
+        350,
+        375,
+        350,
+        375
+      ],
+      "color": "#570041",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_bch_OBV_328: 44.5538786415957",
+      "region": [
+        200,
+        225,
+        400,
+        425
+      ],
+      "color": "#53003a",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_usdt_EMA_339: 62.03145979097272",
+      "region": [
+        475,
+        500,
+        400,
+        425
+      ],
+      "color": "#55003e",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_btc_ARB_SPREAD_350: 93.95671159645052",
+      "region": [
+        250,
+        275,
+        425,
+        450
+      ],
+      "color": "#590045",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_eth_MFI_361: 23.863763421839824",
+      "region": [
+        25,
+        50,
+        450,
+        475
+      ],
+      "color": "#4d0030",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_ltc_SMA_372: 26.096544118962207",
+      "region": [
+        300,
+        325,
+        450,
+        475
+      ],
+      "color": "#4e0032",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_bch_BTC_VOL_RATIO_383: 9.31816254752692",
+      "region": [
+        75,
+        100,
+        475,
+        500
+      ],
+      "color": "#460023",
+      "trend": "stable"
+    },
+    {
+      "label": "glassnode_derived_usdt_SENTIMENT_SCORE_394: 38.78007224739869",
+      "region": [
+        350,
+        375,
+        475,
+        500
+      ],
+      "color": "#510037",
+      "trend": "stable"
+    },
+    {
+      "label": "google_trends_oil_price_295: $29.00 (+1.00%)",
+      "region": [
+        375,
+        400,
+        350,
+        375
+      ],
+      "color": "#004b33",
+      "trend": "up"
+    },
+    {
+      "label": "google_trends_bitcoin_296: $41.00 (-1.00%)",
+      "region": [
+        400,
+        425,
+        350,
+        375
+      ],
+      "color": "#4b0038",
+      "trend": "down"
+    },
+    {
+      "label": "google_trends_inflation_297: $38.00 (-1.00%)",
+      "region": [
+        425,
+        450,
+        350,
+        375
+      ],
+      "color": "#4b0037",
+      "trend": "down"
+    },
+    {
+      "label": "google_trends_recession_298: $29.00 (-13.00%)",
+      "region": [
+        450,
+        475,
+        350,
+        375
+      ],
+      "color": "#ff0033",
+      "trend": "down"
+    },
+    {
+      "label": "google_trends_ai_299: $65.00 (+3.00%)",
+      "region": [
+        475,
+        500,
+        350,
+        375
+      ],
+      "color": "#00733f",
+      "trend": "up"
+    },
+    {
+      "label": "google_trends_crypto_300: $25.00 (-1.00%)",
+      "region": [
+        0,
+        25,
+        375,
+        400
+      ],
+      "color": "#4b0031",
+      "trend": "down"
+    },
+    {
+      "label": "google_trends_nasdaq_301: $26.00 (+2.00%)",
+      "region": [
+        25,
+        50,
+        375,
+        400
+      ],
+      "color": "#005f32",
+      "trend": "up"
+    },
+    {
+      "label": "google_trends_gold_price_302: $31.00 (-3.00%)",
+      "region": [
+        50,
+        75,
+        375,
+        400
+      ],
+      "color": "#730034",
+      "trend": "down"
+    },
+    {
+      "label": "sentiment_SPY_303: 20.13004024577133",
+      "region": [
+        75,
+        100,
+        375,
+        400
+      ],
+      "color": "#4c002e",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_QQQ_304: 6.28328416866667",
+      "region": [
+        100,
+        125,
+        375,
+        400
+      ],
+      "color": "#43001e",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_GOLD_305: 36.31583196631768",
+      "region": [
+        125,
+        150,
+        375,
+        400
+      ],
+      "color": "#510037",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_OIL_306: 31.886216318742832",
+      "region": [
+        150,
+        175,
+        375,
+        400
+      ],
+      "color": "#500035",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_SILVER_307: 16.34673674159789",
+      "region": [
+        175,
+        200,
+        375,
+        400
+      ],
+      "color": "#4a002b",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_BTC_308: 9.795927918448555",
+      "region": [
+        200,
+        225,
+        375,
+        400
+      ],
+      "color": "#460024",
+      "trend": "stable"
+    },
+    {
+      "label": "sentiment_ETH_309: 5.095473814552709",
+      "region": [
+        225,
+        250,
+        375,
+        400
+      ],
+      "color": "#41001e",
+      "trend": "stable"
+    }
+  ]
+}

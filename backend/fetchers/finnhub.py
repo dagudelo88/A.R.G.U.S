@@ -16,7 +16,7 @@ class FinnhubFetcher(BaseFetcher):
         url = f"https://finnhub.io/api/v1/quote?symbol={self.symbol}&token={self.api_key}"
         
         def fetch():
-            with urllib.request.urlopen(url, timeout=5) as response:
+            with urllib.request.urlopen(url, timeout=10) as response:
                 return json.loads(response.read().decode())
                 
         data = await asyncio.to_thread(fetch)

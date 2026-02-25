@@ -1949,7 +1949,7 @@ metrics:
     g: volume
     b: change
   symbol: AVAXUSDT
-- name: fred_GDP_150
+- name: fred_VIXCLS_150
   source: FRED
   region:
   - 250
@@ -1961,8 +1961,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: GDP
-- name: fred_PAYEMS_151
+  series_id: VIXCLS
+- name: fred_STLFSI4_151
   source: FRED
   region:
   - 275
@@ -1974,8 +1974,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: PAYEMS
-- name: fred_IR3TIB01EZQ156N_152
+  series_id: STLFSI4
+- name: fred_T10Y2Y_152
   source: FRED
   region:
   - 300
@@ -1987,8 +1987,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: IR3TIB01EZQ156N
-- name: fred_INTDSRUSM193N_153
+  series_id: T10Y2Y
+- name: fred_DCOILWTICO_153
   source: FRED
   region:
   - 325
@@ -2000,8 +2000,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: INTDSRUSM193N
-- name: fred_VIXCLS_154
+  series_id: DCOILWTICO
+- name: fred_DCOILBRENTEU_154
   source: FRED
   region:
   - 350
@@ -2013,8 +2013,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: VIXCLS
-- name: fred_STLFSI4_155
+  series_id: DCOILBRENTEU
+- name: fred_DHHNGSP_155
   source: FRED
   region:
   - 375
@@ -2026,8 +2026,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: STLFSI4
-- name: fred_CPIAUCSL_156
+  series_id: DHHNGSP
+- name: fred_PCOPPUSDM_156
   source: FRED
   region:
   - 400
@@ -2039,8 +2039,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: CPIAUCSL
-- name: fred_UNRATE_157
+  series_id: PCOPPUSDM
+- name: fred_PALUMUSDM_157
   source: FRED
   region:
   - 425
@@ -2052,8 +2052,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: UNRATE
-- name: fred_FEDFUNDS_158
+  series_id: PALUMUSDM
+- name: fred_PNICKUSDM_158
   source: FRED
   region:
   - 450
@@ -2065,8 +2065,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: FEDFUNDS
-- name: fred_DGS10_159
+  series_id: PNICKUSDM
+- name: fred_PIORECRUSDM_159
   source: FRED
   region:
   - 475
@@ -2078,8 +2078,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: DGS10
-- name: fred_M2SL_160
+  series_id: PIORECRUSDM
+- name: fred_CPIAUCSL_160
   source: FRED
   region:
   - 0
@@ -2091,8 +2091,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: M2SL
-- name: fred_WALCL_161
+  series_id: CPIAUCSL
+- name: fred_UNRATE_161
   source: FRED
   region:
   - 25
@@ -2104,8 +2104,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: WALCL
-- name: fred_GDP_162
+  series_id: UNRATE
+- name: fred_FEDFUNDS_162
   source: FRED
   region:
   - 50
@@ -2117,8 +2117,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: GDP
-- name: fred_PAYEMS_163
+  series_id: FEDFUNDS
+- name: fred_DGS10_163
   source: FRED
   region:
   - 75
@@ -2130,8 +2130,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: PAYEMS
-- name: fred_IR3TIB01EZQ156N_164
+  series_id: DGS10
+- name: fred_M2SL_164
   source: FRED
   region:
   - 100
@@ -2143,8 +2143,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: IR3TIB01EZQ156N
-- name: fred_INTDSRUSM193N_165
+  series_id: M2SL
+- name: fred_WALCL_165
   source: FRED
   region:
   - 125
@@ -2156,8 +2156,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: INTDSRUSM193N
-- name: fred_VIXCLS_166
+  series_id: WALCL
+- name: fred_GDP_166
   source: FRED
   region:
   - 150
@@ -2169,8 +2169,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: VIXCLS
-- name: fred_STLFSI4_167
+  series_id: GDP
+- name: fred_PAYEMS_167
   source: FRED
   region:
   - 175
@@ -2182,8 +2182,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: STLFSI4
-- name: fred_CPIAUCSL_168
+  series_id: PAYEMS
+- name: fred_IR3TIB01EZQ156N_168
   source: FRED
   region:
   - 200
@@ -2195,8 +2195,8 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: CPIAUCSL
-- name: fred_UNRATE_169
+  series_id: IR3TIB01EZQ156N
+- name: fred_INTDSRUSM193N_169
   source: FRED
   region:
   - 225
@@ -2208,7 +2208,7 @@ metrics:
     r: value
     g: val_g
     b: val_b
-  series_id: UNRATE
+  series_id: INTDSRUSM193N
 - name: finnhub_GOOGL_170
   source: FINNHUB
   region:
@@ -2417,7 +2417,7 @@ metrics:
     g: volume
     b: change
   symbol: SLV
-- name: finnhub_USO_186
+- name: finnhub_GDX_186
   source: FINNHUB
   region:
   - 150
@@ -2429,8 +2429,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: USO
-- name: finnhub_BNO_187
+  symbol: GDX
+- name: finnhub_GDXJ_187
   source: FINNHUB
   region:
   - 175
@@ -2442,8 +2442,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: BNO
-- name: finnhub_CPER_188
+  symbol: GDXJ
+- name: finnhub_USO_188
   source: FINNHUB
   region:
   - 200
@@ -2455,8 +2455,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: CPER
-- name: finnhub_DBA_189
+  symbol: USO
+- name: finnhub_BNO_189
   source: FINNHUB
   region:
   - 225
@@ -2468,8 +2468,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DBA
-- name: finnhub_URA_190
+  symbol: BNO
+- name: finnhub_UNG_190
   source: FINNHUB
   region:
   - 250
@@ -2481,8 +2481,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: URA
-- name: finnhub_DBC_191
+  symbol: UNG
+- name: finnhub_XLE_191
   source: FINNHUB
   region:
   - 275
@@ -2494,8 +2494,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DBC
-- name: finnhub_AAPL_192
+  symbol: XLE
+- name: finnhub_XOP_192
   source: FINNHUB
   region:
   - 300
@@ -2507,8 +2507,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AAPL
-- name: finnhub_MSFT_193
+  symbol: XOP
+- name: finnhub_AMLP_193
   source: FINNHUB
   region:
   - 325
@@ -2520,8 +2520,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: MSFT
-- name: finnhub_GOOGL_194
+  symbol: AMLP
+- name: finnhub_CPER_194
   source: FINNHUB
   region:
   - 350
@@ -2533,8 +2533,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GOOGL
-- name: finnhub_AMZN_195
+  symbol: CPER
+- name: finnhub_DBB_195
   source: FINNHUB
   region:
   - 375
@@ -2546,8 +2546,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: AMZN
-- name: finnhub_META_196
+  symbol: DBB
+- name: finnhub_SLX_196
   source: FINNHUB
   region:
   - 400
@@ -2559,8 +2559,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: META
-- name: finnhub_TSLA_197
+  symbol: SLX
+- name: finnhub_XME_197
   source: FINNHUB
   region:
   - 425
@@ -2572,8 +2572,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: TSLA
-- name: finnhub_NVDA_198
+  symbol: XME
+- name: finnhub_FCX_198
   source: FINNHUB
   region:
   - 450
@@ -2585,8 +2585,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: NVDA
-- name: finnhub_BRK.B_199
+  symbol: FCX
+- name: finnhub_NEM_199
   source: FINNHUB
   region:
   - 475
@@ -2598,21 +2598,20 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: BRK.B
-- name: finnhub_SPY_200
+  symbol: NEM
+- name: finnhub_DBA_200
   source: FINNHUB
   region:
   - 0
   - 25
   - 250
   - 275
-  vital: true
   rgb:
     r: price
     g: volume
     b: change
-  symbol: SPY
-- name: finnhub_QQQ_201
+  symbol: DBA
+- name: finnhub_WEAT_201
   source: FINNHUB
   region:
   - 25
@@ -2624,8 +2623,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: QQQ
-- name: finnhub_DIA_202
+  symbol: WEAT
+- name: finnhub_CORN_202
   source: FINNHUB
   region:
   - 50
@@ -2637,8 +2636,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DIA
-- name: finnhub_IWM_203
+  symbol: CORN
+- name: finnhub_SOYB_203
   source: FINNHUB
   region:
   - 75
@@ -2650,8 +2649,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: IWM
-- name: finnhub_VOO_204
+  symbol: SOYB
+- name: finnhub_CANE_204
   source: FINNHUB
   region:
   - 100
@@ -2663,8 +2662,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VOO
-- name: finnhub_VTI_205
+  symbol: CANE
+- name: finnhub_URA_205
   source: FINNHUB
   region:
   - 125
@@ -2676,8 +2675,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VTI
-- name: finnhub_EFA_206
+  symbol: URA
+- name: finnhub_DBC_206
   source: FINNHUB
   region:
   - 150
@@ -2689,8 +2688,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: EFA
-- name: finnhub_VIX_207
+  symbol: DBC
+- name: finnhub_PDBC_207
   source: FINNHUB
   region:
   - 175
@@ -2702,8 +2701,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: VIX
-- name: finnhub_GLD_208
+  symbol: PDBC
+- name: finnhub_XLB_208
   source: FINNHUB
   region:
   - 200
@@ -2715,8 +2714,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GLD
-- name: finnhub_SLV_209
+  symbol: XLB
+- name: finnhub_REMX_209
   source: FINNHUB
   region:
   - 225
@@ -2728,7 +2727,7 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: SLV
+  symbol: REMX
 - name: coingecko_bitcoin_210
   source: COINGECKO
   region:
@@ -3499,7 +3498,7 @@ metrics:
     g: val_g
     b: val_b
   cik: '1423053'
-- name: alphavantage_IBM_270
+- name: alphavantage_GDX_270
   source: ALPHAVANTAGE
   region:
   - 250
@@ -3511,8 +3510,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: IBM
-- name: alphavantage_MSFT_271
+  symbol: GDX
+- name: alphavantage_GDXJ_271
   source: ALPHAVANTAGE
   region:
   - 275
@@ -3524,8 +3523,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: MSFT
-- name: alphavantage_BABA_272
+  symbol: GDXJ
+- name: alphavantage_XLE_272
   source: ALPHAVANTAGE
   region:
   - 300
@@ -3537,8 +3536,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: BABA
-- name: alphavantage_TSM_273
+  symbol: XLE
+- name: alphavantage_XOP_273
   source: ALPHAVANTAGE
   region:
   - 325
@@ -3550,8 +3549,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: TSM
-- name: alphavantage_JPM_274
+  symbol: XOP
+- name: alphavantage_UNG_274
   source: ALPHAVANTAGE
   region:
   - 350
@@ -3563,8 +3562,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: JPM
-- name: alphavantage_DIS_275
+  symbol: UNG
+- name: alphavantage_SLX_275
   source: ALPHAVANTAGE
   region:
   - 375
@@ -3576,8 +3575,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: DIS
-- name: alphavantage_HD_276
+  symbol: SLX
+- name: alphavantage_DBB_276
   source: ALPHAVANTAGE
   region:
   - 400
@@ -3589,8 +3588,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: HD
-- name: alphavantage_PG_277
+  symbol: DBB
+- name: alphavantage_XME_277
   source: ALPHAVANTAGE
   region:
   - 425
@@ -3602,8 +3601,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: PG
-- name: alphavantage_V_278
+  symbol: XME
+- name: alphavantage_PDBC_278
   source: ALPHAVANTAGE
   region:
   - 450
@@ -3615,8 +3614,8 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: V
-- name: alphavantage_UNH_279
+  symbol: PDBC
+- name: alphavantage_WEAT_279
   source: ALPHAVANTAGE
   region:
   - 475
@@ -3628,7 +3627,7 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: UNH
+  symbol: WEAT
 - name: ecb_USD_280
   source: ECB
   region:
@@ -3824,11 +3823,39 @@ metrics:
     g: volume
     b: change
   symbol: USDT
-- name: google_trends_inflation_295
+- name: google_trends_oil_price_295
   source: GOOGLE_TRENDS
   region:
   - 375
   - 400
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: oil price
+  keyword: oil price
+- name: google_trends_bitcoin_296
+  source: GOOGLE_TRENDS
+  region:
+  - 400
+  - 425
+  - 350
+  - 375
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: bitcoin
+  keyword: bitcoin
+- name: google_trends_inflation_297
+  source: GOOGLE_TRENDS
+  region:
+  - 425
+  - 450
   - 350
   - 375
   vital: false
@@ -3838,11 +3865,11 @@ metrics:
     b: change
   symbol: inflation
   keyword: inflation
-- name: google_trends_recession_296
+- name: google_trends_recession_298
   source: GOOGLE_TRENDS
   region:
-  - 400
-  - 425
+  - 450
+  - 475
   - 350
   - 375
   vital: false
@@ -3852,11 +3879,11 @@ metrics:
     b: change
   symbol: recession
   keyword: recession
-- name: google_trends_ai_297
+- name: google_trends_ai_299
   source: GOOGLE_TRENDS
   region:
-  - 425
-  - 450
+  - 475
+  - 500
   - 350
   - 375
   vital: false
@@ -3866,35 +3893,7 @@ metrics:
     b: change
   symbol: ai
   keyword: ai
-- name: google_trends_crypto_298
-  source: GOOGLE_TRENDS
-  region:
-  - 450
-  - 475
-  - 350
-  - 375
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: crypto
-  keyword: crypto
-- name: google_trends_nasdaq_299
-  source: GOOGLE_TRENDS
-  region:
-  - 475
-  - 500
-  - 350
-  - 375
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: nasdaq
-  keyword: nasdaq
-- name: google_trends_bitcoin_300
+- name: google_trends_crypto_300
   source: GOOGLE_TRENDS
   region:
   - 0
@@ -3906,9 +3905,9 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: bitcoin
-  keyword: bitcoin
-- name: google_trends_inflation_301
+  symbol: crypto
+  keyword: crypto
+- name: google_trends_nasdaq_301
   source: GOOGLE_TRENDS
   region:
   - 25
@@ -3920,9 +3919,9 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: inflation
-  keyword: inflation
-- name: google_trends_recession_302
+  symbol: nasdaq
+  keyword: nasdaq
+- name: google_trends_gold_price_302
   source: GOOGLE_TRENDS
   region:
   - 50
@@ -3934,69 +3933,13 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: recession
-  keyword: recession
-- name: sentiment_QQQ_303
+  symbol: gold price
+  keyword: gold price
+- name: sentiment_SPY_303
   source: SENTIMENT
   region:
   - 75
   - 100
-  - 375
-  - 400
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: QQQ
-  asset: QQQ
-- name: sentiment_GOLD_304
-  source: SENTIMENT
-  region:
-  - 100
-  - 125
-  - 375
-  - 400
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: GOLD
-  asset: GOLD
-- name: sentiment_BTC_305
-  source: SENTIMENT
-  region:
-  - 125
-  - 150
-  - 375
-  - 400
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: BTC
-  asset: BTC
-- name: sentiment_ETH_306
-  source: SENTIMENT
-  region:
-  - 150
-  - 175
-  - 375
-  - 400
-  vital: false
-  rgb:
-    r: price
-    g: volume
-    b: change
-  symbol: ETH
-  asset: ETH
-- name: sentiment_SPY_307
-  source: SENTIMENT
-  region:
-  - 175
-  - 200
   - 375
   - 400
   vital: false
@@ -4006,11 +3949,11 @@ metrics:
     b: change
   symbol: SPY
   asset: SPY
-- name: sentiment_QQQ_308
+- name: sentiment_QQQ_304
   source: SENTIMENT
   region:
-  - 200
-  - 225
+  - 100
+  - 125
   - 375
   - 400
   vital: false
@@ -4020,7 +3963,63 @@ metrics:
     b: change
   symbol: QQQ
   asset: QQQ
-- name: sentiment_GOLD_309
+- name: sentiment_GOLD_305
+  source: SENTIMENT
+  region:
+  - 125
+  - 150
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: GOLD
+  asset: GOLD
+- name: sentiment_OIL_306
+  source: SENTIMENT
+  region:
+  - 150
+  - 175
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: OIL
+  asset: OIL
+- name: sentiment_SILVER_307
+  source: SENTIMENT
+  region:
+  - 175
+  - 200
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: SILVER
+  asset: SILVER
+- name: sentiment_BTC_308
+  source: SENTIMENT
+  region:
+  - 200
+  - 225
+  - 375
+  - 400
+  vital: false
+  rgb:
+    r: price
+    g: volume
+    b: change
+  symbol: BTC
+  asset: BTC
+- name: sentiment_ETH_309
   source: SENTIMENT
   region:
   - 225
@@ -4032,10 +4031,10 @@ metrics:
     r: price
     g: volume
     b: change
-  symbol: GOLD
-  asset: GOLD
-- name: binance_derived_AVAXUSDT_ATR_310
-  source: BINANCE
+  symbol: ETH
+  asset: ETH
+- name: alphavantage_commodity_wti_310
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 250
   - 275
@@ -4043,12 +4042,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: AVAXUSDT
-- name: fred_derived_STLFSI4_VWAP_311
-  source: FRED
+    r: price
+    g: volume
+    b: change
+  symbol: WTI
+- name: alphavantage_commodity_brent_311
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 275
   - 300
@@ -4056,12 +4055,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: STLFSI4
-- name: finnhub_derived_AAPL_OBV_312
-  source: FINNHUB
+    r: price
+    g: volume
+    b: change
+  symbol: BRENT
+- name: alphavantage_commodity_natural_gas_312
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 300
   - 325
@@ -4069,12 +4068,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: AAPL
-- name: coingecko_derived_chainlink_MFI_313
-  source: COINGECKO
+    r: price
+    g: volume
+    b: change
+  symbol: NATURAL_GAS
+- name: alphavantage_commodity_copper_313
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 325
   - 350
@@ -4082,12 +4081,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  coin_id: chainlink
-- name: coinmarketcap_derived_SOL_SENTIMENT_SCORE_314
-  source: COINMARKETCAP
+    r: price
+    g: volume
+    b: change
+  symbol: COPPER
+- name: alphavantage_commodity_aluminum_314
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 350
   - 375
@@ -4095,12 +4094,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_TRENDS_MOMENTUM_315
-  source: WHALEALERT
+    r: price
+    g: volume
+    b: change
+  symbol: ALUMINUM
+- name: alphavantage_commodity_wheat_315
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 375
   - 400
@@ -4108,11 +4107,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_1350694_FEAR_GREED_316
-  source: SEC_EDGAR
+    r: price
+    g: volume
+    b: change
+  symbol: WHEAT
+- name: alphavantage_commodity_corn_316
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 400
   - 425
@@ -4120,12 +4120,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-  cik: '1350694'
-- name: alphavantage_derived_BABA_BTC_LAG_CORRELATION_317
-  source: ALPHAVANTAGE
+    r: price
+    g: volume
+    b: change
+  symbol: CORN
+- name: alphavantage_commodity_cotton_317
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 425
   - 450
@@ -4133,12 +4133,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: BABA
-- name: ecb_derived_RON_ARB_SPREAD_318
-  source: ECB
+    r: price
+    g: volume
+    b: change
+  symbol: COTTON
+- name: alphavantage_commodity_sugar_318
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 450
   - 475
@@ -4146,12 +4146,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_BTC_VOL_RATIO_319
-  source: GLASSNODE
+    r: price
+    g: volume
+    b: change
+  symbol: SUGAR
+- name: alphavantage_commodity_coffee_319
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 475
   - 500
@@ -4159,12 +4159,12 @@ metrics:
   - 400
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: USDT
-- name: binance_derived_BTCEUR_RSI_320
-  source: BINANCE
+    r: price
+    g: volume
+    b: change
+  symbol: COFFEE
+- name: fred_derived_cpiaucsl_RSI_320
+  source: FRED
   region:
   - 0
   - 25
@@ -4172,12 +4172,12 @@ metrics:
   - 425
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: BTCEUR
-- name: fred_derived_INTDSRUSM193N_MACD_321
-  source: FRED
+    r: val_g
+    g: value
+    b: val_g
+  series_id: CPIAUCSL
+- name: finnhub_derived_dbb_MACD_321
+  source: FINNHUB
   region:
   - 25
   - 50
@@ -4185,12 +4185,12 @@ metrics:
   - 425
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: INTDSRUSM193N
-- name: finnhub_derived_DIA_BOLL_322
-  source: FINNHUB
+    r: change
+    g: price
+    b: volume
+  symbol: DBB
+- name: coingecko_derived_staked-ether_BOLL_322
+  source: COINGECKO
   region:
   - 50
   - 75
@@ -4201,9 +4201,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: DIA
-- name: coingecko_derived_cardano_EMA_323
-  source: COINGECKO
+  coin_id: staked-ether
+- name: coinmarketcap_derived_bnb_EMA_323
+  source: COINMARKETCAP
   region:
   - 75
   - 100
@@ -4214,9 +4214,9 @@ metrics:
     r: change
     g: price
     b: volume
-  coin_id: cardano
-- name: coinmarketcap_derived_SOL_SMA_324
-  source: COINMARKETCAP
+  symbol: BNB
+- name: whalealert_derived_btc_SMA_324
+  source: WHALEALERT
   region:
   - 100
   - 125
@@ -4224,12 +4224,11 @@ metrics:
   - 425
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_STOCH_325
-  source: WHALEALERT
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_1423053_STOCH_325
+  source: SEC_EDGAR
   region:
   - 125
   - 150
@@ -4240,8 +4239,9 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_1178128_ATR_326
-  source: SEC_EDGAR
+  cik: '1423053'
+- name: alphavantage_derived_soyb_ATR_326
+  source: ALPHAVANTAGE
   region:
   - 150
   - 175
@@ -4249,12 +4249,12 @@ metrics:
   - 425
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-  cik: '1178128'
-- name: alphavantage_derived_IWM_VWAP_327
-  source: ALPHAVANTAGE
+    r: change
+    g: price
+    b: volume
+  symbol: SOYB
+- name: ecb_derived_pln_VWAP_327
+  source: ECB
   region:
   - 175
   - 200
@@ -4265,9 +4265,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: IWM
-- name: ecb_derived_RON_OBV_328
-  source: ECB
+  symbol: PLN
+- name: glassnode_derived_bch_OBV_328
+  source: GLASSNODE
   region:
   - 200
   - 225
@@ -4278,9 +4278,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_MFI_329
-  source: GLASSNODE
+  symbol: BCH
+- name: alphavantage_commodity_derived_coffee_MFI_329
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 225
   - 250
@@ -4291,8 +4291,8 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: USDT
-- name: binance_derived_LTCUSDT_SENTIMENT_SCORE_330
+  symbol: COFFEE
+- name: binance_derived_ltcusdt_SENTIMENT_SCORE_330
   source: BINANCE
   region:
   - 250
@@ -4305,7 +4305,7 @@ metrics:
     g: price
     b: volume
   symbol: LTCUSDT
-- name: fred_derived_PAYEMS_TRENDS_MOMENTUM_331
+- name: fred_derived_stlfsi4_TRENDS_MOMENTUM_331
   source: FRED
   region:
   - 275
@@ -4317,8 +4317,8 @@ metrics:
     r: val_g
     g: value
     b: val_g
-  series_id: PAYEMS
-- name: finnhub_derived_CPER_FEAR_GREED_332
+  series_id: STLFSI4
+- name: finnhub_derived_dbc_FEAR_GREED_332
   source: FINNHUB
   region:
   - 300
@@ -4330,7 +4330,7 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: CPER
+  symbol: DBC
 - name: coingecko_derived_binancecoin_BTC_LAG_CORRELATION_333
   source: COINGECKO
   region:
@@ -4344,7 +4344,7 @@ metrics:
     g: price
     b: volume
   coin_id: binancecoin
-- name: coinmarketcap_derived_SOL_ARB_SPREAD_334
+- name: coinmarketcap_derived_sol_ARB_SPREAD_334
   source: COINMARKETCAP
   region:
   - 350
@@ -4357,7 +4357,7 @@ metrics:
     g: price
     b: volume
   symbol: SOL
-- name: whalealert_derived_BTC_BTC_VOL_RATIO_335
+- name: whalealert_derived_btc_BTC_VOL_RATIO_335
   source: WHALEALERT
   region:
   - 375
@@ -4382,7 +4382,7 @@ metrics:
     g: mock_val
     b: val_g
   cik: '1067983'
-- name: alphavantage_derived_PG_MACD_337
+- name: alphavantage_derived_xme_MACD_337
   source: ALPHAVANTAGE
   region:
   - 425
@@ -4394,8 +4394,8 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: PG
-- name: ecb_derived_RON_BOLL_338
+  symbol: XME
+- name: ecb_derived_ron_BOLL_338
   source: ECB
   region:
   - 450
@@ -4408,7 +4408,7 @@ metrics:
     g: price
     b: volume
   symbol: RON
-- name: glassnode_derived_USDT_EMA_339
+- name: glassnode_derived_usdt_EMA_339
   source: GLASSNODE
   region:
   - 475
@@ -4421,8 +4421,8 @@ metrics:
     g: price
     b: volume
   symbol: USDT
-- name: binance_derived_LTCBTC_SMA_340
-  source: BINANCE
+- name: alphavantage_commodity_derived_wti_SMA_340
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 0
   - 25
@@ -4433,9 +4433,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: LTCBTC
-- name: fred_derived_WALCL_STOCH_341
-  source: FRED
+  symbol: WTI
+- name: binance_derived_linkbtc_STOCH_341
+  source: BINANCE
   region:
   - 25
   - 50
@@ -4443,12 +4443,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: WALCL
-- name: finnhub_derived_NVDA_ATR_342
-  source: FINNHUB
+    r: change
+    g: price
+    b: volume
+  symbol: LINKBTC
+- name: fred_derived_fedfunds_ATR_342
+  source: FRED
   region:
   - 50
   - 75
@@ -4456,12 +4456,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: NVDA
-- name: coingecko_derived_chainlink_VWAP_343
-  source: COINGECKO
+    r: val_g
+    g: value
+    b: val_g
+  series_id: FEDFUNDS
+- name: finnhub_derived_brk_b_VWAP_343
+  source: FINNHUB
   region:
   - 75
   - 100
@@ -4472,9 +4472,9 @@ metrics:
     r: change
     g: price
     b: volume
-  coin_id: chainlink
-- name: coinmarketcap_derived_SOL_OBV_344
-  source: COINMARKETCAP
+  symbol: BRK.B
+- name: coingecko_derived_polygon-ecosystem-token_OBV_344
+  source: COINGECKO
   region:
   - 100
   - 125
@@ -4485,9 +4485,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_MFI_345
-  source: WHALEALERT
+  coin_id: polygon-ecosystem-token
+- name: coinmarketcap_derived_usdc_MFI_345
+  source: COINMARKETCAP
   region:
   - 125
   - 150
@@ -4495,11 +4495,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_1423053_SENTIMENT_SCORE_346
-  source: SEC_EDGAR
+    r: change
+    g: price
+    b: volume
+  symbol: USDC
+- name: whalealert_derived_btc_SENTIMENT_SCORE_346
+  source: WHALEALERT
   region:
   - 150
   - 175
@@ -4510,9 +4511,8 @@ metrics:
     r: val_b
     g: mock_val
     b: val_g
-  cik: '1423053'
-- name: alphavantage_derived_BABA_TRENDS_MOMENTUM_347
-  source: ALPHAVANTAGE
+- name: sec_edgar_derived_1178128_TRENDS_MOMENTUM_347
+  source: SEC_EDGAR
   region:
   - 175
   - 200
@@ -4520,12 +4520,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: BABA
-- name: ecb_derived_RON_FEAR_GREED_348
-  source: ECB
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: '1178128'
+- name: alphavantage_derived_xop_FEAR_GREED_348
+  source: ALPHAVANTAGE
   region:
   - 200
   - 225
@@ -4536,9 +4536,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_BTC_LAG_CORRELATION_349
-  source: GLASSNODE
+  symbol: XOP
+- name: ecb_derived_sek_BTC_LAG_CORRELATION_349
+  source: ECB
   region:
   - 225
   - 250
@@ -4549,9 +4549,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: USDT
-- name: binance_derived_SOLUSDT_ARB_SPREAD_350
-  source: BINANCE
+  symbol: SEK
+- name: glassnode_derived_btc_ARB_SPREAD_350
+  source: GLASSNODE
   region:
   - 250
   - 275
@@ -4562,9 +4562,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SOLUSDT
-- name: fred_derived_DGS10_BTC_VOL_RATIO_351
-  source: FRED
+  symbol: BTC
+- name: alphavantage_commodity_derived_brent_BTC_VOL_RATIO_351
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 275
   - 300
@@ -4572,12 +4572,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: DGS10
-- name: finnhub_derived_GLD_RSI_352
-  source: FINNHUB
+    r: change
+    g: price
+    b: volume
+  symbol: BRENT
+- name: binance_derived_dogeusdt_RSI_352
+  source: BINANCE
   region:
   - 300
   - 325
@@ -4588,9 +4588,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: GLD
-- name: coingecko_derived_cardano_MACD_353
-  source: COINGECKO
+  symbol: DOGEUSDT
+- name: fred_derived_dcoilwtico_MACD_353
+  source: FRED
   region:
   - 325
   - 350
@@ -4598,12 +4598,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  coin_id: cardano
-- name: coinmarketcap_derived_SOL_BOLL_354
-  source: COINMARKETCAP
+    r: val_g
+    g: value
+    b: val_g
+  series_id: DCOILWTICO
+- name: finnhub_derived_gdx_BOLL_354
+  source: FINNHUB
   region:
   - 350
   - 375
@@ -4614,9 +4614,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_EMA_355
-  source: WHALEALERT
+  symbol: GDX
+- name: coingecko_derived_dogecoin_EMA_355
+  source: COINGECKO
   region:
   - 375
   - 400
@@ -4624,11 +4624,12 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_0000320193_SMA_356
-  source: SEC_EDGAR
+    r: change
+    g: price
+    b: volume
+  coin_id: dogecoin
+- name: coinmarketcap_derived_xrp_SMA_356
+  source: COINMARKETCAP
   region:
   - 400
   - 425
@@ -4636,15 +4637,40 @@ metrics:
   - 450
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-  cik: 0000320193
-- name: alphavantage_derived_IWM_STOCH_357
-  source: ALPHAVANTAGE
+    r: change
+    g: price
+    b: volume
+  symbol: XRP
+- name: whalealert_derived_btc_STOCH_357
+  source: WHALEALERT
   region:
   - 425
   - 450
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_1350694_ATR_358
+  source: SEC_EDGAR
+  region:
+  - 450
+  - 475
+  - 425
+  - 450
+  vital: false
+  rgb:
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: '1350694'
+- name: alphavantage_derived_iwm_VWAP_359
+  source: ALPHAVANTAGE
+  region:
+  - 475
+  - 500
   - 425
   - 450
   vital: false
@@ -4653,34 +4679,8 @@ metrics:
     g: price
     b: volume
   symbol: IWM
-- name: ecb_derived_RON_ATR_358
+- name: ecb_derived_usd_OBV_360
   source: ECB
-  region:
-  - 450
-  - 475
-  - 425
-  - 450
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_VWAP_359
-  source: GLASSNODE
-  region:
-  - 475
-  - 500
-  - 425
-  - 450
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: USDT
-- name: binance_derived_XRPBTC_OBV_360
-  source: BINANCE
   region:
   - 0
   - 25
@@ -4691,9 +4691,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: XRPBTC
-- name: fred_derived_UNRATE_MFI_361
-  source: FRED
+  symbol: USD
+- name: glassnode_derived_eth_MFI_361
+  source: GLASSNODE
   region:
   - 25
   - 50
@@ -4701,12 +4701,12 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: UNRATE
-- name: finnhub_derived_GOOGL_SENTIMENT_SCORE_362
-  source: FINNHUB
+    r: change
+    g: price
+    b: volume
+  symbol: ETH
+- name: alphavantage_commodity_derived_natural_gas_SENTIMENT_SCORE_362
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 50
   - 75
@@ -4717,9 +4717,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: GOOGL
-- name: coingecko_derived_binancecoin_TRENDS_MOMENTUM_363
-  source: COINGECKO
+  symbol: NATURAL_GAS
+- name: binance_derived_ltcbtc_TRENDS_MOMENTUM_363
+  source: BINANCE
   region:
   - 75
   - 100
@@ -4730,9 +4730,9 @@ metrics:
     r: change
     g: price
     b: volume
-  coin_id: binancecoin
-- name: coinmarketcap_derived_SOL_FEAR_GREED_364
-  source: COINMARKETCAP
+  symbol: LTCBTC
+- name: fred_derived_m2sl_FEAR_GREED_364
+  source: FRED
   region:
   - 100
   - 125
@@ -4740,12 +4740,12 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_BTC_LAG_CORRELATION_365
-  source: WHALEALERT
+    r: val_g
+    g: value
+    b: val_g
+  series_id: M2SL
+- name: finnhub_derived_xme_BTC_LAG_CORRELATION_365
+  source: FINNHUB
   region:
   - 125
   - 150
@@ -4753,11 +4753,12 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_1037389_ARB_SPREAD_366
-  source: SEC_EDGAR
+    r: change
+    g: price
+    b: volume
+  symbol: XME
+- name: coingecko_derived_usdc_ARB_SPREAD_366
+  source: COINGECKO
   region:
   - 150
   - 175
@@ -4765,12 +4766,12 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-  cik: '1037389'
-- name: alphavantage_derived_PG_BTC_VOL_RATIO_367
-  source: ALPHAVANTAGE
+    r: change
+    g: price
+    b: volume
+  coin_id: usdc
+- name: coinmarketcap_derived_ada_BTC_VOL_RATIO_367
+  source: COINMARKETCAP
   region:
   - 175
   - 200
@@ -4781,9 +4782,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: PG
-- name: ecb_derived_RON_RSI_368
-  source: ECB
+  symbol: ADA
+- name: whalealert_derived_btc_RSI_368
+  source: WHALEALERT
   region:
   - 200
   - 225
@@ -4791,105 +4792,14 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_MACD_369
-  source: GLASSNODE
-  region:
-  - 225
-  - 250
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: USDT
-- name: binance_derived_BNBUSDT_BOLL_370
-  source: BINANCE
-  region:
-  - 250
-  - 275
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: BNBUSDT
-- name: fred_derived_STLFSI4_EMA_371
-  source: FRED
-  region:
-  - 275
-  - 300
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: STLFSI4
-- name: finnhub_derived_VOO_SMA_372
-  source: FINNHUB
-  region:
-  - 300
-  - 325
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: VOO
-- name: coingecko_derived_chainlink_STOCH_373
-  source: COINGECKO
-  region:
-  - 325
-  - 350
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  coin_id: chainlink
-- name: coinmarketcap_derived_SOL_ATR_374
-  source: COINMARKETCAP
-  region:
-  - 350
-  - 375
-  - 450
-  - 475
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_VWAP_375
-  source: WHALEALERT
-  region:
-  - 375
-  - 400
-  - 450
-  - 475
-  vital: false
-  rgb:
     r: val_b
     g: mock_val
     b: val_g
-- name: sec_edgar_derived_1273087_OBV_376
+- name: sec_edgar_derived_1273087_MACD_369
   source: SEC_EDGAR
   region:
-  - 400
-  - 425
+  - 225
+  - 250
   - 450
   - 475
   vital: false
@@ -4898,8 +4808,99 @@ metrics:
     g: mock_val
     b: val_g
   cik: '1273087'
-- name: alphavantage_derived_BABA_MFI_377
+- name: alphavantage_derived_corn_BOLL_370
   source: ALPHAVANTAGE
+  region:
+  - 250
+  - 275
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: CORN
+- name: ecb_derived_jpy_EMA_371
+  source: ECB
+  region:
+  - 275
+  - 300
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: JPY
+- name: glassnode_derived_ltc_SMA_372
+  source: GLASSNODE
+  region:
+  - 300
+  - 325
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: LTC
+- name: alphavantage_commodity_derived_copper_STOCH_373
+  source: ALPHAVANTAGE_COMMODITY
+  region:
+  - 325
+  - 350
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: COPPER
+- name: binance_derived_dotusdt_ATR_374
+  source: BINANCE
+  region:
+  - 350
+  - 375
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: DOTUSDT
+- name: fred_derived_dhhngsp_VWAP_375
+  source: FRED
+  region:
+  - 375
+  - 400
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: DHHNGSP
+- name: finnhub_derived_xlb_OBV_376
+  source: FINNHUB
+  region:
+  - 400
+  - 425
+  - 450
+  - 475
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: XLB
+- name: coingecko_derived_tether_MFI_377
+  source: COINGECKO
   region:
   - 425
   - 450
@@ -4910,9 +4911,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: BABA
-- name: ecb_derived_RON_SENTIMENT_SCORE_378
-  source: ECB
+  coin_id: tether
+- name: coinmarketcap_derived_doge_SENTIMENT_SCORE_378
+  source: COINMARKETCAP
   region:
   - 450
   - 475
@@ -4923,9 +4924,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_TRENDS_MOMENTUM_379
-  source: GLASSNODE
+  symbol: DOGE
+- name: whalealert_derived_btc_TRENDS_MOMENTUM_379
+  source: WHALEALERT
   region:
   - 475
   - 500
@@ -4933,12 +4934,11 @@ metrics:
   - 475
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: USDT
-- name: binance_derived_ETHBTC_FEAR_GREED_380
-  source: BINANCE
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_1037389_FEAR_GREED_380
+  source: SEC_EDGAR
   region:
   - 0
   - 25
@@ -4946,12 +4946,12 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: ETHBTC
-- name: fred_derived_INTDSRUSM193N_BTC_LAG_CORRELATION_381
-  source: FRED
+    r: val_b
+    g: mock_val
+    b: val_g
+  cik: '1037389'
+- name: alphavantage_derived_dbb_BTC_LAG_CORRELATION_381
+  source: ALPHAVANTAGE
   region:
   - 25
   - 50
@@ -4959,12 +4959,12 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: val_g
-    g: value
-    b: val_g
-  series_id: INTDSRUSM193N
-- name: finnhub_derived_URA_ARB_SPREAD_382
-  source: FINNHUB
+    r: change
+    g: price
+    b: volume
+  symbol: DBB
+- name: ecb_derived_bgn_ARB_SPREAD_382
+  source: ECB
   region:
   - 50
   - 75
@@ -4975,9 +4975,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: URA
-- name: coingecko_derived_cardano_BTC_VOL_RATIO_383
-  source: COINGECKO
+  symbol: BGN
+- name: glassnode_derived_bch_BTC_VOL_RATIO_383
+  source: GLASSNODE
   region:
   - 75
   - 100
@@ -4988,9 +4988,9 @@ metrics:
     r: change
     g: price
     b: volume
-  coin_id: cardano
-- name: coinmarketcap_derived_SOL_RSI_384
-  source: COINMARKETCAP
+  symbol: BCH
+- name: alphavantage_commodity_derived_aluminum_RSI_384
+  source: ALPHAVANTAGE_COMMODITY
   region:
   - 100
   - 125
@@ -5001,9 +5001,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_MACD_385
-  source: WHALEALERT
+  symbol: ALUMINUM
+- name: binance_derived_dogebtc_MACD_385
+  source: BINANCE
   region:
   - 125
   - 150
@@ -5011,11 +5011,12 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_1350694_BOLL_386
-  source: SEC_EDGAR
+    r: change
+    g: price
+    b: volume
+  symbol: DOGEBTC
+- name: fred_derived_gdp_BOLL_386
+  source: FRED
   region:
   - 150
   - 175
@@ -5023,12 +5024,12 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: val_b
-    g: mock_val
+    r: val_g
+    g: value
     b: val_g
-  cik: '1350694'
-- name: alphavantage_derived_IWM_EMA_387
-  source: ALPHAVANTAGE
+  series_id: GDP
+- name: finnhub_derived_qqq_EMA_387
+  source: FINNHUB
   region:
   - 175
   - 200
@@ -5039,9 +5040,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: IWM
-- name: ecb_derived_RON_SMA_388
-  source: ECB
+  symbol: QQQ
+- name: coingecko_derived_chainlink_SMA_388
+  source: COINGECKO
   region:
   - 200
   - 225
@@ -5052,9 +5053,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_STOCH_389
-  source: GLASSNODE
+  coin_id: chainlink
+- name: coinmarketcap_derived_avax_STOCH_389
+  source: COINMARKETCAP
   region:
   - 225
   - 250
@@ -5065,9 +5066,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: USDT
-- name: binance_derived_BTCGBP_ATR_390
-  source: BINANCE
+  symbol: AVAX
+- name: whalealert_derived_btc_ATR_390
+  source: WHALEALERT
   region:
   - 250
   - 275
@@ -5075,12 +5076,11 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: BTCGBP
-- name: fred_derived_PAYEMS_VWAP_391
-  source: FRED
+    r: val_b
+    g: mock_val
+    b: val_g
+- name: sec_edgar_derived_0000320193_VWAP_391
+  source: SEC_EDGAR
   region:
   - 275
   - 300
@@ -5088,12 +5088,12 @@ metrics:
   - 500
   vital: false
   rgb:
-    r: val_g
-    g: value
+    r: val_b
+    g: mock_val
     b: val_g
-  series_id: PAYEMS
-- name: finnhub_derived_SPY_OBV_392
-  source: FINNHUB
+  cik: 0000320193
+- name: alphavantage_derived_xle_OBV_392
+  source: ALPHAVANTAGE
   region:
   - 300
   - 325
@@ -5104,9 +5104,9 @@ metrics:
     r: change
     g: price
     b: volume
-  symbol: SPY
-- name: coingecko_derived_binancecoin_MFI_393
-  source: COINGECKO
+  symbol: XLE
+- name: ecb_derived_czk_MFI_393
+  source: ECB
   region:
   - 325
   - 350
@@ -5117,76 +5117,12 @@ metrics:
     r: change
     g: price
     b: volume
-  coin_id: binancecoin
-- name: coinmarketcap_derived_SOL_SENTIMENT_SCORE_394
-  source: COINMARKETCAP
+  symbol: CZK
+- name: glassnode_derived_usdt_SENTIMENT_SCORE_394
+  source: GLASSNODE
   region:
   - 350
   - 375
-  - 475
-  - 500
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: SOL
-- name: whalealert_derived_BTC_TRENDS_MOMENTUM_395
-  source: WHALEALERT
-  region:
-  - 375
-  - 400
-  - 475
-  - 500
-  vital: false
-  rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-- name: sec_edgar_derived_1178128_FEAR_GREED_396
-  source: SEC_EDGAR
-  region:
-  - 400
-  - 425
-  - 475
-  - 500
-  vital: false
-  rgb:
-    r: val_b
-    g: mock_val
-    b: val_g
-  cik: '1178128'
-- name: alphavantage_derived_PG_BTC_LAG_CORRELATION_397
-  source: ALPHAVANTAGE
-  region:
-  - 425
-  - 450
-  - 475
-  - 500
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: PG
-- name: ecb_derived_RON_ARB_SPREAD_398
-  source: ECB
-  region:
-  - 450
-  - 475
-  - 475
-  - 500
-  vital: false
-  rgb:
-    r: change
-    g: price
-    b: volume
-  symbol: RON
-- name: glassnode_derived_USDT_BTC_VOL_RATIO_399
-  source: GLASSNODE
-  region:
-  - 475
-  - 500
   - 475
   - 500
   vital: false
@@ -5195,3 +5131,68 @@ metrics:
     g: price
     b: volume
   symbol: USDT
+- name: alphavantage_commodity_derived_wheat_TRENDS_MOMENTUM_395
+  source: ALPHAVANTAGE_COMMODITY
+  region:
+  - 375
+  - 400
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: WHEAT
+- name: binance_derived_solusdt_FEAR_GREED_396
+  source: BINANCE
+  region:
+  - 400
+  - 425
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: SOLUSDT
+- name: fred_derived_palumusdm_BTC_LAG_CORRELATION_397
+  source: FRED
+  region:
+  - 425
+  - 450
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: val_g
+    g: value
+    b: val_g
+  series_id: PALUMUSDM
+- name: finnhub_derived_uso_ARB_SPREAD_398
+  source: FINNHUB
+  region:
+  - 450
+  - 475
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  symbol: USO
+- name: coingecko_derived_avalanche-2_BTC_VOL_RATIO_399
+  source: COINGECKO
+  region:
+  - 475
+  - 500
+  - 475
+  - 500
+  vital: false
+  rgb:
+    r: change
+    g: price
+    b: volume
+  coin_id: avalanche-2

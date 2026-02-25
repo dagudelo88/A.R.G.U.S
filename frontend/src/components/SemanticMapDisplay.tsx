@@ -22,12 +22,24 @@ export default function SemanticMapDisplay({ testStatuses, layout = 'vertical' }
     const [isZoomed, setIsZoomed] = useState(false);
 
     const handleExportData = () => {
-        // 1. Export JSON Logs
+        // 1. Export JSON Logs - Include ALL metrics (success and error)
         const allMetrics = Object.values(testStatuses)
-            .flatMap(s => (s.status === 'success' && s.metrics ? s.metrics : []));
+            .flatMap(s => s.metrics || []);
+
+        const exportData = {
+            metadata: {
+                total_metrics: allMetrics.length,
+                successful_metrics: allMetrics.filter(m => !m.color?.includes('#ff') && !m.label?.includes('CACHED')).length,
+                cached_metrics: allMetrics.filter(m => m.label?.includes('CACHED')).length,
+                error_metrics: allMetrics.filter(m => m.color?.includes('#ff') && !m.label?.includes('CACHED')).length,
+                export_timestamp: new Date().toISOString(),
+                grid_coverage: `${Math.round((allMetrics.length / 400) * 100)}%`
+            },
+            metrics: allMetrics
+        };
 
         if (allMetrics.length > 0) {
-            const dataStr = JSON.stringify(allMetrics, null, 2);
+            const dataStr = JSON.stringify(exportData, null, 2);
             const blob = new Blob([dataStr], { type: 'application/json' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
@@ -247,12 +259,39 @@ export default function SemanticMapDisplay({ testStatuses, layout = 'vertical' }
                 </div>
 
                 {/* Logs Column */}
-                <div className={`bg-black border border-gray-800 rounded p-4 flex flex-col min-h-0 h-full ${layout === 'horizontal' ? 'flex-[2] min-w-0' : 'flex-1 mt-2'}`}>
+                <div className={`bg-black border border-gray-800 rounded p-4 flex flex-col min-h-0 ${layout === 'horizontal' ? 'flex-[2] min-w-0 max-h-[600px]' : 'flex-1 mt-2 max-h-[500px]'}`}>
                     <div className="text-sm text-argus-neon font-bold uppercase tracking-widest border-b border-gray-800 pb-2 mb-2 sticky top-0 bg-black z-10 flex justify-between flex-shrink-0">
                         <span>MAPPED TARGETS</span>
+                        <div className="text-xs text-gray-500 flex items-center gap-2">
+                            <span className={`px-2 py-1 rounded text-xs ${
+                                Object.keys(testStatuses).length > 0 && Object.values(testStatuses).some(s => s.metrics && s.metrics.length > 0)
+                                    ? 'bg-blue-900 text-blue-300'
+                                    : 'bg-green-900 text-green-300'
+                            }`}>
+                                {Object.keys(testStatuses).length > 0 && Object.values(testStatuses).some(s => s.metrics && s.metrics.length > 0)
+                                    ? 'LIVE PIPELINE DATA'
+                                    : 'TEST DATA'}
+                            </span>
+                        </div>
                         <div className="flex items-center gap-2">
-                            <span>({Object.values(testStatuses).reduce((acc, status) => acc + (status.metrics?.length || 0), 0)} / 400 blocks)</span>
-                            <span className="text-gray-500 text-xs">[{Math.round((Object.values(testStatuses).reduce((acc, status) => acc + (status.metrics?.length || 0), 0) / 400) * 100)}%]</span>
+                            {(() => {
+                                const totalMetrics = Object.values(testStatuses).reduce((acc, status) => acc + (status.metrics?.length || 0), 0);
+                                const allMetrics = Object.values(testStatuses).flatMap(s => s.metrics || []);
+                                const errorMetrics = allMetrics.filter(m => m.color?.includes('#ff') && !m.label?.includes('CACHED')).length;
+                                const cachedMetrics = allMetrics.filter(m => m.label?.includes('CACHED')).length;
+                                const successMetrics = totalMetrics - errorMetrics - cachedMetrics;
+
+                                return (
+                                    <>
+                                        <span className={errorMetrics > 0 ? 'text-red-400' : errorMetrics === 0 && cachedMetrics === 0 ? 'text-green-400' : 'text-yellow-400'}>
+                                            ({successMetrics} OK{cachedMetrics > 0 ? `, ${cachedMetrics} CACHE` : ''}{errorMetrics > 0 ? `, ${errorMetrics} ERRORS` : ''} / 400 blocks)
+                                        </span>
+                                        <span className="text-gray-500 text-xs">
+                                            [{Math.round((totalMetrics / 400) * 100)}%]
+                                        </span>
+                                    </>
+                                );
+                            })()}
                         </div>
                     </div>
 
